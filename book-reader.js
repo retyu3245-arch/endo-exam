@@ -3,7 +3,7 @@
   const editions = new Map([
     ["cohen's pathways of the pulp", { 10: "pathways10", 11: "pathways11", 12: "pathways" }],
     ["ingle's endodontics", { 6: "ingle6ch6", 7: "ingle" }],
-    ["endodontics: principles and practice", { 6: "principles" }],
+    ["endodontics: principles and practice", { 4: "principles4", 5: "principles5", 6: "principles" }],
     ["textbook and color atlas of traumatic injuries to the teeth", { 5: "trauma" }],
     ["seltzer and bender's dental pulp", { 2002: "dentalpulp2002" }],
     ["textbook of endodontology", { 2: "endodontology2" }],

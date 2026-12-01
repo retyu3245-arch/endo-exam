@@ -181,7 +181,7 @@
     "year": 1992,
     "page": "153–154",
     "section": "Results; Table 1 and Discussion",
-    "url": "https://suffolkrootcanal.co.uk/wp-content/uploads/2015/04/A-bacteriological-and-histological-evaluation-of-58-periapical-lesions-Wayman-1992.pdf#page=2",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/1402568/",
     "role": "supplement",
     "supplemental": true
    }
@@ -881,9 +881,9 @@
   }
  },
  "105-19": {
-  "status": "partial",
+  "status": "verified",
   "formalStatus": "partial",
-  "explanation": "本題要找「可能不是較難診斷」的情況。若 C 的「特定原因」是可查證的誘因或病因，便比找不到局部原因的 B 更有追查方向；對比最接近的 D，患齒刺激無法重現主訴，會使定位更困難。不過，所附段落未直接證實 C 所寫的「自發性或斷續疼痛」本身較易診斷；仍須核對題目原始出處如何界定「和特定原因相關」。",
+  "explanation": "原卷選 C。考前第 4 版方框 5-7 與第 5 版方框 5.5 的診斷困難指標，和原題選項出現的次序相同。無法定位疼痛、找不到牙齒局部原因，以及不能重現症狀，都是增加診斷難度的線索。原文還列出不一定有明確誘因的自發或間歇疼痛；原卷 C 把誘因的敘述反過來，這才是選 C 的關鍵。",
   "references": [
    {
     "book": "Cohen’s Pathways of the Pulp",
@@ -926,12 +926,28 @@
     "chapter": "4 Diagnosis of the Nonodontogenic Toothache"
    },
    {
-    "book": "Cohen’s Pathways of the Pulp",
-    "edition": "12",
-    "pdfPage": 42,
-    "page": "29",
-    "chapter": "1 Diagnosis",
-    "role": "textbook"
+    "book": "Endodontics: Principles and Practice",
+    "title": "Diagnosis, Treatment Planning, and Systemic Considerations",
+    "edition": "5",
+    "year": 2015,
+    "page": "73",
+    "section": "Chapter 5, Box 5.5 What Are Indicators of a Difficult Diagnosis?",
+    "role": "supplement",
+    "pdfPage": 85,
+    "chapter": "Chapter 5",
+    "supplemental": true
+   },
+   {
+    "book": "Endodontics: Principles and Practice",
+    "title": "Diagnosis and Treatment Planning",
+    "year": 2009,
+    "page": "82",
+    "section": "Chapter 5, Box 5-7 What Are Indicators of a Difficult Diagnosis?",
+    "role": "supplement",
+    "edition": "4",
+    "pdfPage": 101,
+    "chapter": "Chapter 5",
+    "supplemental": true
    }
   ]
  },
@@ -2857,6 +2873,18 @@
     "chapter": "Chapter 17: Non-Odontogenic Toothache and Chronic Head and Neck Pain"
    },
    {
+    "book": "Journal of the American Dental Association",
+    "title": "Referred craniofacial pain patterns in patients with temporomandibular disorder",
+    "year": 2000,
+    "page": "1312",
+    "section": "Table 1 and Discussion, lateral pterygoid referral to maxillary sinus area",
+    "url": "https://doi.org/10.14219/jada.archive.2000.0384",
+    "role": "supplement",
+    "doi": "10.14219/jada.archive.2000.0384",
+    "pmid": "10986831",
+    "supplemental": true
+   },
+   {
     "book": "The Neurohospitalist",
     "title": "Cervical Angina: An Overlooked Source of Noncardiac Chest Pain",
     "year": 2015,
@@ -3097,6 +3125,40 @@
     "section": "Publisher original abstract",
     "url": "https://www.sciencedirect.com/science/article/pii/0003996970900208",
     "role": "supplement",
+    "supplemental": true
+   },
+   {
+    "book": "Okajimas Folia Anatomica Japonica",
+    "title": "On the early development of human dental lamina",
+    "year": 1957,
+    "page": "198–199、202–203、208、Plate I",
+    "section": "Figs. 1, 6, 11 · stage I, Discussion §§1–4",
+    "url": "https://www.jstage.jst.go.jp/article/ofaj1936/30/2-3/30_197/_pdf/-char/en#page=12",
+    "role": "supplement",
+    "doi": "10.2535/ofaj1936.30.2-3_197",
+    "pmid": "13484205",
+    "supplemental": true
+   },
+   {
+    "book": "Archives of Oral Biology",
+    "title": "Timing and topography of early human tooth development",
+    "year": 1970,
+    "page": "1315–1326",
+    "section": "Abstract · day 28 and day 37 serial sections",
+    "url": "https://www.sciencedirect.com/science/article/pii/0003996970900208",
+    "role": "supplement",
+    "doi": "10.1016/0003-9969(70)90020-8",
+    "supplemental": true
+   },
+   {
+    "book": "Journal of Anatomy",
+    "title": "Early development of the human dentition revisited",
+    "year": 2018,
+    "page": "139–140",
+    "section": "Early tooth development; Fig. 3 A, C(I)",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6036925/",
+    "role": "supplement",
+    "doi": "10.1111/joa.12825",
     "supplemental": true
    }
   ],
@@ -3511,13 +3573,25 @@
     "supplemental": true
    },
    {
-    "book": "Oral Surgery, Oral Medicine, and Oral Pathology",
-    "title": "Pulpal response to the application of phosphoric acid to dentin",
-    "year": 1978,
-    "page": "930–946",
-    "section": "Abstract, experimental periods and pulpal response",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/277858/",
+    "book": "Revista de Odontologia da UNESP",
+    "title": "Resposta da polpa ao condicionamento ácido das paredes de dentina de cavidades restauradas com isopast",
+    "year": 1984,
+    "page": "34–37",
+    "section": "Resultados; Figs. 5–7 p. 36",
+    "url": "https://www.revodontolunesp.com.br/article/588017387f8c9d0a098b4609/pdf/rou-13-__nico-33.pdf#page=4",
     "role": "supplement",
+    "supplemental": true
+   },
+   {
+    "book": "Journal of Dentistry",
+    "title": "Human pulp response after an adhesive system application in deep cavities",
+    "year": 1999,
+    "page": "561–562",
+    "section": "Fig. 4B and Discussion",
+    "url": "https://www.scribd.com/document/899499781/He-Bling-1999",
+    "role": "supplement",
+    "doi": "10.1016/S0300-5712(99)00034-2",
+    "pmid": "10528973",
     "supplemental": true
    }
   ],
@@ -3621,6 +3695,29 @@
     "section": "Original abstract, results and conclusion",
     "url": "https://pubmed.ncbi.nlm.nih.gov/12271356/",
     "role": "supplement",
+    "supplemental": true
+   },
+   {
+    "book": "The Journal of Nihon University School of Dentistry",
+    "title": "Scanning Electron Microscopic Observation of Longitudinally Sectioned Dentinal Tubules",
+    "year": 1969,
+    "page": "140–143",
+    "section": "Figs. 1–2; Observational Findings; Conclusions §1, §4",
+    "url": "https://www.jstage.jst.go.jp/article/josnusd1959/11/4/11_4_140/_pdf#page=2",
+    "role": "supplement",
+    "doi": "10.2334/josnusd1959.11.140",
+    "supplemental": true
+   },
+   {
+    "book": "Acta Odontologica Scandinavica",
+    "title": "Numerical density and distributional pattern of dentin tubules",
+    "year": 1992,
+    "page": "205",
+    "section": "Table 1 · peritubular diameter of main tubules in 4 premolars",
+    "url": "https://medicaljournalssweden.se/actaodontologica/article/download/39878/45063/98234#page=5",
+    "role": "supplement",
+    "doi": "10.3109/00016359209012764",
+    "pmid": "1514394",
     "supplemental": true
    }
   ],
@@ -3857,6 +3954,25 @@
     "doi": "10.1016/j.clinthera.2012.11.003",
     "role": "supplement",
     "pmid": "23200183",
+    "supplemental": true
+   },
+   {
+    "book": "Journal of Endodontics",
+    "title": "Double-blind Randomized Placebo-controlled Clinical Trial of Efficiency of Nonsteroidal Anti-inflammatory Drugs in the Control of Post-endodontic Pain",
+    "year": 2016,
+    "page": "840–841",
+    "section": "Original Table 4 (PDF6) and Discussion (PDF7)",
+    "url": "https://doi.org/10.1016/j.joen.2016.02.014",
+    "role": "supplement",
+    "supplemental": true
+   },
+   {
+    "book": "ClinicalTrials.gov",
+    "title": "Efficacy of Different Drugs to Control Post Root Canal Treatment Pain (NCT02417337)",
+    "year": 2015,
+    "section": "Arms and Interventions；Groups I–V",
+    "url": "https://clinicaltrials.gov/study/NCT02417337#arms-and-interventions",
+    "role": "supplement",
     "supplemental": true
    }
   ]
@@ -8347,6 +8463,27 @@
     "section": "The Pulp Response to Caries",
     "role": "textbook",
     "chapter": "14 Pulp Reactions to Caries and Dental Procedures"
+   },
+   {
+    "book": "International Endodontic Journal",
+    "title": "Remaining dentine thickness and human pulp responses",
+    "year": 2003,
+    "page": "36",
+    "section": "Table 2 · pulpal inflammation against remaining dentine thickness",
+    "url": "https://doi.org/10.1046/j.0143-2885.2003.00609.x",
+    "role": "supplement",
+    "doi": "10.1046/j.0143-2885.2003.00609.x",
+    "supplemental": true
+   },
+   {
+    "book": "Romanian Journal of Morphology and Embryology",
+    "title": "Morphological changes in dental pulp after the teeth preparation procedure",
+    "year": 2005,
+    "page": "132、134–135",
+    "section": "Materials and Methods, Group 5; Fig. 10; Discussion §3",
+    "url": "https://www.rjme.ro/RJME/resources/files/460205131136.pdf#page=4",
+    "role": "supplement",
+    "supplemental": true
    }
   ],
   "dispute": {
@@ -8939,9 +9076,9 @@
   ]
  },
  "107-50": {
-  "status": "partial",
+  "status": "verified",
   "formalStatus": "partial",
-  "explanation": "官方答案 A 尚無法確立：現有資料未說明接物鏡倍率與總放大倍率的關係。數值上，教材記載操作型顯微鏡的常見倍率約為 2.5×～20×；「常見」不等於題目 C 的「一般建議」3×～30×，因此也不能據此直接判 C 錯。伽利略透鏡系統與同軸光源兩項亦缺直接佐證。",
+  "explanation": "選 A。接物鏡的焦距是決定總放大倍率的因素之一。典型的牙科作業顯微鏡採伽利略光學與同軸照明。Bahcall 描述牙髓操作通常需要 3×～30× 的範圍，實際倍率依操作目的和機型選擇。",
   "references": [
    {
     "book": "Ingle’s Endodontics",
@@ -8980,6 +9117,38 @@
     "role": "textbook",
     "page": "517",
     "chapter": "Chapter 19: Preparation for Treatment"
+   },
+   {
+    "book": "European Journal of General Dentistry",
+    "title": "Visualization in endodontics",
+    "year": 2013,
+    "page": "97",
+    "section": "Microscopes; Fig. 3 optical factors",
+    "url": "https://www.thieme-connect.com/products/ejournals/pdf/10.4103/2278-9626.112303.pdf#page=2",
+    "role": "supplement",
+    "doi": "10.4103/2278-9626.112303",
+    "supplemental": true
+   },
+   {
+    "book": "Advanced Endodontics: Clinical Retreatment and Surgery",
+    "title": "Removal of Silver Points and Separated Instruments",
+    "year": 2006,
+    "page": "89–90",
+    "section": "Chapter 5 · The Microscope; Figs. 5.1–5.2",
+    "url": "https://fundacioncreo.org.ar/cursos/endodoncia/Advanced.Endodontics.pdf#page=98",
+    "role": "supplement",
+    "edition": "1",
+    "supplemental": true
+   },
+   {
+    "book": "Journal of the Irish Dental Association",
+    "title": "Illuminating magnification",
+    "year": 2008,
+    "page": "282–283",
+    "section": "Components of the microscope；Features of the microscope；Fig. 3",
+    "url": "https://dentist.ie/app/uploads/2025/12/2008-54-No_-6-Dec-Jan.pdf#page=46",
+    "role": "supplement",
+    "supplemental": true
    }
   ]
  },
@@ -10140,25 +10309,26 @@
     "chapter": "Chapter 4: Inflammation and Immunological Responses"
    },
    {
-    "book": "Australian Endodontic Journal",
-    "title": "Pro-inflammatory cytokine levels in human apical periodontitis: Correlation with clinical and histological findings",
-    "year": 2015,
-    "page": "74–75",
-    "section": "Table 2 and Results, three-group and symptomatic vs asymptomatic contrast",
-    "url": "https://doi.org/10.1111/aej.12072",
+    "book": "Vojnosanitetski Pregled",
+    "title": "Relationship between IL-1β production and endodontic status of human periapical lesions",
+    "year": 2017,
+    "page": "1136–1137",
+    "section": "Results，symptomatology comparison",
+    "url": "https://doiserbia.nb.rs/img/doi/0042-8450/2017/0042-84501600309P.pdf#page=4",
     "role": "supplement",
-    "doi": "10.1111/aej.12072",
+    "doi": "10.2298/VSP151228309P",
     "supplemental": true
    },
    {
-    "book": "Journal of Endodontics",
-    "title": "Interleukin 1-beta in symptomatic and asymptomatic human periradicular lesions",
-    "year": 1994,
-    "page": "225",
-    "section": "Abstract, Results",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/7931012/",
+    "book": "International Endodontic Journal",
+    "title": "Interleukin-1β and tumour necrosis factor-α levels in periapical exudates",
+    "year": 2002,
+    "page": "181–185",
+    "section": "Publisher abstract，Methodology and Results",
+    "url": "https://onlinelibrary.wiley.com/doi/abs/10.1046/j.1365-2591.2002.00467.x",
     "role": "supplement",
-    "doi": "10.1016/S0099-2399(06)80282-7",
+    "doi": "10.1046/j.1365-2591.2002.00467.x",
+    "pmid": "11843974",
     "supplemental": true
    },
    {
@@ -10287,14 +10457,14 @@
     "role": "supplement"
    },
    {
-    "book": "Journal of Dentistry",
-    "title": "The effect of cavity restoration variables on odontoblast cell numbers and dental repair",
-    "year": 2001,
-    "page": "109",
-    "section": "Abstract, Methods / Results",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/11239585/",
+    "book": "Journal of Oral Rehabilitation",
+    "title": "Permeability of biological and synthetic molecules through dentine",
+    "year": 1994,
+    "page": "479–480, 483",
+    "section": "Results，Fig. 2；Discussion",
+    "url": "https://deepblue.lib.umich.edu/bitstream/handle/2027.42/71760/j.1365-2842.1994.tb01162.x.pdf?isAllowed=y&sequence=1#page=6",
     "role": "supplement",
-    "doi": "10.1016/S0300-5712(00)00067-1",
+    "doi": "10.1111/j.1365-2842.1994.tb01162.x",
     "supplemental": true
    }
   ]
@@ -12998,14 +13168,26 @@
     "chapter": "11 Periradicular Surgery"
    },
    {
-    "book": "Journal of the Korean Association of Oral and Maxillofacial Surgeons",
-    "title": "Comparison of interrupted and locked continuous suture techniques in oral surgery regarding wound healing: a split-mouth clinical trial",
-    "year": 2025,
-    "page": "43–44",
-    "section": "Discussion；Table 2 and Fig. 1，maxillary alveoloplasty",
-    "url": "https://www.accesson.kr/jkaoms/assets/pdf/47494/journal-51-1-41.pdf#page=3",
+    "book": "Cohen’s Pathways of the Pulp",
+    "title": "Periradicular Surgery",
+    "year": 2021,
+    "page": "448",
+    "section": "Chapter 11，Suturing",
+    "edition": "12",
+    "chapter": "11 Periradicular Surgery",
+    "pdfPage": 461,
+    "role": "textbook"
+   },
+   {
+    "book": "Journal of Endodontics",
+    "title": "The continuous locking suture technique",
+    "year": 2001,
+    "page": "624–626",
+    "section": "Abstract，application to Ochsenbein–Luebke flaps",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/11592492/",
     "role": "supplement",
-    "pdfPage": 3,
+    "doi": "10.1097/00004770-200110000-00006",
+    "pmid": "11592492",
     "supplemental": true
    }
   ]
@@ -14185,6 +14367,41 @@
     "url": "https://onlinelibrary.wiley.com/doi/full/10.1111/papr.12034",
     "role": "supplement",
     "supplemental": true
+   },
+   {
+    "book": "International Endodontic Journal",
+    "title": "A clinical radiographic retrospective assessment of the success rate of single-visit root canal treatment",
+    "year": 2004,
+    "page": "75",
+    "section": "Table 4. Success rate by age",
+    "url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1111/j.1365-2591.2004.00765.x#page=6",
+    "role": "supplement",
+    "doi": "10.1111/j.1365-2591.2004.00765.x",
+    "supplemental": true
+   },
+   {
+    "book": "Gerodontology",
+    "title": "Radiolucent periapical lesions and bone mineral density in post-menopausal women",
+    "year": 2015,
+    "page": "198",
+    "section": "Table 2，At least one PRL",
+    "url": "https://doi.org/10.1111/ger.12076",
+    "role": "supplement",
+    "doi": "10.1111/ger.12076",
+    "pmid": "24164489",
+    "supplemental": true
+   },
+   {
+    "book": "Journal of Endodontics",
+    "title": "A retrospective clinical and radiographic study on healing of periradicular lesions in patients taking oral bisphosphonates",
+    "year": 2009,
+    "page": "1525–1528",
+    "section": "Abstract，Results",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/19840641/",
+    "role": "supplement",
+    "doi": "10.1016/j.joen.2009.07.020",
+    "pmid": "19840641",
+    "supplemental": true
    }
   ],
   "dispute": {
@@ -14639,13 +14856,25 @@
     "chapter": "25 Endo-Perio"
    },
    {
-    "book": "Journal of Clinical Periodontology",
-    "title": "Effect of experimentally induced marginal periodontitis and periodontal scaling on the dental pulp",
-    "year": 1978,
-    "page": "59–73",
-    "section": "Abstract；Results summary and limitations",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/97332/",
+    "book": "Oral Surgery, Oral Medicine, Oral Pathology",
+    "title": "Pulpal and root sensitivity rated to periodontal therapy",
+    "year": 1990,
+    "page": "743–747",
+    "section": "Abstract，42 treated and 42 control teeth",
+    "url": "https://doi.org/10.1016/0030-4220(90)90360-5",
     "role": "supplement",
+    "doi": "10.1016/0030-4220(90)90360-5",
+    "supplemental": true
+   },
+   {
+    "book": "Journal of Endodontics",
+    "title": "A histological evaluation of the human pulp in teeth with varying degrees of periodontal disease",
+    "year": 1979,
+    "page": "242–253",
+    "section": "Original paper，Discussion；no previous periodontal treatment",
+    "url": "https://doi.org/10.1016/S0099-2399(79)80018-7",
+    "role": "supplement",
+    "doi": "10.1016/S0099-2399(79)80018-7",
     "supplemental": true
    }
   ]
@@ -15327,6 +15556,28 @@
     "chapter": "Chapter 12: Endodontic Considerations in Dental Trauma"
    },
    {
+    "book": "Imaging Science in Dentistry",
+    "title": "Multiple idiopathic external and internal resorption: Case report with cone-beam computed tomography findings",
+    "year": 2014,
+    "doi": "10.5624/isd.2014.44.4.315",
+    "page": "317–318",
+    "section": "Case Report；牙髓與牙周檢查及 CBCT 內吸收牙位",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4245474/",
+    "role": "supplement",
+    "supplemental": true
+   },
+   {
+    "book": "Iranian Endodontic Journal",
+    "title": "Management of Perforating Idiopathic Internal Root Resorption",
+    "year": 2017,
+    "page": "258",
+    "section": "Case Report，第 22 齒；Fig. 1A",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5431715/#s2",
+    "role": "supplement",
+    "doi": "10.22037/iej.2017.50",
+    "supplemental": true
+   },
+   {
     "book": "Journal of Endodontics",
     "title": "Reparative Endodontic Treatment of a Perforating Internal Inflammatory Root Resorption: A Case Report",
     "year": 2021,
@@ -15586,13 +15837,26 @@
     "role": "textbook"
    },
    {
-    "book": "Dentistry Journal",
-    "title": "Cemento-Osseous Dysplasia of the Jaw: Demographic and Clinical Analysis of 191 New Cases",
-    "year": 2023,
-    "page": "4–5",
-    "section": "11(5):138，§3.1–3.2 Clinical Features",
-    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10217321/",
+    "book": "Cohen’s Pathways of the Pulp",
+    "title": "Lesions That Mimic Endodontic Pathosis",
+    "year": 2021,
+    "page": "88",
+    "section": "Chapter 3，Idiopathic Osteosclerosis",
+    "edition": "12",
+    "chapter": "3 Lesions That Mimic Endodontic Pathosis",
+    "pdfPage": 101,
+    "role": "textbook"
+   },
+   {
+    "book": "International Endodontic Journal",
+    "title": "Diagnostic confidence and the accuracy of treatment decisions for radiopaque periapical lesions",
+    "year": 1995,
+    "page": "122–126",
+    "section": "Materials and Methods；Figs. 2–4",
+    "url": "https://doi.org/10.1111/j.1365-2591.1995.tb00285.x",
     "role": "supplement",
+    "doi": "10.1111/j.1365-2591.1995.tb00285.x",
+    "pmid": "8626194",
     "supplemental": true
    },
    {
@@ -18062,14 +18326,37 @@
     "chapter": "4 Diagnosis of the Nonodontogenic Toothache"
    },
    {
-    "book": "Archives of Histology and Cytology",
-    "title": "The induction of enamel and dentin complexes by subcutaneous implantation of reconstructed human and murine tooth germ elements",
-    "year": 2004,
-    "page": "65–77",
-    "section": "Abstract；reconstructed human dental papilla and enamel epithelium",
-    "url": "https://www.jstage.jst.go.jp/article/aohc/67/1/67_1_65/_article/-char/en",
+    "book": "Endodontics: Principles and Practice",
+    "title": "Chapter 1: The Dental Pulp and Periradicular Tissues",
+    "year": 2009,
+    "page": "7",
+    "section": "Pulp Function → Induction",
     "role": "supplement",
+    "edition": "4",
+    "pdfPage": 26,
     "supplemental": true
+   },
+   {
+    "book": "Endodontics: Principles and Practice",
+    "title": "Chapter 1: The Dental Pulp and Periradicular Tissues",
+    "year": 2015,
+    "page": "6",
+    "section": "Pulp Function → Induction",
+    "role": "supplement",
+    "edition": "5",
+    "pdfPage": 18,
+    "supplemental": true
+   },
+   {
+    "book": "Ingle’s Endodontics",
+    "title": "Structure and Function of the Pulp–Dentin Complex",
+    "year": 2019,
+    "page": "60",
+    "section": "Chapter 2，Fig. 2-1E；advanced bell stage",
+    "edition": "7",
+    "chapter": "Chapter 2: Structure and Function of the Pulp–Dentin Complex",
+    "pdfPage": 85,
+    "role": "textbook"
    }
   ]
  },
@@ -18474,6 +18761,52 @@
     "role": "textbook",
     "page": "522",
     "chapter": "13 Structure and Functions of the Dentin-Pulp Complex"
+   },
+   {
+    "book": "Histochemistry",
+    "title": "Peptidergic nerves in human dental pulp. An immunocytochemical study.",
+    "year": 1990,
+    "page": "117–120",
+    "section": "Results Fig. 1h and 1l，PHI and VIP；Discussion",
+    "url": "https://doi.org/10.1007/BF00266583",
+    "role": "supplement",
+    "doi": "10.1007/BF00266583",
+    "pmid": "2081689",
+    "supplemental": true
+   },
+   {
+    "book": "Journal of Dental Research",
+    "title": "Absence of Parasympathetic Vasodilatation in Cat Dental Pulp",
+    "year": 1995,
+    "page": "1665–1671",
+    "section": "Abstract，lip positive control versus adjacent canine pulp",
+    "url": "https://journals.sagepub.com/doi/10.1177/00220345950740100701",
+    "role": "supplement",
+    "doi": "10.1177/00220345950740100701",
+    "pmid": "7499589",
+    "supplemental": true
+   },
+   {
+    "book": "Autonomic Neuroscience",
+    "title": "Absence of reflex somato-parasympathetic vasodilatation in human dental pulp",
+    "year": 2007,
+    "page": "80",
+    "section": "Conference abstract，22 volunteers",
+    "url": "https://www.sciencedirect.com/science/article/abs/pii/S156607020700269X",
+    "role": "supplement",
+    "doi": "10.1016/j.autneu.2007.06.130",
+    "supplemental": true
+   },
+   {
+    "book": "Neuroscience Letters",
+    "title": "Otic ganglion parasympathetic neurons innervate the pulp of the mandibular incisor of the guinea pig",
+    "year": 1988,
+    "page": "33",
+    "section": "Abstract, anatomical tracing",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/3261851/",
+    "role": "supplement",
+    "doi": "10.1016/0304-3940(88)90782-3",
+    "supplemental": true
    }
   ]
  },
@@ -18521,6 +18854,40 @@
     "section": "Abstract；keratin markers of proliferating epithelium",
     "url": "https://pubmed.ncbi.nlm.nih.gov/2459330/",
     "role": "supplement",
+    "supplemental": true
+   },
+   {
+    "book": "Endodontics: Principles and Practice",
+    "title": "Endodontic Treatment Outcomes",
+    "year": 2021,
+    "page": "461",
+    "section": "Chapter 22，Lesion Size",
+    "edition": "6",
+    "chapter": "22 - Endodontic Treatment Outcomes",
+    "pdfPage": 479,
+    "role": "textbook"
+   },
+   {
+    "book": "Cohen’s Pathways of the Pulp",
+    "title": "Pathobiology of Apical Periodontitis",
+    "year": 2021,
+    "page": "644",
+    "section": "Chapter 16，Healing of Apical Periodontitis",
+    "edition": "12",
+    "chapter": "16 Pathobiology of Apical Periodontitis",
+    "pdfPage": 657,
+    "role": "textbook"
+   },
+   {
+    "book": "Oral Surgery, Oral Medicine, Oral Pathology, Oral Radiology, and Endodontology",
+    "title": "Types and incidence of human periapical lesions obtained with extracted teeth",
+    "year": 1996,
+    "page": "101",
+    "section": "Discussion；pocket cyst and true cyst prognosis",
+    "url": "https://suffolkrootcanal.co.uk/wp-content/uploads/2015/04/Types-and-incidence-of-human-periapical-lesions-obtained-with-extracted-teeth-Nair-1998.pdf#page=9",
+    "role": "supplement",
+    "pdfPage": 9,
+    "doi": "10.1016/S1079-2104(96)80156-9",
     "supplemental": true
    }
   ]
@@ -21358,7 +21725,7 @@
     "year": 1996,
     "page": "1586–1587",
     "section": "Fig. 2A–D and Results: Erupted, intact teeth",
-    "url": "https://citeseerx.ist.psu.edu/document?doi=af346c2218edb0f917cd00cca33c3df73d230758&repid=rep1&type=pdf#page=3",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/8906127/",
     "role": "supplement",
     "doi": "10.1177/00220345960750081001",
     "pmid": "8906127",
@@ -22277,15 +22644,62 @@
     "role": "supplement",
     "doi": "10.1111/iej.13098",
     "supplemental": true
+   },
+   {
+    "book": "Journal of Physiology and Pharmacology",
+    "title": "Efficacy of healing process of bone defects after apectomy: results after 6 and 12 months",
+    "year": 2009,
+    "page": "52–54",
+    "section": "Tables 1–3；C vs BG；H/N composite and R radiological classification",
+    "url": "https://www.jpp.krakow.pl/journal/archive/12_09_s8/pdf/51_12_09_s8_article.pdf#page=3",
+    "role": "supplement",
+    "pdfPage": 3,
+    "pmid": "20400792",
+    "supplemental": true
+   },
+   {
+    "book": "Journal of Endodontics",
+    "title": "The effect of a bioresorbable matrix barrier in endodontic surgery on the rate of periapical healing: an in vivo study",
+    "year": 2002,
+    "page": "503–506",
+    "section": "Original abstract；isolated apical defect with intact lingual plate；3-, 6-, 12-month data",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/12126375/",
+    "role": "supplement",
+    "doi": "10.1097/00004770-200207000-00003",
+    "supplemental": true
+   },
+   {
+    "book": "International Endodontic Journal",
+    "title": "The guided tissue regeneration principle in endodontic surgery: one-year postoperative results of large periapical lesions",
+    "year": 1995,
+    "page": "41–46",
+    "section": "Original abstract；3, 6, 9, 12 months；nonresorbable barrier",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/7642328/",
+    "role": "supplement",
+    "doi": "10.1111/j.1365-2591.1995.tb00155.x",
+    "supplemental": true
+   },
+   {
+    "book": "International Endodontic Journal",
+    "title": "2D and 3D radiographic outcome assessment of the effect of guided tissue regeneration using resorbable collagen membrane in the healing of through-and-through periapical lesions – a randomized controlled trial",
+    "year": 2019,
+    "page": "935–948",
+    "section": "Accepted author manuscript；Results and Tables 1–4",
+    "url": "https://www.academia.edu/109207492/2D_and_3D_radiographic_outcome_assessment_of_the_effect_of_guided_tissue_regeneration_using_resorbable_collagen_membrane_in_the_healing_of_through_and_through_periapical_lesions_a_randomized_controlled_trial",
+    "role": "supplement",
+    "doi": "10.1111/iej.13098",
+    "supplemental": true
    }
   ],
   "textbookSupport": "Cohen 12e 書頁 452、454：依缺損型態選擇 GTR；例示大型缺損研究的膜材與原題不同。",
   "dispute": {
    "type": "condition",
-   "note": "官答 C。Pecora 等觀察到大病灶較快癒合時使用的是不可吸收膜。Parmar 等以可吸收膜處理穿通缺損，只比較 12 個月終點，未證實優於對照，也無法回答是否較早癒合。",
+   "note": "官答 C。大缺損癒合較快的經典研究用不可吸收膜。採可吸收膜的另一試驗僅比較術後 12 個月，沒有證實優勢。至於 D 的「也可以」，Dominiak 等表 2 在局部根尖缺損見過短期臨床加影像指標改善，同時點只看影像則未見差異。",
    "refs": [
     13,
-    14
+    14,
+    15,
+    16
    ]
   }
  },
@@ -23002,6 +23416,28 @@
     "url": "https://pubmed.ncbi.nlm.nih.gov/18298576/",
     "role": "supplement",
     "doi": "10.1111/j.1365-2591.2007.01364.x",
+    "supplemental": true
+   },
+   {
+    "book": "Journal of Dentistry",
+    "title": "Human odontoblast cell numbers after dental injury",
+    "year": 2000,
+    "page": "278–282",
+    "section": "Tables 1–2；Fig. 3；Discussion",
+    "url": "https://www.academia.edu/129934705/Human_odontoblast_cell_numbers_after_dental_injury",
+    "role": "supplement",
+    "doi": "10.1016/S0300-5712(99)00078-0",
+    "supplemental": true
+   },
+   {
+    "book": "International Endodontic Journal",
+    "title": "Remaining dentine thickness and human pulp responses",
+    "year": 2003,
+    "page": "37–38",
+    "section": "Number of odontoblasts and subodontoblast cells；Fig. 4",
+    "url": "https://onlinelibrary.wiley.com/doi/10.1046/j.0143-2885.2003.00609.x",
+    "role": "supplement",
+    "doi": "10.1046/j.0143-2885.2003.00609.x",
     "supplemental": true
    }
   ],
@@ -24117,13 +24553,38 @@
     "supplemental": true
    },
    {
+    "book": "Nature",
+    "title": "RANKL maintains bone homeostasis through c-Fos-dependent induction of interferon-β",
+    "year": 2002,
+    "page": "744–749",
+    "section": "出版商摘要及 Fig. 3 標題",
+    "url": "https://doi.org/10.1038/416744a",
+    "role": "supplement",
+    "doi": "10.1038/416744a",
+    "pmid": "11961557",
+    "supplemental": true
+   },
+   {
+    "book": "Biochemical and Biophysical Research Communications",
+    "title": "Hypoxic stress enhances osteoclast differentiation via increasing IGF2 production by non-osteoclastic cells",
+    "year": 2005,
+    "page": "885–894",
+    "section": "Results／Effect of IGF2 on osteoclastogenesis，Fig. 4A",
+    "url": "https://www.academia.edu/121251065/Hypoxic_stress_enhances_osteoclast_differentiation_via_increasing_IGF2_production_by_non_osteoclastic_cells",
+    "role": "supplement",
+    "doi": "10.1016/j.bbrc.2005.01.042",
+    "pmid": "15707961",
+    "supplemental": true
+   },
+   {
     "book": "Journal of Bone and Mineral Research",
     "title": "Role of IGF-I Signaling in Regulating Osteoclastogenesis",
     "year": 2006,
     "page": "1350–1358",
-    "section": "Results and Discussion, IGF-I deficiency, RANK and RANKL",
-    "url": "https://doi.org/10.1359/jbmr.060610",
+    "section": "摘要／Results",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10723110/",
     "role": "supplement",
+    "doi": "10.1359/jbmr.060610",
     "supplemental": true
    }
   ],
@@ -25086,7 +25547,7 @@
  "114-34": {
   "status": "partial",
   "formalStatus": "partial",
-  "explanation": "官方選 A。題目指定的 Cohen 第十二版第 694 頁列出術後完全癒合的合併估計為 24 個月 76%（95% CI 67–84%）、48 個月 74%（52–95%）。Ng 與 Gulabivala 後續納入截至 2021 年的研究後，點估計為 24 個月 75%、48 個月 76%，兩個信賴區間重疊。A 的數字可出現在更新研究，與指定版本不同。B 所列 1.5、1.6 有出處，但教材另列牙周狀態 2.1，「最高」不確切。C、D 的 92.1、39.1 個月是中位存活時間，原卷寫為平均值。",
+  "explanation": "官方選 A。題目指定的 Cohen 第十二版第 694 頁列出術後完全癒合的合併估計為 24 個月 76%（95% CI 67–84%）、48 個月 74%（52–95%）、超過 48 個月 74%（66–82%）。Ng 與 Gulabivala 後續納入截至 2021 年的研究後，點估計為 24 個月 75%、48 個月 76%，兩個信賴區間重疊。A 的數字可出現在更新研究，與指定版本不同。B 所列 1.5、1.6 有出處，但同章在其他資料中另列牙周狀態 2.1，沒有在同一組比較中證實哪個因子「最高」。C、D 的 92.1、39.1 個月是中位存活時間，原卷寫為平均值。",
   "references": [
    {
     "book": "Cohen’s Pathways of the Pulp",
@@ -26041,6 +26502,29 @@
     "role": "supplement",
     "doi": "10.1242/dev.122.10.3035",
     "supplemental": true
+   },
+   {
+    "book": "Development",
+    "title": "Msx1 controls inductive signaling in mammalian tooth morphogenesis",
+    "year": 1996,
+    "page": "3038–3041",
+    "section": "Fig. 1、Fig. 4、Table 1 上皮誘導；Table 2、Fig. 7 部分恢復上皮發育",
+    "url": "https://www.researchgate.net/publication/14309229_Msx1_controls_inductive_signaling_in_mammalian_tooth_morphogenesis",
+    "role": "supplement",
+    "doi": "10.1242/dev.122.10.3035",
+    "pmid": "8898217",
+    "supplemental": true
+   },
+   {
+    "book": "Frontiers in Physiology",
+    "title": "Operation of the Atypical Canonical Bone Morphogenetic Protein Signaling Pathway During Early Human Odontogenesis",
+    "year": 2022,
+    "page": "823275",
+    "section": "Results／Expression of MSX1 is Regulated by BMP/SMAD1/5/8 Signaling，Fig. 2D–E",
+    "url": "https://www.frontiersin.org/journals/physiology/articles/10.3389/fphys.2022.823275/full",
+    "role": "supplement",
+    "doi": "10.3389/fphys.2022.823275",
+    "supplemental": true
    }
   ],
   "dispute": {
@@ -26126,6 +26610,30 @@
     "page": "72",
     "chapter": "Chapter 2 Response of Oral Tissues to Trauma",
     "role": "textbook"
+   },
+   {
+    "book": "Cell and Tissue Research",
+    "title": "Initiation of acellular extrinsic fiber cementum on human teeth. A light- and electron-microscopic study",
+    "year": 1991,
+    "page": "314–317、322",
+    "section": "Figs. 3–5、9；Results and Discussion",
+    "url": "https://doi.org/10.1007/BF00318773",
+    "role": "supplement",
+    "doi": "10.1007/BF00318773",
+    "pmid": "2007255",
+    "supplemental": true
+   },
+   {
+    "book": "Annals of Anatomy",
+    "title": "Hertwig’s epithelial root sheath cells do not transform into cementoblasts in rat molar cementogenesis",
+    "year": 2009,
+    "page": "547–555",
+    "section": "Results／Histology；Fig. 1D–I，keratin-vimentin／Fig. 2E–H",
+    "url": "https://eprints.lib.hokudai.ac.jp/repo/huscap/all/39726/Yamamoto_AnnAnat2009.pdf#page=6",
+    "role": "supplement",
+    "doi": "10.1016/j.aanat.2009.07.004",
+    "pdfPage": 6,
+    "supplemental": true
    }
   ]
  },
@@ -27392,14 +27900,36 @@
     "chapter": "8 Cleaning and Shaping of the Root Canal System"
    },
    {
-    "book": "International Endodontic Journal",
-    "title": "A critical analysis of research methods and experimental models to study apical extrusion of debris and irrigants",
-    "year": 2022,
-    "page": "153–177",
-    "section": "Introduction／apical extrusion during canal shaping",
-    "url": "https://doi.org/10.1111/iej.13686",
+    "book": "American Association of Endodontists",
+    "title": "Treatment Standards White Paper",
+    "year": 2018,
+    "page": "15–16",
+    "section": "Additional Important Obturation Considerations；Preventing Obturation Mishaps",
+    "url": "https://www.aae.org/specialty/wp-content/uploads/sites/2/2018/04/TreatmentStandards_Whitepaper.pdf#page=16",
+    "role": "society",
+    "supplemental": true
+   },
+   {
+    "book": "Clinical Case Reports",
+    "title": "Alveolar and gingival necrosis resulting from chloroform overextrusion beyond the root canal: A case report",
+    "year": 2024,
+    "page": "e9472；PDF 2、4",
+    "section": "Case presentation and Discussion",
+    "url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1002/ccr3.9472#page=4",
     "role": "supplement",
-    "doi": "10.1111/iej.13686",
+    "doi": "10.1002/ccr3.9472",
+    "pdfPage": 4,
+    "supplemental": true
+   },
+   {
+    "book": "Journal of Conservative Dentistry and Endodontics",
+    "title": "Quantitative evaluation of the apically extruded debris from root canals prepared by single-file rotary and reciprocating file systems: An in vitro study",
+    "year": 2024,
+    "page": "860–865",
+    "section": "Abstract and Results；apical debris extrusion",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11451691/",
+    "role": "supplement",
+    "doi": "10.4103/JCDE.JCDE_275_24",
     "supplemental": true
    }
   ],
@@ -27447,7 +27977,7 @@
  "115-28": {
   "status": "partial",
   "formalStatus": "partial",
-  "explanation": "官答 A。比較研究未顯示活髓牙與壞死牙的電子根尖定位結果有顯著差異。D 對機型的概括也有問題，Root ZX 用阻抗比值，Endex 採測值差。判讀時應留意指的是哪一部定位器。",
+  "explanation": "原卷選 A。比較研究未顯示有無活髓組織造成顯著定位差異。C 涉及心律調節器，相同研究結果不能套用到所有定位器與心臟裝置，Root ZX II 的原廠禁用條文仍適用。D 也需限定機型，Root ZX 採阻抗比值，Endex Plus 採測值差。",
   "references": [
    {
     "book": "Cohen’s Pathways of the Pulp",
@@ -27515,14 +28045,86 @@
     "url": "https://www.jstage.jst.go.jp/article/jjea/14/1/14_42/_pdf/-char/ja#page=2",
     "role": "supplement",
     "supplemental": true
+   },
+   {
+    "book": "International Endodontic Journal",
+    "title": "Influence of electronic apex locators and a gutta-percha heating device on implanted cardiac devices: an in vivo study",
+    "year": 2016,
+    "page": "526–532",
+    "section": "Original Abstract；Results；Romiapex A-15 and Novapex",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/26105663/",
+    "role": "supplement",
+    "doi": "10.1111/iej.12487",
+    "supplemental": true
+   },
+   {
+    "book": "J. Morita",
+    "title": "Root ZX II: Instructions for Use",
+    "year": 2020,
+    "page": "3",
+    "section": "Prohibition",
+    "url": "https://www.morita.com/cms/files/DP-RCM-USA_IFU_M8037-EA-8_20200323-1.pdf?download=1#page=5",
+    "role": "supplement",
+    "pdfPage": 5,
+    "supplemental": true
+   },
+   {
+    "book": "Journal of Endodontics",
+    "title": "Safety of electronic apex locators and pulp testers in patients with implanted cardiac pacemakers or cardioverter/defibrillators",
+    "year": 2006,
+    "page": "848–849",
+    "section": "Table 1 and Results；Root ZX and Endo Analyzer 8005",
+    "url": "https://res-3.cloudinary.com/eugenol/image/upload/Pacemaker_and_Apex_locator_and_Pulp_tester_n4hrmg.pdf#page=3",
+    "role": "supplement",
+    "doi": "10.1016/j.joen.2006.03.005",
+    "pdfPage": 3,
+    "supplemental": true
+   },
+   {
+    "book": "European Journal of Oral Sciences",
+    "title": "In-vivo compatibility between pacemakers and dental equipment",
+    "year": 2018,
+    "page": "309–311",
+    "section": "Tables 2–4；Dental tests and Adverse events",
+    "url": "https://diposit.ub.edu/server/api/core/bitstreams/e75b9ad4-7c23-43a4-8057-c9835ef09dc3/content#page=133",
+    "role": "supplement",
+    "doi": "10.1111/eos.12534",
+    "pdfPage": 133,
+    "supplemental": true
+   },
+   {
+    "book": "International Endodontic Journal",
+    "title": "Accuracy of two electronic apex locators in primary teeth with and without apical resorption: a laboratory study",
+    "year": 2008,
+    "page": "438",
+    "section": "Tables 1–2；Root ZX vs Tri Auto ZX",
+    "url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1111/j.1365-2591.2008.01389.x#page=3",
+    "role": "supplement",
+    "doi": "10.1111/j.1365-2591.2008.01389.x",
+    "pdfPage": 3,
+    "supplemental": true
+   },
+   {
+    "book": "Journal of Clinical Pediatric Dentistry",
+    "title": "Accuracy of an electronic apex locator: a clinical evaluation in primary molars with and without resorption",
+    "year": 2011,
+    "page": "256–257",
+    "section": "Tables 1–2；Results",
+    "url": "https://oss.jocpd.com/files/article/20220728-869/pdf/JOCPD35.3.255.pdf#page=2",
+    "role": "supplement",
+    "doi": "10.17796/jcpd.35.3.7w71656740286960",
+    "pdfPage": 2,
+    "supplemental": true
    }
   ],
   "dispute": {
    "type": "alternative",
-   "note": "官答 A。D 概括第三代電子根尖定位器都採比例測量。Cohen 同段列出的 Root ZX 使用雙頻阻抗比值，Endex Plus 則使用兩次測值的差，因此 D 也有機型反例。",
+   "note": "官答 A。C 的「證實不會影響」與部分人體測試及原廠禁忌不符。D 也有機型差異，Root ZX 採阻抗比值，Endex Plus 採兩次測值的差。",
    "refs": [
     5,
-    6
+    6,
+    7,
+    8
    ]
   }
  },
@@ -27879,24 +28481,26 @@
     "supplemental": true
    },
    {
-    "book": "International Endodontic Journal",
-    "title": "A prospective study of the factors affecting outcomes of nonsurgical root canal treatment: part 1: periapical health",
-    "year": 2011,
-    "page": "586、599",
-    "section": "Methods material (Roth); Table 9, extrusion of sealer",
-    "url": "https://www.aae.org/specialty/wp-content/uploads/sites/2/2017/07/ngnonsurgicaloutcomesperiapicalhealth.pdf#page=17",
+    "book": "Journal of Endodontics",
+    "title": "Apically Extruded Sealers: Fate and Influence on Treatment Outcome",
+    "year": 2016,
+    "page": "244、247",
+    "section": "Tables 1 and 3；fate and outcomes are separate endpoints",
+    "url": "https://asoendonar.com/images/revista/articulo-004.pdf#page=5",
     "role": "supplement",
-    "pdfPage": 17,
+    "doi": "10.1016/j.joen.2015.11.020",
+    "pdfPage": 5,
     "supplemental": true
    },
    {
     "book": "International Endodontic Journal",
     "title": "A prospective study of the factors affecting outcomes of nonsurgical root canal treatment: part 1: periapical health",
     "year": 2011,
-    "page": "605",
-    "section": "Discussion, last paragraph on sealer extrusion",
+    "page": "599、605",
+    "section": "Results；Table 9；Discussion on sealer extrusion",
     "url": "https://www.aae.org/specialty/wp-content/uploads/sites/2/2017/07/ngnonsurgicaloutcomesperiapicalhealth.pdf#page=23",
     "role": "supplement",
+    "doi": "10.1111/j.1365-2591.2011.01872.x",
     "pdfPage": 23,
     "supplemental": true
    }
