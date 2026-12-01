@@ -3783,7 +3783,7 @@
  "106-05": {
   "status": "partial",
   "formalStatus": "verified",
-  "explanation": "官答 B。MB2 開口多在 MB1 的近心、腭側，B 寫作遠心、腭側。A 的 84% 還有研究分母的限制。該研究合併第一及第二大臼齒，在先看到疑似第二開口的 43 顆中有 36 顆可探通。 C 的 Wasti 原文支持一個開口在根內分支。第 6 版 Ingle 表 3 另把同一百分比列在兩冠端根管欄，需以原研究的型態解讀。",
+  "explanation": "官答 B。Cohen 第 11 版從 MB1 與腭側根管口的連線向近心側找 MB2。Tuncer 等在上顎第一 molar 找到 86 個 MB2 開口，其中 65 個在 MB1 遠心腭側、21 個在近心腭側。因此 B 所寫的位置在這批牙反而占多數。 A 的 84% 是 43 顆疑見第二開口者中有 36 顆可探通，樣本混合第一和第二 molar。C 要區分根管開口和根內分支。",
   "references": [
    {
     "book": "Cohen’s Pathways of the Pulp",
@@ -3918,6 +3918,110 @@
     "supplemental": true
    },
    {
+    "book": "Cohen’s Pathways of the Pulp",
+    "title": "Tooth Morphology, Isolation, and Access",
+    "year": 2016,
+    "page": "177",
+    "section": "Chapter 5, Maxillary First Molar, Figures 5-105 and 5-106",
+    "url": "https://www.ncbi.nlm.nih.gov/nlmcatalog/101672609",
+    "role": "supplement",
+    "edition": "11",
+    "pdfPage": 200,
+    "supplemental": true
+   },
+   {
+    "book": "European Journal of Dentistry",
+    "title": "The Location and Accessibility of the Second Mesiobuccal Canal in Maxillary First Molar",
+    "year": 2010,
+    "page": "13–14",
+    "section": "Methods / Results; Figures 2 and 3",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2798784/",
+    "role": "supplement",
+    "pmid": "20046474",
+    "supplemental": true
+   },
+   {
+    "book": "Journal of Endodontics",
+    "title": "Operating Microscope Improves Negotiation of Second Mesiobuccal Canals in Maxillary Molars",
+    "year": 2001,
+    "page": "684–685",
+    "section": "Figure 1; Table 1; Figure 2 and Table 2; Discussion",
+    "url": "https://www.researchgate.net/publication/11639450_Operating_Microscope_Improves_Negotiation_of_Second_Mesiobuccal_Canals_in_Maxillary_Molars",
+    "role": "supplement",
+    "pmid": "11639450",
+    "doi": "10.1097/00004770-200111000-00008",
+    "supplemental": true
+   },
+   {
+    "book": "Cohen’s Pathways of the Pulp",
+    "title": "Tooth Morphology, Isolation, and Access",
+    "year": 2016,
+    "page": "177",
+    "section": "Chapter 5, Maxillary First Molar, paragraph immediately before Figure 5-105",
+    "url": "https://www.ncbi.nlm.nih.gov/nlmcatalog/101672609",
+    "role": "supplement",
+    "edition": "11",
+    "pdfPage": 200,
+    "supplemental": true
+   },
+   {
+    "book": "Journal of Endodontics",
+    "title": "Operating Microscope Improves Negotiation of Second Mesiobuccal Canals in Maxillary Molars",
+    "year": 2001,
+    "page": "684–685",
+    "section": "Table 1 and Discussion, apparent orifices versus a true canal",
+    "url": "https://www.researchgate.net/publication/11639450_Operating_Microscope_Improves_Negotiation_of_Second_Mesiobuccal_Canals_in_Maxillary_Molars",
+    "role": "supplement",
+    "pmid": "11639450",
+    "doi": "10.1097/00004770-200111000-00008",
+    "supplemental": true
+   },
+   {
+    "book": "International Journal of Scientific Study",
+    "title": "Internal Root Morphology of Maxillary First and Second Molars of South Indian Population by Canal Staining and Clearing Technique",
+    "year": 2016,
+    "page": "145",
+    "section": "Results, Table 1, MB root row",
+    "url": "https://www.ijss-sn.com/uploads/2/0/1/5/20153321/ijss_mar_oa28.pdf#page=3",
+    "role": "supplement",
+    "supplemental": true
+   },
+   {
+    "book": "European Endodontic Journal",
+    "title": "Mesiobuccal Root Canal Morphology of Maxillary First Molars in a Brazilian Sub-Population - A Micro-CT Study",
+    "year": 2020,
+    "page": "107",
+    "section": "Results, Tables 2–3, Number of orifices in the pulp chamber",
+    "url": "https://www.eurendodj.com/index.php/pub/article/download/113/113/113#page=3",
+    "role": "supplement",
+    "doi": "10.14744/eej.2020.29291",
+    "pmid": "32766519",
+    "supplemental": true
+   },
+   {
+    "book": "European Journal of Dentistry",
+    "title": "Root canal morphology of South Asian Indian maxillary molar teeth",
+    "year": 2015,
+    "page": "139",
+    "section": "Table 2 (continued), Wasti 2001 row, n=30, Types I and V",
+    "url": "https://www.thieme-connect.com/products/ejournals/pdf/10.4103/1305-7456.149662.pdf#page=7",
+    "role": "supplement",
+    "doi": "10.4103/1305-7456.149662",
+    "pmid": "25713497",
+    "supplemental": true
+   },
+   {
+    "book": "Ingle’s Endodontics",
+    "title": "Preparation of Coronal and Radicular Spaces",
+    "year": 2008,
+    "page": "897",
+    "section": "Ch. 27 Table 3, Wasti row, two retrospective summary columns",
+    "url": "https://www.ncbi.nlm.nih.gov/nlmcatalog/101486251",
+    "role": "supplement",
+    "edition": "6",
+    "supplemental": true
+   },
+   {
     "book": "Ingle’s Endodontics",
     "edition": "6",
     "year": 2008,
@@ -3931,15 +4035,21 @@
   ],
   "textbookSupport": "Cohen 12e 書頁 218（PDF 231）指出 MB2 在 MB1 的近心、腭側，因此 B 所稱遠心錯誤。",
   "dispute": {
-   "type": "condition",
-   "note": "官答 B。A 的 84% 來自先找到疑似 MB2 開口的 43 顆，包含第一、第二 molar。C 的 16.7% 可對應 Wasti 的遠頰根由一管分成兩支；Ingle 第 6 版表 3 把同一數值也列在兩個冠端開口欄，與原研究描述有出入。",
+   "type": "alternative",
+   "note": "官答 B。Cohen 第 11 版從 MB1 與腭側根管口的連線向近心側找 MB2。Tuncer 等在上顎第一 molar 找到 86 個 MB2 開口，其中 65 個在 MB1 遠心腭側、21 個在近心腭側。因此 B 所寫的位置在這批牙反而占多數。",
    "refs": [
     8,
     9,
     10,
     11,
     5,
-    6
+    6,
+    12,
+    13,
+    14,
+    2,
+    3,
+    4
    ]
   }
  },
@@ -9560,6 +9670,29 @@
     "supplemental": true
    },
    {
+    "book": "Brazilian Dental Journal",
+    "title": "Root Form and Canal Anatomy of Maxillary First Premolars",
+    "year": 1991,
+    "page": "91",
+    "section": "Results, joint counts for roots and canals; Figure 1",
+    "url": "https://bradent.ro/wp-content/uploads/2014/03/Three-rooted-maxillary-premolar.pdf#page=5",
+    "role": "supplement",
+    "pmid": "1290917",
+    "supplemental": true
+   },
+   {
+    "book": "BMC Oral Health",
+    "title": "Root form and canal morphology of maxillary first premolars of a Yemeni population",
+    "year": 2018,
+    "page": "3–4",
+    "section": "Results; Table 1, root number and Vertucci types",
+    "url": "https://link.springer.com/article/10.1186/s12903-018-0555-x",
+    "role": "supplement",
+    "doi": "10.1186/s12903-018-0555-x",
+    "pmid": "29855300",
+    "supplemental": true
+   },
+   {
     "book": "Scientific Reports",
     "title": "Root and canal configurations of maxillary first premolars in 22 countries using two classification systems: a multinational cross-sectional study",
     "year": 2025,
@@ -9568,6 +9701,18 @@
     "url": "https://www.nature.com/articles/s41598-025-02669-6",
     "role": "supplement",
     "doi": "10.1038/s41598-025-02669-6",
+    "supplemental": true
+   },
+   {
+    "book": "Endodontics & Dental Traumatology",
+    "title": "Root form and canal anatomy of maxillary first premolars in a southern Chinese population",
+    "year": 1987,
+    "page": "130",
+    "section": "Original abstract, Hong Kong sample; full text was not read",
+    "url": "https://onlinelibrary.wiley.com/doi/abs/10.1111/j.1600-9657.1987.tb00614.x",
+    "role": "supplement",
+    "doi": "10.1111/j.1600-9657.1987.tb00614.x",
+    "pmid": "3476301",
     "supplemental": true
    }
   ],
@@ -10373,6 +10518,18 @@
     "url": "https://hodsollhousedental.co.uk/wp-content/uploads/2014/01/friedman-phase-1-initial-treatment.pdf",
     "doi": "10.1097/00004770-200312000-00001",
     "role": "supplement",
+    "supplemental": true
+   },
+   {
+    "book": "International Endodontic Journal",
+    "title": "Time-course and risk analyses of the development and healing of chronic apical periodontitis in man",
+    "year": 1996,
+    "page": "151–152",
+    "section": "PAI endpoints in Methods; Table 2 and Tables 3–4",
+    "url": "https://onlinelibrary.wiley.com/doi/10.1111/j.1365-2591.1996.tb01361.x",
+    "role": "supplement",
+    "pmid": "9206419",
+    "doi": "10.1111/j.1365-2591.1996.tb01361.x",
     "supplemental": true
    },
    {
@@ -11723,6 +11880,29 @@
     "page": "16–24",
     "section": "Discussion, severity vs factors facilitating extrusion",
     "url": "https://doi.org/10.1016/j.joen.2016.09.023",
+    "role": "supplement",
+    "supplemental": true
+   },
+   {
+    "title": "The frequency of sodium hypochlorite extrusion during root canal treatment: an observational clinical study",
+    "book": "Australian Dental Journal",
+    "year": 2022,
+    "page": "S59–S62",
+    "pdfPage": 4,
+    "section": "67(Suppl 1):S57–S64，Methods、Table 2、Fig. 1，單一濃度及疑似外逸計數",
+    "url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1111/adj.12924#page=4",
+    "doi": "10.1111/adj.12924",
+    "role": "supplement",
+    "supplemental": true
+   },
+   {
+    "title": "Use of a 660-nm Laser to Aid in the Healing of Necrotic Alveolar Mucosa Caused by Extruded Sodium Hypochlorite: A Case Report",
+    "book": "Journal of Endodontics",
+    "year": 2015,
+    "page": "1899–1902",
+    "section": "41(11)，出版社摘要及 Case Report 預覽，1% 外逸",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/26371982/",
+    "doi": "10.1016/j.joen.2015.07.011",
     "role": "supplement",
     "supplemental": true
    },
@@ -18240,6 +18420,28 @@
     "supplemental": true
    },
    {
+    "title": "The Vital Illusion: Cone-Beam Computed Tomography (CBCT)-Tracked Evolution of Periapical Cemento-Osseous Dysplasia",
+    "book": "Cureus",
+    "year": 2026,
+    "page": "18(7):e113758",
+    "section": "Fig. 2D/E，Table 1，13.5 個月原始追蹤；Discussion 第一段",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13428193/#T1",
+    "doi": "10.7759/cureus.113758",
+    "role": "supplement",
+    "supplemental": true
+   },
+   {
+    "title": "The prevalence of idiopathic osteosclerosis and condensing osteitis in Zagreb population",
+    "book": "Acta Clinica Croatica",
+    "year": 2012,
+    "page": "574–575",
+    "pdfPage": 2,
+    "section": "Patients and Methods／Table 1；觀察牙況已納入放射影判定",
+    "url": "https://hrcak.srce.hr/file/158841#page=2",
+    "role": "supplement",
+    "supplemental": true
+   },
+   {
     "book": "Cohen’s Pathways of the Pulp",
     "edition": "12",
     "pdfPage": 106,
@@ -18548,6 +18750,40 @@
     "pmid": "34403513",
     "url": "https://doi.org/10.1111/iej.13611",
     "role": "review"
+   },
+   {
+    "title": "Treatment of Periodontal Destruction Associated With a Cemental Tear Using Minimally Invasive Surgery",
+    "book": "Journal of Periodontology",
+    "year": 2000,
+    "page": "1761–1766",
+    "section": "71(11)，病例原摘要，三個月探診深度變化",
+    "url": "https://doi.org/10.1902/jop.2000.71.11.1761",
+    "doi": "10.1902/jop.2000.71.11.1761",
+    "role": "supplement",
+    "supplemental": true
+   },
+   {
+    "title": "Cemental Tear: A Risk Factor in Periodontal Attachment Loss",
+    "book": "Journal of Periodontology",
+    "year": 1996,
+    "page": "583–588",
+    "section": "67(6)，出版社原摘要，同一顆牙的撕裂面和相對完整面",
+    "url": "https://aap.onlinelibrary.wiley.com/doi/abs/10.1902/jop.1996.67.6.583",
+    "doi": "10.1902/jop.1996.67.6.583",
+    "role": "supplement",
+    "supplemental": true
+   },
+   {
+    "title": "Histopathology, Diagnosis, Management and Treatment Outcomes of Cemental Tears: A Retrospective Observational Cohort Study",
+    "book": "International Endodontic Journal",
+    "year": 2026,
+    "page": "619–620",
+    "pdfPage": 7,
+    "section": "Results／Table 1: Pulpal status，未做根管治療的 14 顆",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12977937/pdf/#page=7",
+    "doi": "10.1111/iej.70087",
+    "role": "supplement",
+    "supplemental": true
    }
   ],
   "textbookSupport": "Cohen 12e 書頁 858（PDF 871）：狹窄、局部的深囊袋是警訊，不能單獨當成必要條件。"
@@ -20555,6 +20791,28 @@
     "supplemental": true,
     "url": "https://doi.org/10.3109/02844318409052849",
     "role": "supplement"
+   },
+   {
+    "title": "Guidelines for Periradicular Surgery",
+    "book": "Royal College of Surgeons of England",
+    "year": 2020,
+    "page": "12",
+    "pdfPage": 14,
+    "section": "Operative management／Hard tissue management",
+    "url": "https://www.rcseng.ac.uk/-/media/Files/RCS/FDS/Publications/Periradicular_Surgery_Guidelines_2020.pdf#page=14",
+    "role": "supplement",
+    "supplemental": true
+   },
+   {
+    "title": "The effect of heat on bone regeneration: An experimental study in the rabbit using the bone growth chamber",
+    "book": "Journal of Oral and Maxillofacial Surgery",
+    "year": 1984,
+    "page": "705–711",
+    "section": "42(11)，原刊摘要：三溫 × 1 min 比較",
+    "url": "https://www.sciencedirect.com/science/article/pii/0278239184904178",
+    "doi": "10.1016/0278-2391(84)90417-8",
+    "role": "supplement",
+    "supplemental": true
    }
   ],
   "dispute": {
@@ -20598,6 +20856,29 @@
     "role": "textbook",
     "page": "564",
     "chapter": "Chapter 22 Injuries to the Primary Dentition"
+   },
+   {
+    "title": "European Society of Endodontology position statement: endodontic management of traumatized permanent teeth",
+    "book": "International Endodontic Journal",
+    "year": 2021,
+    "page": "1473–1481",
+    "section": "54(9)，Table 2；Luxation injuries；Pulp testing",
+    "url": "https://onlinelibrary.wiley.com/doi/full/10.1111/iej.13543",
+    "doi": "10.1111/iej.13543",
+    "role": "supplement",
+    "supplemental": true
+   },
+   {
+    "title": "Endodontic pulp revitalization in traumatized necrotic immature permanent incisors: Early failures and long-term outcomes—A longitudinal cohort study",
+    "book": "International Endodontic Journal",
+    "year": 2022,
+    "page": "637–638",
+    "pdfPage": 9,
+    "section": "55:630–645，Successful pulp revitalization／Radiographic evidence；25 complete, 7 partial, 3 open",
+    "url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1111/iej.13735#page=9",
+    "doi": "10.1111/iej.13735",
+    "role": "supplement",
+    "supplemental": true
    },
    {
     "book": "Endodontics & Dental Traumatology",
@@ -24196,9 +24477,9 @@
   ]
  },
  "113-10": {
-  "status": "verified",
+  "status": "partial",
   "formalStatus": "verified",
-  "explanation": "緩激肽、組織胺可活化痛覺傳入纖維，物質P可使其敏化。CGRP在所附資料中是感覺神經釋出的血管擴張胜肽，因此本題選C。",
+  "explanation": "CGRP 可由感覺神經釋出，也能作用於神經元。大鼠離體三叉神經元遇 CGRP 後，對 capsaicin 的內向電流增強，加入 CGRP 受體拮抗劑可阻斷這種增強（圖 3、4）。人體 molar 牙髓也驗出 CGRP 受體 mRNA，但未直接定位到牙髓痛覺神經末梢。 原卷選 C，依據的是教材中 CGRP 由牙髓感覺神經釋出、參與血管反應的描述。",
   "references": [
    {
     "book": "Cohen’s Pathways of the Pulp",
@@ -24276,8 +24557,47 @@
     "role": "supplement",
     "pdfPage": 5,
     "supplemental": true
+   },
+   {
+    "book": "Pain",
+    "title": "Neuronal-immune axis alters pain and sensory afferent damage during dental pulp injury",
+    "year": 2024,
+    "page": "392–403",
+    "section": "Fig. 2A–C, G and §3.2（作者公開早刊 PDF pp.4–5）",
+    "url": "https://projects.iq.harvard.edu/sites/projects.iq.harvard.edu/files/chiu/files/erdogan_et_al_pain_2023.pdf#page=5",
+    "role": "supplement",
+    "doi": "10.1097/j.pain.0000000000003029",
+    "pmid": "37903298",
+    "pdfPage": 5,
+    "supplemental": true
+   },
+   {
+    "book": "Journal of Dental Research",
+    "title": "Effects of CGRP-Primed Dental Pulp Stem Cells on Trigeminal Sensory Neurons",
+    "year": 2021,
+    "page": "1273–1280",
+    "section": "Abstract；CXCL1/CXCL8–CXCR2 and trigeminal neuronal response",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/33840300/",
+    "role": "supplement",
+    "doi": "10.1177/00220345211004872",
+    "pmid": "33840300",
+    "supplemental": true
    }
-  ]
+  ],
+  "dispute": {
+   "type": "condition",
+   "note": "官答 C。題幹只寫「作用於痛覺傳入纖維」。考前已有離體大鼠三叉神經元對 CGRP 產生直接反應的研究，因此若泛指感覺神經元，C 不能一概排除。直接作用在人類牙髓內神經末梢仍缺同等證據。",
+   "refs": [
+    1,
+    6,
+    2,
+    3,
+    4,
+    5,
+    7,
+    8
+   ]
+  }
  },
  "113-11": {
   "status": "verified",
@@ -24692,7 +25012,7 @@
     "year": 1996,
     "page": "1586–1587",
     "section": "Fig. 2A–D and Results: Erupted, intact teeth",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/8906127/",
+    "url": "https://citeseerx.ist.psu.edu/document?doi=af346c2218edb0f917cd00cca33c3df73d230758&repid=rep1&type=pdf#page=3",
     "role": "supplement",
     "doi": "10.1177/00220345960750081001",
     "pmid": "8906127",
@@ -24708,6 +25028,17 @@
     "role": "supplement",
     "doi": "10.4149/BLL_2018_047",
     "pdfPage": 2,
+    "supplemental": true
+   },
+   {
+    "book": "Acta Physiologica Scandinavica",
+    "title": "Perivascular dendritic cells of the human dental pulp",
+    "year": 1997,
+    "page": "165–167",
+    "section": "Figs. 1–2 and Table 2; Results",
+    "url": "https://doi.org/10.1046/j.1365-201X.1997.584337000.x",
+    "role": "supplement",
+    "doi": "10.1046/j.1365-201X.1997.584337000.x",
     "supplemental": true
    }
   ]
@@ -26450,6 +26781,40 @@
     "pmid": "34403513",
     "url": "https://doi.org/10.1111/iej.13611",
     "role": "review"
+   },
+   {
+    "title": "Treatment of Periodontal Destruction Associated With a Cemental Tear Using Minimally Invasive Surgery",
+    "book": "Journal of Periodontology",
+    "year": 2000,
+    "page": "1761–1766",
+    "section": "71(11)，病例原摘要，三個月探診深度變化",
+    "url": "https://doi.org/10.1902/jop.2000.71.11.1761",
+    "doi": "10.1902/jop.2000.71.11.1761",
+    "role": "supplement",
+    "supplemental": true
+   },
+   {
+    "title": "Cemental Tear: A Risk Factor in Periodontal Attachment Loss",
+    "book": "Journal of Periodontology",
+    "year": 1996,
+    "page": "583–588",
+    "section": "67(6)，出版社原摘要，同一顆牙的撕裂面和相對完整面",
+    "url": "https://aap.onlinelibrary.wiley.com/doi/abs/10.1902/jop.1996.67.6.583",
+    "doi": "10.1902/jop.1996.67.6.583",
+    "role": "supplement",
+    "supplemental": true
+   },
+   {
+    "title": "Histopathology, Diagnosis, Management and Treatment Outcomes of Cemental Tears: A Retrospective Observational Cohort Study",
+    "book": "International Endodontic Journal",
+    "year": 2026,
+    "page": "619–620",
+    "pdfPage": 7,
+    "section": "Results／Table 1: Pulpal status，未做根管治療的 14 顆",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12977937/pdf/#page=7",
+    "doi": "10.1111/iej.70087",
+    "role": "supplement",
+    "supplemental": true
    }
   ],
   "textbookSupport": "Cohen 12e 書頁 858、945：局部深窄牙周囊袋是可疑表現，探查手術可明確看見裂紋。"
@@ -26554,6 +26919,50 @@
     "pdfPage": 858,
     "role": "supplement",
     "section": "Direct pulp capping／MTA layer, 0.5–1 mm",
+    "supplemental": true
+   },
+   {
+    "book": "Cohen’s Pathways of the Pulp",
+    "title": "Cohen’s Pathways of the Pulp",
+    "year": 2021,
+    "page": "928",
+    "section": "Ch. 24 — Treatment Recommendations, Pulp Capping and Pulpotomy, Step 5",
+    "pdfPage": 941,
+    "edition": "12",
+    "chapter": "24 Vital Pulp Therapy",
+    "role": "textbook"
+   },
+   {
+    "book": "The Reference Manual of Pediatric Dentistry",
+    "title": "Pulp Therapy for Primary and Immature Permanent Teeth",
+    "year": 2022,
+    "page": "419",
+    "section": "Vital pulp therapy for immature permanent teeth；Direct pulp cap and Partial pulpotomy for carious/traumatic exposures",
+    "url": "https://staging.aapd.org/globalassets/media/policies_guidelines/bp_pulptherapy.pdf#page=5",
+    "role": "supplement",
+    "pdfPage": 5,
+    "supplemental": true
+   },
+   {
+    "book": "Dentsply Sirona",
+    "title": "ProRoot MTA Directions for Use, Rev. 05",
+    "year": 2017,
+    "page": "4/6",
+    "section": "6.6 Pulp capping, Step 5; compare 6.7 on p5 for primary tooth pulpotomy",
+    "url": "https://www.dentsplysirona.com/content/dam/dentsply/pim/manufacturer/Endodontics/Obturation_Materials_and_Instruments/Cements/ProRoot_MTA_Root_Repair_Material/END-NAM-DFU-PROROOT-MTA-MASTER-EN.pdf#page=4",
+    "role": "supplement",
+    "pdfPage": 4,
+    "supplemental": true
+   },
+   {
+    "book": "American Journal of Dentistry",
+    "title": "Histological evaluation of mineral trioxide aggregate and calcium hydroxide in direct pulp capping of human immature permanent teeth",
+    "year": 2008,
+    "page": "262",
+    "section": "Methods, allocation of immature permanent premolars to WMTA or calcium hydroxide",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/18795524/",
+    "role": "supplement",
+    "pmid": 18795524,
     "supplemental": true
    }
   ],
@@ -28651,7 +29060,7 @@
  "114-23": {
   "status": "unresolved",
   "formalStatus": "unresolved",
-  "explanation": "官答 B（腭側）。先選鄰近中門齒為參照，觀察多生牙影像在 A、B 兩片的相對位移，再與已知管球移向比較。同向指向腭側，反向指向頰側。原卷第 7 頁未記錄第二次投照的管球方向，目前仍無法從這組題片獨立驗出 B。詳見 Ingle 圖 9A-8，以及另一病例如何在第 38 頁圖 2 記錄投照方向。",
+  "explanation": "原卷第 7 頁的兩張片只標 A、B，公布答案為 B（腭側）。判讀時須選同一冠部標誌，觀察它相對鄰牙移向何方，並知道管球如何移動。同向才支持冠部標誌在腭側。若題意是整顆多生牙的軸向，還要分別定位其牙冠與根尖。尚未找到能確認這一對影像投照方向的原圖說。 Primosch 第 208 頁圖 9 是有記載管球移向的另一病例，可用來練習此原理。",
   "references": [
    {
     "book": "Ingle’s Endodontics",
@@ -28678,6 +29087,15 @@
     "section": "圖 2，另一病例的根尖片與水平管球移位圖說",
     "year": 2005,
     "url": "https://www.um.edu.mt/library/oar/handle/123456789/15711",
+    "role": "supplement",
+    "supplemental": true
+   },
+   {
+    "book": "114 年度專科醫師甄審筆試題目與解答",
+    "title": "第 23 題原卷",
+    "year": 2025,
+    "page": "7",
+    "section": "A/B 兩張牙片與公布答案",
     "role": "supplement",
     "supplemental": true
    },
@@ -30561,9 +30979,9 @@
   "textbookSupport": "Principles 6e p.240、Ingle 7e p.873 同樣把 Melton 第二類描述為分號狀，並說明 C 形下顎第一小臼齒的根面溝多偏舌側。"
  },
  "115-06": {
-  "status": "verified",
+  "status": "partial",
   "formalStatus": "verified",
-  "explanation": "所附上顎側門齒異常病例整理中，齒中齒的報告較腭側牙齦溝多，與 C 敘述的次序相反，因此選 C。這項排序限於所整理的病例報告，不能當作一般人群的發生率。",
+  "explanation": "此項把特定族群的形態頻率當成一般通則。北印度以同一批 CBCT 比較 326 顆上顎側門齒，齒中齒 30 顆（9.2%），腭側牙根發育溝 12 顆（3.68%）。另一份印度南部研究以臨床和二維影像檢查，1,116 人中腭側牙根發育溝 12 人、齒中齒 9 人，次序相反。兩種異常誰較常見會隨族群、檢查方法和定義而變，本題選錯誤的 C。",
   "references": [
    {
     "book": "Ingle’s Endodontics",
@@ -30617,6 +31035,30 @@
     "role": "supplement"
    },
    {
+    "book": "Journal of Conservative Dentistry",
+    "title": "Prevalence of dens invaginatus and palatogingival groove in North India: A cone-beam computed tomography-based study",
+    "year": 2022,
+    "page": "308",
+    "section": "Table 1 and Results, prevalence by tooth vs individual",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9274700/#T1",
+    "role": "supplement",
+    "doi": "10.4103/jcd.jcd_46_22",
+    "pdfPage": 3,
+    "supplemental": true
+   },
+   {
+    "book": "Journal of Clinical and Diagnostic Research",
+    "title": "Prevalence of Dental Anomalies in Maxillary Lateral Incisors: An Institutional Cross-sectional Study from Karnataka",
+    "year": 2024,
+    "page": "ZC51",
+    "section": "Table/Figs. 1–2; 1,116 participants assessed clinically and with 2D imaging",
+    "url": "https://doi.org/10.7860/JCDR/2024/66233.18951",
+    "role": "supplement",
+    "doi": "10.7860/JCDR/2024/66233.18951",
+    "pdfPage": 2,
+    "supplemental": true
+   },
+   {
     "book": "World Journal of Clinical Cases",
     "title": "Intentional replantation combined root resection therapy for the treatment of type III radicular groove with two roots: A case report",
     "year": 2022,
@@ -30627,8 +31069,40 @@
     "doi": "10.12998/wjcc.v10.i20.6991",
     "pdfPage": 12,
     "supplemental": true
+   },
+   {
+    "book": "Frontiers in Oral Health",
+    "title": "Three-year follow-up case report: root canal treatment combined with intentional replantation for treating type III palatogingival groove in a maxillary lateral incisor",
+    "year": 2025,
+    "page": "4–5",
+    "section": "Section 2.3; Fig. 2B shows to apical foramen; Fig. 3I–K shows 36-month follow-up",
+    "url": "https://www.frontiersin.org/journals/oral-health/articles/10.3389/froh.2024.1467327/full",
+    "role": "supplement",
+    "doi": "10.3389/froh.2024.1467327",
+    "supplemental": true
+   },
+   {
+    "book": "Journal of Clinical and Experimental Dentistry",
+    "title": "Study of the intentional replantation procedure used to treat a tooth with a palatogingival groove: A case report",
+    "year": 2022,
+    "page": "e207–e208",
+    "section": "Figs. 2h–m, 3a–e; case report, relapse at 25 months",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8842287/pdf/#page=4",
+    "role": "supplement",
+    "doi": "10.4317/jced.59099",
+    "pdfPage": 4,
+    "supplemental": true
    }
-  ]
+  ],
+  "dispute": {
+   "type": "condition",
+   "note": "官答選 C。北印度以 326 顆上顎側門齒為分母，齒中齒較多；印度南部用另一種方法檢查 1,116 人，則是腭側牙根發育溝較多。解讀「較常見」須同時看研究族群、檢查方式與分母。",
+   "refs": [
+    5,
+    6,
+    0
+   ]
+  }
  },
  "115-07": {
   "status": "verified",
@@ -31655,6 +32129,30 @@
     "role": "textbook"
    },
    {
+    "book": "Journal of Endodontics",
+    "title": "Accuracy of High-resolution Small-volume Cone-Beam Computed Tomography in the Diagnosis of Vertical Root Fracture: An In Vivo Analysis",
+    "year": 2020,
+    "page": "1061–1062",
+    "section": "Tables 3–4, exploratory surgery reference standard",
+    "url": "https://doi.org/10.1016/j.joen.2020.04.015",
+    "role": "supplement",
+    "doi": "10.1016/j.joen.2020.04.015",
+    "pdfPage": 3,
+    "supplemental": true
+   },
+   {
+    "book": "Journal of Endodontics",
+    "title": "Comparing the In Vivo Diagnostic Accuracy of Digital Periapical Radiography with Cone-beam Computed Tomography for the Detection of Vertical Root Fracture",
+    "year": 2014,
+    "page": "1527–1528",
+    "section": "Tables 3–4 and Discussion, blinded comparison with microscopic inspection after extraction",
+    "url": "https://www.adm.org.mx/backup/biblioteca/journal-of-endodontics/2014/COMPARING%20THE%20IN%20VIVO3.pdf#page=4",
+    "role": "supplement",
+    "doi": "10.1016/j.joen.2014.05.011",
+    "pdfPage": 4,
+    "supplemental": true
+   },
+   {
     "book": "International Endodontic Journal",
     "title": "Evaluation of three imaging techniques for the detection of vertical root fractures in the absence and presence of gutta-percha root fillings",
     "year": 2012,
@@ -31663,6 +32161,17 @@
     "url": "https://orca.cardiff.ac.uk/id/eprint/33118/",
     "role": "supplement",
     "doi": "10.1111/j.1365-2591.2012.02062.x",
+    "supplemental": true
+   },
+   {
+    "book": "Egyptian Journal of Radiology and Nuclear Medicine",
+    "title": "Detection of simulated vertical root fractures; which is better multi-detector computed tomography or cone beam computed tomography?",
+    "year": 2018,
+    "page": "60–65",
+    "section": "Publisher Results / abstract；64 extracted posterior teeth",
+    "url": "https://www.sciencedirect.com/science/article/pii/S0378603X17301316",
+    "role": "supplement",
+    "doi": "10.1016/j.ejrnm.2017.07.003",
     "supplemental": true
    }
   ]
@@ -32018,13 +32527,15 @@
     "supplemental": true
    },
    {
-    "book": "Ingle’s Endodontics",
-    "edition": "6",
-    "page": "929",
-    "pdfPage": 53,
-    "section": "Electronic working length determination with apical resorption",
-    "chapter": "Chapter 27: Preparation of Coronal and Radicular Spaces",
+    "book": "European Journal of Paediatric Dentistry",
+    "title": "Influence of simulated apical resorption following orthodontic treatment on working length determination: an in vitro study",
+    "year": 2014,
+    "page": "290",
+    "section": "Table 1, paired intact vs simulated external apical root resorption and Figure 2",
+    "url": "https://www.ejpd.eu/abstract-pubmed/influence-of-simulated-apical-resorption-following-orthodontic-treatment-on-working-length-determination-an-in-vitro-study/",
     "role": "supplement",
+    "pmid": 25306146,
+    "pdfPage": 3,
     "supplemental": true
    },
    {
@@ -32050,6 +32561,28 @@
     "doi": "10.17796/jcpd.35.3.7w71656740286960",
     "pdfPage": 2,
     "supplemental": true
+   },
+   {
+    "book": "Journal of Clinical Pediatric Dentistry",
+    "title": "Evaluation of accuracy of an electronic apex locator in presence of sodium hypochlorite in primary teeth with and without resorption",
+    "year": 2023,
+    "page": "152",
+    "section": "Tables 1–2; stratification by resorption and irrigant",
+    "url": "https://oss.jocpd.com/files/article/20231103-161/pdf/JOCPD2023041302.pdf#page=3",
+    "role": "supplement",
+    "doi": "10.22514/jocpd.2023.089",
+    "pdfPage": 3,
+    "supplemental": true
+   },
+   {
+    "book": "Ingle’s Endodontics",
+    "edition": "6",
+    "page": "929",
+    "pdfPage": 53,
+    "section": "Electronic working length determination with apical resorption",
+    "chapter": "Chapter 27: Preparation of Coronal and Radicular Spaces",
+    "supplemental": true,
+    "role": "supplement"
    },
    {
     "book": "Cohen’s Pathways of the Pulp",
