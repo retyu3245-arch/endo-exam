@@ -62,12 +62,33 @@
     "signature": "ee82f46c1c67e62cb7756c27c4b0091305375d96066589241a5d9a056f96dc1c",
     "pages": 480
   },
+  "ingle6ch5": {
+    "title": "Ingle’s Endodontics · Chapter 5",
+    "edition": "6",
+    "size": 8457316,
+    "signature": "8e12dfded06e5a84dcf751cbbbcb4201b775cc7e81f2c5527cd872b5a3b4e082",
+    "pages": 33
+  },
   "ingle6ch6": {
     "title": "Ingle’s Endodontics · Chapter 6",
     "edition": "6",
     "size": 13997534,
     "signature": "0748885e0af7abe2d2891c4fd831288b898c18bc18807b245af5f2fdc404c012",
     "pages": 70
+  },
+  "ingle6ch8": {
+    "title": "Ingle’s Endodontics · Chapter 8",
+    "edition": "6",
+    "size": 8816065,
+    "signature": "04c1ec29eb87eb175acb9da4c24da94b77c422a35e1e5becdc0a8ba374718291",
+    "pages": 34
+  },
+  "ingle6ch18": {
+    "title": "Ingle’s Endodontics · Chapter 18",
+    "edition": "6",
+    "size": 5140171,
+    "signature": "092afe7e07631890190db8ff120c2e5774b9638009ac1764f48ac6a826074dd6",
+    "pages": 22
   },
   "ingle6ch24": {
     "title": "Ingle’s Endodontics · Chapter 24",
@@ -83,12 +104,33 @@
     "signature": "405193f2912fcca0e9edb225243acc90b77f4272cafc665d47994534beeef548",
     "pages": 115
   },
+  "ingle6ch32": {
+    "title": "Ingle’s Endodontics · Chapter 32",
+    "edition": "6",
+    "size": 18136738,
+    "signature": "b2bcf724e207f919391038431368427dccb8dde76d8c4da4d6e9f67a9f9b0224",
+    "pages": 71
+  },
   "ingle6ch33": {
     "title": "Ingle’s Endodontics · Chapter 33",
     "edition": "6",
     "size": 17358898,
     "signature": "73df0a0eb687bc27b853b95d26317ebe62d1907798b99e54dc61d02eda174510",
     "pages": 62
+  },
+  "ingle6ch36": {
+    "title": "Ingle’s Endodontics · Chapter 36",
+    "edition": "6",
+    "size": 7079437,
+    "signature": "a9d9cf962dd0f9de87856c87cc530e4fc91696141f96612ab694e1342ffbc1cd",
+    "pages": 28
+  },
+  "ingle6ch40": {
+    "title": "Ingle’s Endodontics · Chapter 40",
+    "edition": "6",
+    "size": 11649389,
+    "signature": "b22ddf0e32270e201bf9e0d48003063b25a35840b6730d2fd930f2285191554c",
+    "pages": 43
   },
   "endodontology2": {
     "title": "Textbook of Endodontology",

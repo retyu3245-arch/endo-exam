@@ -16,7 +16,7 @@
     const versions = editions.get(name);
     const edition = String(ref.edition || "");
     if (name === "ingle's endodontics" && edition === "6") {
-      const chapter = /^Chapter (6|24|27|33):/i.exec(ref.chapter || "");
+      const chapter = /^Chapter (5|6|8|18|24|27|32|33|36|40):/i.exec(ref.chapter || "");
       return chapter ? "ingle6ch" + chapter[1] : "";
     }
     if (!versions || !Object.hasOwn(versions, edition)) return "";
