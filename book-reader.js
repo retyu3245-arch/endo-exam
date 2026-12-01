@@ -6,8 +6,16 @@
   function keyFor(ref) {
     const name = String(ref.book || "").toLowerCase();
     if (/seltzer|bender/.test(name) && /2002/.test(String(ref.edition || ""))) return "dentalpulp2002";
-    if (/pathways/.test(name)) return "pathways";
-    if (/ingle/.test(name)) return "ingle";
+    if (/pathways/.test(name)) {
+      const edition = String(ref.edition || "12").match(/\d+/)?.[0];
+      if (edition === "12") return "pathways";
+      return ["10", "11"].includes(edition) ? "pathways" + edition : "";
+    }
+    if (/ingle/.test(name)) {
+      const edition = String(ref.edition || "7").match(/\d+/)?.[0];
+      if (edition === "7") return "ingle";
+      return edition === "6" && /^Chapter 6:/.test(ref.chapter || "") ? "ingle6ch6" : "";
+    }
     if (/principles.*practice/.test(name) && String(ref.edition || "6").match(/\d+/)?.[0] === "6") return "principles";
     if (/atlas.*traumatic|traumatic.*atlas/.test(name)) return "trauma";
     return "";
@@ -74,7 +82,7 @@
       if (!file) return;
       status.textContent = "正在核對版本…";
       try {
-        catalog ||= fetch("./data/books.json").then(res => {
+        catalog ||= fetch("./data/books.json", { cache: "no-cache" }).then(res => {
           if (!res.ok) throw Error("load");
           return res.json();
         }).catch(error => { catalog = undefined; throw error; });

@@ -28,5 +28,23 @@
     "edition": "2002",
     "size": 297173964,
     "signature": "c78ed35abfe9d26393985a569c7ee147f631dd1d500bbcd4a5381a729dea2182"
+  },
+  "pathways10": {
+    "title": "Cohen’s Pathways of the Pulp",
+    "edition": "10",
+    "size": 103662569,
+    "signature": "9aaf5ef464ac96376789fdd5cf6ac965d93ef64b430db28beb244ff8ac6660ca"
+  },
+  "pathways11": {
+    "title": "Cohen’s Pathways of the Pulp",
+    "edition": "11",
+    "size": 214085773,
+    "signature": "89f770208ceeaf8a905a8680d57e6ebaa345cf0d5a9bbb1b24a8bc9b02b625ef"
+  },
+  "ingle6ch6": {
+    "title": "Ingle’s Endodontics · Chapter 6",
+    "edition": "6",
+    "size": 13997534,
+    "signature": "0748885e0af7abe2d2891c4fd831288b898c18bc18807b245af5f2fdc404c012"
   }
 }
