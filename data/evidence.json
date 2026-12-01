@@ -1381,6 +1381,18 @@
     "role": "supplement",
     "edition": "Master Version 05",
     "supplemental": true
+   },
+   {
+    "book": "European Journal of Dentistry",
+    "title": "Evaluation of the Restoration Success of Endodontic Therapy of the Primary Molars",
+    "year": 2011,
+    "page": "416–418",
+    "section": "Methods (Dyract same-visit restoration); Results, Fig. 1 (follow-up)",
+    "url": "https://www.thieme-connect.com/products/ejournals/pdf/10.1055/s-0039-1698914.pdf#page=2",
+    "role": "supplement",
+    "doi": "10.1055/s-0039-1698914",
+    "pmid": "22589580",
+    "supplemental": true
    }
   ],
   "dispute": {
@@ -2647,7 +2659,7 @@
   ]
  },
  "105-43": {
-  "status": "verified",
+  "status": "partial",
   "formalStatus": "verified",
   "explanation": "自發性疼痛是急性不可逆性牙髓炎的徵象；可逆性牙髓炎不以自發痛為典型表現，因此「可能會有自發性疼痛」是本題錯誤選項。",
   "references": [
@@ -2701,8 +2713,25 @@
     "supplemental": true,
     "url": "https://doi.org/10.1016/j.joen.2014.08.010",
     "role": "supplement"
+   },
+   {
+    "book": "American Association of Endodontists",
+    "title": "Systematic Pulpal Diagnosis",
+    "section": "Clinical Tests／Percussion",
+    "url": "https://www.aae.org/specialty/wp-content/uploads/sites/2/2017/05/ss01ecfe.pdf#page=5",
+    "role": "society",
+    "supplemental": true
    }
-  ]
+  ],
+  "dispute": {
+   "type": "condition",
+   "note": "官答 D，自發痛不屬典型可逆性牙髓炎表現。B 的「不會有敲痛」也須留意牙髓與根尖周診斷不同。教材第 13 頁記載，修復後咬合過高，牙髓仍正常反應的牙齒也可有敲痛。",
+   "refs": [
+    3,
+    5,
+    4
+   ]
+  }
  },
  "105-44": {
   "status": "partial",
@@ -2825,6 +2854,54 @@
     "book": "Cohen’s Pathways of the Pulp",
     "title": "Cleaning and Shaping of the Root Canal System",
     "year": 2011,
+    "page": "336",
+    "section": "Chapter 9, Temperature, citation 51; p.341 Bibliography",
+    "url": "https://www.sciencedirect.com/book/edited-volume/9780323064897/cohens-pathways-of-the-pulp",
+    "role": "supplement",
+    "edition": "10",
+    "pdfPage": 353,
+    "supplemental": true
+   },
+   {
+    "book": "Cohen’s Pathways of the Pulp",
+    "title": "Cleaning and Shaping of the Root Canal System",
+    "year": 2011,
+    "page": "337",
+    "section": "Chapter 9, Fig. 9-75A–B (caption)",
+    "url": "https://www.sciencedirect.com/book/edited-volume/9780323064897/cohens-pathways-of-the-pulp",
+    "role": "supplement",
+    "edition": "10",
+    "pdfPage": 354,
+    "supplemental": true
+   },
+   {
+    "book": "International Endodontic Journal",
+    "title": "Influence of sodium hypochlorite on fracture properties and corrosion of ProTaper Rotary instruments",
+    "year": 2006,
+    "page": "693, 695–696",
+    "section": "Experimental groups, Results, Table 1 and Figs. 3–4",
+    "url": "https://www.beruttieducation.it/_download/shaping/NiTi-instrumentation/03%20NiTi.pdf#page=4",
+    "role": "supplement",
+    "doi": "10.1111/j.1365-2591.2006.01134.x",
+    "pmid": "16916358",
+    "supplemental": true
+   },
+   {
+    "book": "Journal of Endodontics",
+    "title": "Effect of Immersion in Sodium Hypochlorite on Torque and Fatigue Resistance of Nickel-Titanium Instruments",
+    "year": 2007,
+    "page": "590–591",
+    "section": "Results, Surface Appearance; Fig. 1 (2 h at 60°C)",
+    "url": "https://www.academia.edu/53551685/Effect_of_immersion_in_sodium_hypochlorite_on_torque_and_fatigue_resistance_of_nickel_titanium_instruments",
+    "role": "supplement",
+    "doi": "10.1016/j.joen.2007.01.007",
+    "pmid": "17437879",
+    "supplemental": true
+   },
+   {
+    "book": "Cohen’s Pathways of the Pulp",
+    "title": "Cleaning and Shaping of the Root Canal System",
+    "year": 2011,
     "page": "336–337",
     "section": "第 9 章，Temperature，Fig. 9-74",
     "url": "https://www.sciencedirect.com/book/edited-volume/9780323064897/cohens-pathways-of-the-pulp",
@@ -2891,10 +2968,14 @@
   ],
   "dispute": {
    "type": "condition",
-   "note": "官答 A。B 的 0.5% 見 Cohen 第 12 版圖 8.48，但圖說所引原始研究在 45°C 測的是 1% NaOCl。",
+   "note": "官答 A。B 的 0.5% 來自 Cohen 圖說，Sirtes 原圖實測 1%。D 的「一小時」也要看出處：Cohen 第 10 版正文寫可能腐蝕，相鄰圖 9-75 的器械卻浸泡了兩小時。",
    "refs": [
     8,
-    9
+    9,
+    10,
+    11,
+    12,
+    13
    ]
   }
  },
@@ -5332,7 +5413,7 @@
   ]
  },
  "106-35": {
-  "status": "verified",
+  "status": "partial",
   "formalStatus": "verified",
   "explanation": "選 B。根尖病灶若未與牙周相通，通常可在不加骨移植或再生膜的情況下癒合；根尖邊緣相通缺損及完全穿通骨缺損則有使用引導組織再生術的依據。",
   "references": [
@@ -5368,8 +5449,8 @@
     "page": "452",
     "pdfPage": 465,
     "section": "Factors related to prognosis, lesion diameter",
-    "role": "textbook",
-    "chapter": "11 Periradicular Surgery"
+    "chapter": "11 Periradicular Surgery",
+    "role": "textbook"
    },
    {
     "book": "Saudi Dental Journal",
@@ -5382,7 +5463,17 @@
     "role": "supplement",
     "supplemental": true
    }
-  ]
+  ],
+  "dispute": {
+   "type": "condition",
+   "note": "官答 B。C 的「大於 15 mm」是較差預後的線索，尚未證實單憑這個直徑就須合併再生術。能否與牙周相通、是否為穿通缺損，以及影像量的是直徑、深度或高度，都影響判讀。",
+   "refs": [
+    3,
+    4,
+    1,
+    2
+   ]
+  }
  },
  "106-36": {
   "status": "partial",
@@ -5449,6 +5540,17 @@
     "supplemental": true
    },
    {
+    "book": "Oral Surgery",
+    "title": "Scarring of gingiva and alveolar mucosa following apical surgery: visual assessment after one year",
+    "year": 2008,
+    "page": "182",
+    "section": "Table 6, Flap rows (anterior maxilla)",
+    "url": "https://www.academia.edu/17989390/Scarring_of_gingiva_and_alveolar_mucosa_following_apical_surgery_visual_assessment_after_one_year",
+    "role": "supplement",
+    "doi": "10.1111/j.1752-248X.2008.00039.x",
+    "supplemental": true
+   },
+   {
     "book": "Manual of Minor Oral Surgery for the General Dentist",
     "title": "Endodontic Periradicular Microsurgery",
     "year": 2016,
@@ -5484,11 +5586,12 @@
   "textbookSupport": "Cohen 12e p.434 描述包含骨膜的全厚瓣，切線要提供足夠視野和操作空間。",
   "dispute": {
    "type": "edition",
-   "note": "官答 C。A 所說「最廣為運用」可在一本考前手術手冊第 194 頁找到，但另一部考前教材第 351 頁把矩形瓣列為根尖手術最常用的設計。兩書均未提供跨院使用率。",
+   "note": "官答 C。兩本考前教材對 A 的寫法不同。第 194 頁的手冊稱三角瓣最常用，另一本第 351 頁稱矩形瓣最常用。上顎前區的一份病例系列中，72 例有 56 例用三角瓣，比例僅適用於該部位及病例群。",
    "refs": [
     4,
     5,
-    0
+    0,
+    6
    ]
   }
  },
@@ -6179,6 +6282,28 @@
     "role": "supplement"
    },
    {
+    "book": "Computer Methods in Biomechanics and Biomedical Engineering",
+    "title": "Analysis of the effect of design parameters and their interactions on the strength of dental restorations with endodontic posts, using finite element models and statistical analysis",
+    "year": 2016,
+    "page": "428–439",
+    "section": "Author-accepted manuscript pp. 25–26, Tables 4–5; First virtual test",
+    "url": "https://www.researchgate.net/publication/275661381_Analysis_of_the_effect_of_design_parameters_and_their_interactions_on_the_strength_of_dental_restorations_with_endodontic_posts_using_finite_element_models_and_statistical_analysis",
+    "role": "supplement",
+    "doi": "10.1080/10255842.2015.1034116",
+    "supplemental": true
+   },
+   {
+    "book": "Revista de Odontologia da UNESP",
+    "title": "Influence of diameter and intraradicular post in the stress distribution. Finite element analysis",
+    "year": 2016,
+    "page": "174",
+    "section": "Figure 2 and Conclusion (same materials at 1.1 and 1.3 mm)",
+    "url": "https://www.scielo.br/j/rounesp/a/68TqKnjzrr9L9RMQcRNtZXf/?lang=en",
+    "role": "supplement",
+    "doi": "10.1590/1807-2577.21215",
+    "supplemental": true
+   },
+   {
     "book": "Ingle’s Endodontics",
     "edition": "6",
     "page": "1444",
@@ -6197,6 +6322,41 @@
     "url": "https://content.iospress.com/download/bio-medical-materials-and-engineering/bme1341?id=bio-medical-materials-and-engineering%2Fbme1341#page=3",
     "role": "supplement",
     "doi": "10.3233/BME-151341",
+    "supplemental": true
+   },
+   {
+    "book": "Dental Research Journal",
+    "title": "A finite element study of teeth restored with post and core: Effect of design, material, and ferrule",
+    "year": 2016,
+    "page": "235",
+    "section": "Results, Tables 2–3; Fig. 3 p. 236",
+    "url": "https://pdfs.semanticscholar.org/ce22/c9cebe531476c09cdb581dcd08b73b4d649e.pdf#page=3",
+    "role": "supplement",
+    "doi": "10.4103/1735-3327.182182",
+    "pmid": "27274343",
+    "supplemental": true
+   },
+   {
+    "book": "Medical Engineering & Physics",
+    "title": "Stress distributions in maxillary central incisors restored with various types of post materials and designs",
+    "year": 2014,
+    "page": "965–966",
+    "section": "Figure 2, §3.3, Table 8 (post-cement/dentine interface)",
+    "url": "https://www.academia.edu/13961729/Stress_distributions_in_maxillary_central_incisors_restored_with_various_types_of_post_materials_and_designs",
+    "role": "supplement",
+    "doi": "10.1016/j.medengphy.2014.03.018",
+    "pmid": "24834856",
+    "supplemental": true
+   },
+   {
+    "book": "Journal of Dental Research",
+    "title": "Stress Analysis of a Tooth Restored with a Post and Core",
+    "year": 1983,
+    "page": "760, 762–763",
+    "section": "Results, Fig. 4, axial stress in cement near the post tip; Discussion",
+    "url": "https://deepblue.lib.umich.edu/bitstream/handle/2027.42/66564/10.1177_00220345830620061501.pdf%3Bsequence%3D2#page=3",
+    "role": "supplement",
+    "doi": "10.1177/00220345830620061501",
     "supplemental": true
    }
   ],
@@ -8735,6 +8895,54 @@
     "role": "textbook",
     "page": "5",
     "chapter": "Chapter 1: Anatomy and Morphology of Teeth and Their Root Canal Systems"
+   },
+   {
+    "book": "Journal of the American Dental Association",
+    "title": "The location and incidence of accessory pulpal canals in periodontal pockets",
+    "year": 1975,
+    "page": "353–356",
+    "section": "Original abstract, root canal counts and position within measured periodontal pocket",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/1056405/",
+    "role": "supplement",
+    "doi": "10.14219/jada.archive.1975.0345",
+    "pmid": "1056405",
+    "supplemental": true
+   },
+   {
+    "book": "Journal of Endodontics",
+    "title": "Pulp Response to Periodontal Disease: Novel Observations Help Clarify the Processes of Tissue Breakdown and Infection",
+    "year": 2021,
+    "page": "743",
+    "section": "Results, Pulp Response, Table 1 continued",
+    "url": "https://doi.org/10.1016/j.joen.2021.02.005",
+    "role": "supplement",
+    "doi": "10.1016/j.joen.2021.02.005",
+    "pmid": "33610600",
+    "supplemental": true
+   },
+   {
+    "book": "Journal of Endodontics",
+    "title": "Pulp Response to Periodontal Disease: Novel Observations Help Clarify the Processes of Tissue Breakdown and Infection",
+    "year": 2021,
+    "page": "750",
+    "section": "Discussion, 4 cases without apex involved",
+    "url": "https://doi.org/10.1016/j.joen.2021.02.005",
+    "role": "supplement",
+    "doi": "10.1016/j.joen.2021.02.005",
+    "pmid": "33610600",
+    "supplemental": true
+   },
+   {
+    "book": "Cureus",
+    "title": "Assessment of Pulp Vitality in Multirooted Teeth With Advanced Periodontal Disease: A Clinical and Histological Study",
+    "year": 2023,
+    "page": "e33298, PDF p. 10",
+    "section": "Table 2, necrosis rows, Groups A and B",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9894335/#TAB2",
+    "role": "supplement",
+    "doi": "10.7759/cureus.33298",
+    "pmid": "36741625",
+    "supplemental": true
    },
    {
     "book": "Journal of the American Dental Association",
@@ -13132,7 +13340,7 @@
  "108-37": {
   "status": "partial",
   "formalStatus": "partial",
-  "explanation": "P 採後牙初次注射約 75% 成功、約 10–15 分鐘髓麻醉，附加注射的研究約 23 分鐘，均不支持題目固定 60 分鐘。操作需出現回壓，藥液經篩狀骨進入髓質骨以擴散，不能把這個機轉簡寫成只把藥直接打入根尖。A 的 50–70% 也須指明牙位和研究條件。",
+  "explanation": "官答 D。無症狀後牙初次牙周韌帶注射的資料約為 75% 成功，髓麻醉約 10–15 分鐘。附加注射研究約 23 分鐘，兩者都無法支持固定 60 分鐘。A 的 50–70% 須指定牙位，C 的壓力有助藥液輸送，但缺乏成功所需的最低壓力比較。",
   "references": [
    {
     "book": "Endodontics: Principles and Practice",
@@ -13209,6 +13417,28 @@
     "url": "https://pubmed.ncbi.nlm.nih.gov/15716846/",
     "role": "supplement",
     "doi": "10.1016/j.tripleo.2004.11.009",
+    "supplemental": true
+   },
+   {
+    "book": "Journal of Dental Research",
+    "title": "A Clinical Trial of Intraligamentary Anesthesia",
+    "year": 1989,
+    "page": "1211、1213",
+    "section": "Table 1；Discussion, delivery vs direct anesthesia",
+    "url": "https://citeseerx.ist.psu.edu/document?doi=f98d7b1676e79d6f9fd86ed9fa1af7aed7dd53fe&repid=rep1&type=pdf#page=3",
+    "doi": "10.1177/00220345890680071301",
+    "role": "supplement",
+    "supplemental": true
+   },
+   {
+    "book": "Journal of Endodontics",
+    "title": "Anesthetic effectiveness of the supplemental intraligamentary injection, administered with a computer-controlled local anesthetic delivery system, in patients with irreversible pulpitis",
+    "year": 2005,
+    "page": "356",
+    "section": "Tables 1 and 3，clinical success and measured maximum pressure",
+    "url": "https://www.academia.edu/5209919/Anesthetic_Effectiveness_of_the_Supplemental_Intraligamentary_Injection_Administered_with_a_Computer_Controlled_Local_Anesthetic_Delivery_System_in_Patients_with_Irreversible_Pulpitis",
+    "doi": "10.1097/01.don.0000140565.88940.60",
+    "role": "supplement",
     "supplemental": true
    }
   ]
@@ -14237,6 +14467,15 @@
     "role": "textbook",
     "page": "123",
     "chapter": "4 Diagnosis of the Nonodontogenic Toothache"
+   },
+   {
+    "book": "Cohen’s Pathways of the Pulp",
+    "edition": "10",
+    "page": "56",
+    "pdfPage": 73,
+    "role": "supplement",
+    "section": "Musculoskeletal and Somatic Pain／Myofascial pain and referral to teeth",
+    "supplemental": true
    }
   ]
  },
@@ -15057,7 +15296,7 @@
  "109-21": {
   "status": "partial",
   "formalStatus": "partial",
-  "explanation": "根尖病灶與冠部修復品質需列入根尖癒合評估；第二型糖尿病可能影響癒合，但結果和血糖控制及研究條件有關。不同現代鎳鈦器械沒有證實一致的預後差異，這不能被改寫為任何器械系統都不影響預後。綜論所見現代器械相對不鏽鋼器械的根尖改善勝算約 2.07，證據確定性低。",
+  "explanation": "原卷答案 C。比較三種鎳鈦旋轉器械與配套處置的研究追蹤 233 顆牙，三組影像癒合比例為 93.0%、86.7%、84.0%，差異未達顯著（p＝0.346）。但另一項 225 顆 molar 的回溯研究比較混合旋轉鎳鈦與不鏽鋼手用銼，癒合率為 77% 與 60%，並有程序失誤率差異。研究比較的器械與操作者情境不同，無法概括為任何器械系統都不影響預後。",
   "references": [
    {
     "book": "Endodontics: Principles and Practice",
@@ -15119,6 +15358,40 @@
     "supplemental": true
    },
    {
+    "title": "An analysis of endodontic treatment with three nickel-titanium rotary root canal preparation techniques",
+    "book": "International Endodontic Journal",
+    "year": 2004,
+    "page": "850–855",
+    "pdfPage": 7,
+    "section": "37(12):849–859，治療配置、組別結果及 Tables 5–6（有病灶者）",
+    "url": "https://escholarship.org/content/qt62m672gk/qt62m672gk_noSplash_640e2f373423f9bbf89e1d1291efd3b3.pdf#page=7",
+    "doi": "10.1111/j.1365-2591.2004.00882.x",
+    "role": "supplement",
+    "supplemental": true
+   },
+   {
+    "title": "A Retrospective Study of Endodontic Treatment Outcome between Nickel-Titanium Rotary and Stainless Steel Hand Filing Techniques",
+    "book": "Journal of Endodontics",
+    "year": 2009,
+    "page": "938–943",
+    "section": "35(7)，出版社與 HKU 原文摘要 Results；p. 938 引言/方法局部",
+    "url": "https://hub.hku.hk/handle/10722/66360",
+    "doi": "10.1016/j.joen.2009.04.016",
+    "role": "supplement",
+    "supplemental": true
+   },
+   {
+    "title": "Evaluation of Success Rate of Endodontic Treatment Performed by Students with Stainless-Steel K–Files and Nickel–Titanium Hand Files",
+    "book": "Journal of Endodontics",
+    "year": 2001,
+    "page": "124–127",
+    "section": "27(2)，出版社原摘要：同 1999 年 60 顆 molar 的 12 個月追蹤",
+    "url": "https://www.sciencedirect.com/science/article/pii/S0099239905607169",
+    "doi": "10.1097/00004770-200102000-00017",
+    "role": "supplement",
+    "supplemental": true
+   },
+   {
     "book": "Ingle’s Endodontics",
     "edition": "6",
     "page": "1198",
@@ -15168,7 +15441,19 @@
     "role": "supplement",
     "supplemental": true
    }
-  ]
+  ],
+  "dispute": {
+   "type": "condition",
+   "note": "官答 C（器械系統）。三組鎳鈦器械的研究未見顯著差異，但另一個 225 顆 molar 的樣本，在鎳鈦旋轉與不鏽鋼手用銼之間觀察到不同癒合率。這些研究不能證明所有系統都無關，也不能排除操作者與程序失誤的影響。",
+   "refs": [
+    6,
+    7,
+    8,
+    9,
+    5,
+    0
+   ]
+  }
  },
  "109-22": {
   "status": "verified",
@@ -15265,7 +15550,7 @@
  "109-24": {
   "status": "partial",
   "formalStatus": "partial",
-  "explanation": "官答 D。Freitas 等人僅在牙髓息肉中檢出肥大細胞。Dinakar 等人比較各 15 份非發炎與發炎牙髓，整組結果兩組均有檢出，發炎組較多。B 細胞也可在健康牙髓中檢出。不同樣本及檢測所得的「少見」或「未檢出」，都應與原卷的「沒有」分開判讀。",
+  "explanation": "官答 D（肥大細胞）。有的研究在健康牙髓切片未檢出，但考後的單細胞研究與流式細胞分析均檢出少量。2026 年研究圖 4C 中，正常組肥大細胞平均占白血球的 0.75%。原題「沒有」與這些直接觀察有出入。 B 淋巴細胞則已有考前人體研究在健康牙髓檢出。",
   "references": [
    {
     "book": "Cohen’s Pathways of the Pulp",
@@ -15365,15 +15650,65 @@
     "pmid": "17320429",
     "url": "https://pubmed.ncbi.nlm.nih.gov/17320429/",
     "supplemental": true
+   },
+   {
+    "title": "Characterization of mast cell abundance, degranulation-associated phenotype, and MRGPRX2 expression in human dental pulp with irreversible pulpitis: a cross-sectional study",
+    "book": "Clinical Oral Investigations",
+    "year": 2026,
+    "page": "30(12):591",
+    "section": "出版社摘要 Results；Fig. 2 組織切片，Fig. 4C 流式細胞分群與逐檢體比較",
+    "url": "https://link.springer.com/article/10.1007/s00784-026-07288-7",
+    "doi": "10.1007/s00784-026-07288-7",
+    "role": "supplement",
+    "supplemental": true
+   },
+   {
+    "title": "Thymosin α1 alleviates pulpitis by inhibiting ferroptosis of dental pulp cells",
+    "book": "International Journal of Oral Science",
+    "year": 2025,
+    "page": "2",
+    "pdfPage": 2,
+    "section": "Vol. 17, article 68，Fig. 1b, d, f–g，健康與發炎人牙髓的單細胞分群",
+    "url": "https://www.nature.com/articles/s41368-025-00394-4.pdf#page=2",
+    "doi": "10.1038/s41368-025-00394-4",
+    "role": "supplement",
+    "supplemental": true
+   },
+   {
+    "title": "Dental Pulp Inflammation Initiates the Occurrence of Mast Cells Expressing the α1 and β1 Subunits of Soluble Guanylyl Cyclase",
+    "book": "International Journal of Molecular Sciences",
+    "year": 2023,
+    "page": "3, 6",
+    "pdfPage": 6,
+    "section": "24(2):901，Fig. 1E–H；§2.6.1 Counting of Mast Cells",
+    "url": "https://www.mdpi.com/1422-0067/24/2/901/pdf?version=1672815302#page=6",
+    "doi": "10.3390/ijms24020901",
+    "role": "supplement",
+    "supplemental": true
+   },
+   {
+    "title": "Mast cells in human dental pulp",
+    "book": "Journal of Endodontics",
+    "year": 1984,
+    "page": "250–252",
+    "section": "10(6)，出版社摘要（另有 1987 年勘誤／來函）",
+    "url": "https://www.sciencedirect.com/science/article/pii/S0099239984800576",
+    "doi": "10.1016/S0099-2399(84)80057-6",
+    "role": "supplement",
+    "supplemental": true
    }
   ],
   "dispute": {
    "type": "condition",
-   "note": "官答 D（肥大細胞）。人類研究有的在非發炎牙髓未檢出，有的在非發炎組仍檢出少量。B 細胞則已在健康牙髓的流式細胞分析中檢出。",
+   "note": "官答 D（肥大細胞）。有的研究在健康牙髓切片未檢出，但考後的單細胞研究與流式細胞分析均檢出少量。2026 年研究圖 4C 中，正常組肥大細胞平均占白血球的 0.75%。原題「沒有」與這些直接觀察有出入。",
    "refs": [
     7,
     8,
-    9
+    9,
+    10,
+    11,
+    12,
+    13
    ]
   }
  },
@@ -19521,6 +19856,17 @@
     "role": "textbook",
     "page": "643",
     "chapter": "16 Pathobiology of Apical Periodontitis"
+   },
+   {
+    "book": "Archives of Oral Biology",
+    "title": "Ultrastructure of epithelial rests of Malassez in human periodontal ligament",
+    "pmid": "2818267",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/2818267/",
+    "year": 1989,
+    "section": "原始電子顯微觀察／健康人牙周韌帶內的 Malassez 上皮細胞殘餘",
+    "role": "supplement",
+    "supplemental": true,
+    "page": "179–185"
    }
   ]
  },
@@ -19662,6 +20008,41 @@
     "url": "https://bradent.ro/wp-content/uploads/2014/03/Root-canal-morphology-by-Frank-J.-Vertucci.pdf#page=3",
     "role": "supplement",
     "pdfPage": 3,
+    "supplemental": true
+   },
+   {
+    "title": "Root canal morphology and its relationship to endodontic procedures",
+    "book": "Endodontic Topics",
+    "year": 2005,
+    "page": "5",
+    "pdfPage": 3,
+    "section": "10(1):3–29，Fig. 5A–C 正文及圖說",
+    "url": "https://bradent.ro/wp-content/uploads/2014/03/Root-canal-morphology-by-Frank-J.-Vertucci.pdf#page=3",
+    "doi": "10.1111/j.1601-1546.2005.00129.x",
+    "role": "supplement",
+    "supplemental": true
+   },
+   {
+    "title": "Morphology of Accessory Canals in Mandibular First Molar of a Malaysian Subpopulation Using a Novel Coding System: A Micro-computed Tomographic Study",
+    "book": "European Endodontic Journal",
+    "year": 2025,
+    "page": "191, 195",
+    "pdfPage": 4,
+    "section": "10(2):188–197，Table 3 近心／遠心冠方副根管；Fig. 8 髓腔底盲管",
+    "url": "https://pdf.journalagent.com/eurendodj/pdfs/EEJ-00922-ORIGINAL_ARTICLES-AHMED.pdf#page=4",
+    "doi": "10.14744/eej.2025.00922",
+    "role": "supplement",
+    "supplemental": true
+   },
+   {
+    "title": "Interradicular Root Canals in Mandibular First Molars: A Literature Review and Ex Vivo Study",
+    "book": "Journal of Endodontics",
+    "year": 2019,
+    "page": "129–135",
+    "section": "45(2)，出版社原摘要與 Results 預覽；髓腔底與根叉表面之間",
+    "url": "https://www.sciencedirect.com/science/article/pii/S0099239918307532",
+    "doi": "10.1016/j.joen.2018.10.019",
+    "role": "supplement",
     "supplemental": true
    },
    {
@@ -21817,7 +22198,7 @@
  "112-34": {
   "status": "partial",
   "formalStatus": "partial",
-  "explanation": "官答 A。考後的阿聯酋 CBCT 研究表 2 在 321 顆上顎第二小臼齒中記錄 2 顆 C 形根管（0.6%），所以今天不能僅憑這個牙位排除 A。另一項研究雖有 732 顆上顎第二小臼齒，C 形專項卻只檢查下顎，不能將其解讀為上顎零病例。",
+  "explanation": "原卷答案 A。Vertucci 2005 年綜論列舉的五個牙位與本項其餘牙位相符，當時未列上顎第二小臼齒。2025 年阿聯酋 CBCT 研究同時檢查融合根、根面溝及至少一個 C1、C2 或 C3 根管橫切面，在 321 顆上顎第二小臼齒中記錄 2 顆（0.6%）。依現在的文獻，這個牙位也可能出現 C 形根管。 另一批研究雖有 732 顆上顎第二小臼齒，C 形專項只檢查下顎，不能解讀為上顎零例。",
   "references": [
    {
     "book": "Ingle’s Endodontics",
@@ -21935,17 +22316,43 @@
     "section": "Materials and Methods／Outcome Measures；C-shaped 分型限下顎小臼齒",
     "role": "supplement",
     "supplemental": true
+   },
+   {
+    "title": "Root canal morphology and its relationship to endodontic procedures",
+    "book": "Endodontic Topics",
+    "year": 2005,
+    "page": "16",
+    "pdfPage": 14,
+    "section": "10(1):3–29，C-shaped canals 第一段；考前摘要的牙位清單",
+    "url": "https://bradent.ro/wp-content/uploads/2014/03/Root-canal-morphology-by-Frank-J.-Vertucci.pdf#page=14",
+    "doi": "10.1111/j.1601-1546.2005.00129.x",
+    "role": "supplement",
+    "supplemental": true
+   },
+   {
+    "title": "Evaluation of the Root and Canal Morphology of Maxillary and Mandibular Premolars in an Emirati Sub-Population",
+    "book": "International Dental Journal",
+    "year": 2025,
+    "page": "1866–1868",
+    "pdfPage": 5,
+    "section": "75(3):1864–1873，Methods D；Tables 1–2 上顎第二小臼齒",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12142761/pdf/#page=5",
+    "doi": "10.1016/j.identj.2025.02.001",
+    "role": "supplement",
+    "supplemental": true
    }
   ],
   "textbookSupport": "Ingle 7e p.37 與 Principles and Practice 6e p.261 有其他牙位的 C 形／根管型態記載。",
   "dispute": {
    "type": "condition",
-   "note": "官答 A。考後的阿聯酋 CBCT 研究表 2 在 321 顆上顎第二小臼齒中記錄 2 顆 C 形根管（0.6%），所以今天不能僅憑這個牙位排除 A。另一項研究雖有 732 顆上顎第二小臼齒，C 形專項卻只檢查下顎，不能將其解讀為上顎零病例。",
+   "note": "官答 A。考前 Vertucci 綜論列舉的五個牙位不包括上顎第二小臼齒。2025 年 CBCT 研究在 321 顆上顎第二小臼齒中確認 2 顆符合 C 形根管條件。回答歷屆題時應留意兩份文獻的年代。",
    "refs": [
     0,
     2,
     3,
-    11
+    11,
+    12,
+    13
    ]
   }
  },
@@ -22411,7 +22818,7 @@
  "112-42": {
   "status": "verified",
   "formalStatus": "verified",
-  "explanation": "牙周韌帶注射需要注射時產生回壓，使麻藥經篩狀骨進入骨髓腔。用於無症狀後牙的主要麻醉時，成功率約75%；牙髓麻醉約維持10至15分鐘，並非60分鐘。",
+  "explanation": "官答 A、B、C。無症狀後牙作主要麻醉時曾報告約 75% 成功，髓麻醉約 10–15 分鐘，因此不選 D 的 60 分鐘。背壓有助藥液進入齒槽骨；這和最低成功壓力是否已知，分屬兩個問題。",
   "references": [
    {
     "book": "Endodontics: Principles and Practice",
@@ -23003,9 +23410,9 @@
   "textbookSupport": "Ingle 7e p.61 直接說明小管液類似細胞外液，並把 Garberoglio–Brännström 的顯微量測換算為 DEJ 約 1%、髓腔側約 45%。"
  },
  "112-50": {
-  "status": "verified",
+  "status": "partial",
   "formalStatus": "verified",
-  "explanation": "SP 可促使巨噬細胞增加分泌 IL-1、TNF-α 與 IL-6；VIP 則抑制巨噬細胞產生 TNF-α、IL-6 與 IL-12，因此選 A、D。",
+  "explanation": "SP 可促使巨噬細胞增加分泌 IL-1、TNF-α 與 IL-6；VIP 則抑制巨噬細胞產生 TNF-α、IL-6 與 IL-12，因此選 A、D。 另見同書第 560 頁對神經血管反應的討論。",
   "references": [
    {
     "book": "Cohen’s Pathways of the Pulp",
@@ -23015,8 +23422,131 @@
     "page": "625",
     "section": "Neurogenic Inflammation, Cytokines and Osteoclasts",
     "role": "textbook"
+   },
+   {
+    "book": "Cohen’s Pathways of the Pulp",
+    "title": "Cohen’s Pathways of the Pulp",
+    "year": 2021,
+    "page": "560",
+    "section": "Ch. 14 — Neurogenic Mediators; refs. 38, 139",
+    "pdfPage": 573,
+    "edition": "12",
+    "chapter": "14 Pulp Reactions to Caries and Dental Procedures",
+    "role": "textbook"
+   },
+   {
+    "book": "Critical Reviews in Oral Biology & Medicine",
+    "title": "Dental injury models: experimental tools for understanding neuroinflammatory interactions and polymodal nociceptor functions",
+    "year": 1999,
+    "page": "9",
+    "section": "Table 1 — Some Normal Efferent Actions of Neuropeptides and Other Pulpal Regulators",
+    "url": "https://journals.sagepub.com/doi/pdf/10.1177/10454411990100010101#page=6",
+    "role": "supplement",
+    "doi": "10.1177/10454411990100010101",
+    "pdfPage": 6,
+    "supplemental": true
+   },
+   {
+    "book": "Journal of Endodontics",
+    "title": "Substance P expression by human dental pulp fibroblasts: a potential role in neurogenic inflammation",
+    "year": 2009,
+    "page": "73–77",
+    "section": "Abstract and SP Expression, Figures 1A–B — substance P and NK-1",
+    "url": "https://www.sciencedirect.com/science/article/pii/S0099239908009412",
+    "role": "supplement",
+    "doi": "10.1016/j.joen.2008.10.010",
+    "supplemental": true
+   },
+   {
+    "book": "International Endodontic Journal",
+    "title": "Quantification of neuropeptides (calcitonin gene-related peptide, substance P, neurokinin A, neuropeptide Y and vasoactive intestinal polypeptide) expressed in healthy and inflamed human dental pulp",
+    "year": 2006,
+    "page": "394–400",
+    "section": "Abstract／Results：healthy and two inflammatory conditions",
+    "url": "https://onlinelibrary.wiley.com/doi/abs/10.1111/j.1365-2591.2006.01093.x",
+    "role": "supplement",
+    "doi": "10.1111/j.1365-2591.2006.01093.x",
+    "supplemental": true
+   },
+   {
+    "book": "Archives of Oral Biology",
+    "title": "Vasoactive intestinal polypeptide (VIP) and VPAC1 receptor in adult human dental pulp in relation to caries",
+    "year": 2006,
+    "page": "849–855",
+    "section": "Abstract／Results；moderate vs noncarious and gross caries",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/16806045/",
+    "role": "supplement",
+    "doi": "10.1016/j.archoralbio.2006.04.009",
+    "pmid": "16806045",
+    "supplemental": true
+   },
+   {
+    "book": "University of Sheffield doctoral thesis",
+    "title": "Immunocytochemical investigation of caries-induced neural, vascular and leucocyte responses in human primary and permanent tooth pulp",
+    "year": 2000,
+    "page": "104–106、113",
+    "section": "Tables 5.3A–B, 5.5 and Figs. 5.6, 5.9",
+    "url": "https://etheses.whiterose.ac.uk/id/eprint/21863/1/702471.pdf#page=116",
+    "role": "supplement",
+    "pdfPage": 116,
+    "supplemental": true
+   },
+   {
+    "book": "Cohen’s Pathways of the Pulp",
+    "edition": "12",
+    "pdfPage": 638,
+    "page": "625",
+    "chapter": "16 Pathobiology of Apical Periodontitis",
+    "role": "textbook"
+   },
+   {
+    "book": "Archives of Oral Biology",
+    "title": "Vasoactive intestinal polypeptide (VIP) and VPAC1 receptor in adult human dental pulp in relation to caries",
+    "year": 2006,
+    "page": "849–855",
+    "section": "原刊 Abstract，Results：齲病程度與 VPAC1",
+    "url": "https://doi.org/10.1016/j.archoralbio.2006.04.009",
+    "role": "supplement",
+    "doi": "10.1016/j.archoralbio.2006.04.009",
+    "supplemental": true
+   },
+   {
+    "book": "International Endodontic Journal",
+    "title": "Quantification of neuropeptides (calcitonin gene-related peptide, substance P, neurokinin A, neuropeptide Y and vasoactive intestinal polypeptide) expressed in healthy and inflamed human dental pulp",
+    "year": 2006,
+    "page": "394–400",
+    "section": "原刊 Abstract，Results：三組人牙髓",
+    "url": "https://doi.org/10.1111/j.1365-2591.2006.01093.x",
+    "role": "supplement",
+    "doi": "10.1111/j.1365-2591.2006.01093.x",
+    "supplemental": true
+   },
+   {
+    "book": "Cohen’s Pathways of the Pulp",
+    "edition": "12",
+    "pdfPage": 573,
+    "page": "560",
+    "chapter": "14 Pulp Reactions to Caries and Dental Procedures",
+    "role": "textbook"
    }
-  ]
+  ],
+  "dispute": {
+   "type": "condition",
+   "note": "官答 A、D。本題依 Cohen 第 625 頁的免疫發炎反應，沒有選 VIP。113 年第 44 題改問牙本質刺激後的神經血管反應，官答則有選 VIP。兩題要連同組織及測量的效應來讀。",
+   "refs": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10
+   ]
+  }
  },
  "113-01": {
   "status": "verified",
@@ -27079,10 +27609,23 @@
     "title": "Evaluation of root and canal systems of mandibular first molars in Taiwanese individuals using cone-beam computed tomography",
     "year": 2010,
     "page": "305",
-    "section": "Table 1 and Figure D",
-    "url": "https://www.scribd.com/document/335439908/Journal-of-the-Formosan-Medical-Association-Volume-109-Issue-4-2010-Doi-10-1016-2Fs0929-6646-2810-2960056-3-Chih-Chia-Huang-Ya-Chi-Chang-Meng-Che",
+    "section": "Table 1; Fig. D, root count × canal count",
+    "url": "https://doi.org/10.1016/S0929-6646(10)60056-3",
     "role": "supplement",
     "doi": "10.1016/S0929-6646(10)60056-3",
+    "pdfPage": 3,
+    "supplemental": true
+   },
+   {
+    "book": "Journal of Endodontics",
+    "title": "Worldwide Assessment of the Mandibular First Molar Second Distal Root and Root Canal: A Cross-sectional Study with Meta-analysis",
+    "year": 2022,
+    "page": "231",
+    "section": "Fig. 3; USA row; see p229 Table 2 and p227 Table 1 for sample",
+    "url": "https://doi.org/10.1016/j.joen.2021.11.009",
+    "role": "supplement",
+    "doi": "10.1016/j.joen.2021.11.009",
+    "pdfPage": 9,
     "supplemental": true
    },
    {
@@ -27095,6 +27638,28 @@
     "role": "supplement",
     "pmid": "3457033",
     "pdfPage": 31,
+    "supplemental": true
+   },
+   {
+    "title": "以錐狀射束電腦斷層分析國人下顎第一大臼齒之遠心舌側牙根及根管",
+    "book": "牙髓病科學雜誌（Journal of Endodontic Science）",
+    "year": 2026,
+    "section": "2026;17(1)，書頁 30、32–35，摘要、表一及影像討論",
+    "support": "A、C 的相關證據：臺灣樣本 48/181 人（26.5%）具三根四管；另有 59/181 人（32.5%）為二根且多出遠心舌側根管。三維影像可克服頰舌根重疊，解釋遠心舌側根在根尖片的辨識困難。研究未直接抽樣美國人，也未比較所有牙根的判讀排序及分叉清創。",
+    "url": "https://www.aeroc.org.tw/publications/magazine/2026021701/3.%E4%BB%A5%E9%8C%90%E7%8B%80%E5%B0%84%E6%9D%9F%E9%9B%BB%E8%85%A6%E6%96%B7%E5%B1%A4%E5%88%86%E6%9E%90%E5%9C%8B%E4%BA%BA%E4%B8%8B%E9%A1%8E%E7%AC%AC%E4%B8%80%E5%A4%A7%E8%87%BC%E9%BD%92%E4%B9%8B%E9%81%A0%E5%BF%83%E8%88%8C%E5%81%B4%E7%89%99%E6%A0%B9%E5%8F%8A%E6%A0%B9%E7%AE%A1.pdf",
+    "role": "supplement",
+    "supplemental": true,
+    "page": "30、32–35"
+   },
+   {
+    "book": "Journal of the Formosan Medical Association",
+    "title": "Evaluation of root and canal systems of mandibular first molars in Taiwanese individuals using cone-beam computed tomography",
+    "year": 2010,
+    "page": "305",
+    "section": "Table 1 and Figure D",
+    "url": "https://www.scribd.com/document/335439908/Journal-of-the-Formosan-Medical-Association-Volume-109-Issue-4-2010-Doi-10-1016-2Fs0929-6646-2810-2960056-3-Chih-Chia-Huang-Ya-Chi-Chang-Meng-Che",
+    "role": "supplement",
+    "doi": "10.1016/S0929-6646(10)60056-3",
     "supplemental": true
    },
    {
@@ -27771,7 +28336,7 @@
   ]
  },
  "114-18": {
-  "status": "verified",
+  "status": "partial",
   "formalStatus": "verified",
   "explanation": "官答 B。原研究的根管內生物膜盛行率依序為囊腫 95%、膿瘍 83%、肉芽腫 69.5%，B 的排序有誤。D 的「病灶越久越可能形成囊腫」可追到 Ricucci 與 Siqueira 第 1286 頁討論，作者明列為合理推測。這是不同病灶的組織觀察，沒有追蹤同一病灶何時形成囊腫。",
   "references": [
@@ -27831,6 +28396,18 @@
     "role": "named"
    },
    {
+    "book": "Journal of Endodontics",
+    "title": "Biofilms and Apical Periodontitis: Study of Prevalence and Association with Clinical and Histopathologic Findings",
+    "year": 2010,
+    "page": "1286",
+    "section": "Discussion, lesion histopathologic type",
+    "url": "https://doi.org/10.1016/j.joen.2010.04.007",
+    "role": "named",
+    "doi": "10.1016/j.joen.2010.04.007",
+    "pdfPage": 10,
+    "supplemental": true
+   },
+   {
     "book": "Journal of Clinical and Experimental Dentistry",
     "title": "Clinical and radiological analysis of a series of periapical cysts and periapical granulomas diagnosed in a Brazilian population",
     "year": 2017,
@@ -27841,9 +28418,31 @@
     "doi": "10.4317/jced.53196",
     "pdfPage": 2,
     "supplemental": true
+   },
+   {
+    "book": "Brazilian Oral Research",
+    "title": "Chronic inflammatory periapical diseases: a Brazilian multicenter study of 10,381 cases and literature review",
+    "year": 2021,
+    "page": "6",
+    "section": "Table 4, Lesion duration",
+    "url": "https://repositorio.ufmg.br/bitstreams/a30caad2-f45f-4e36-89d1-079c79945e82/download#page=6",
+    "role": "supplement",
+    "doi": "10.1590/1807-3107bor-2021.vol35.0033",
+    "pdfPage": 6,
+    "supplemental": true
    }
   ],
-  "textbookSupport": "Cohen’s Pathways 12e p.595 轉錄囊腫 95%、膿瘍 83%、肉芽腫 69.5%，並解釋部分肉芽腫的上皮增生可能使長期病灶有較高囊腫比例。"
+  "textbookSupport": "Cohen’s Pathways 12e p.595 轉錄囊腫 95%、膿瘍 83%、肉芽腫 69.5%，並解釋部分肉芽腫的上皮增生可能使長期病灶有較高囊腫比例。",
+  "dispute": {
+   "type": "condition",
+   "note": "官答 B。題目點名的 Ricucci 與 Siqueira 在第 1286 頁確實提出 D 所說的病程推論，但這項研究沒有量測病程，也沒有追蹤同一病灶由肉芽腫變為囊腫。",
+   "refs": [
+    5,
+    6,
+    7,
+    1
+   ]
+  }
  },
  "114-19": {
   "status": "partial",
@@ -28269,6 +28868,17 @@
     "role": "supplement"
    },
    {
+    "book": "Endodontics: Principles and Practice",
+    "title": "Endodontics: Principles and Practice",
+    "year": 2021,
+    "edition": "6",
+    "page": "328",
+    "pdfPage": 341,
+    "section": "Ch. 15 — Obturation and Temporization, Gutta-percha Composition",
+    "chapter": "15 - Obturation and Temporization",
+    "role": "textbook"
+   },
+   {
     "book": "International Endodontic Journal",
     "title": "The investigation of thermal behaviour and physical properties of several types of contemporary gutta-percha points",
     "year": 2022,
@@ -28277,6 +28887,27 @@
     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9290796/#iej13615-tbl-0001",
     "role": "supplement",
     "doi": "10.1111/iej.13615",
+    "supplemental": true
+   },
+   {
+    "book": "Loyola University Chicago",
+    "title": "The Chemical Composition and Mechanical Properties of Gutta Percha Endodontic Filling Materials",
+    "year": 1973,
+    "page": "36、45",
+    "section": "Definitions of elastic modulus, flexibility, resilience; Chemical assay discussion",
+    "url": "https://ecommons.luc.edu/luc_theses/2661/",
+    "role": "supplement",
+    "supplemental": true
+   },
+   {
+    "book": "Journal of Endodontics",
+    "title": "Effect of moisture and aging on gutta-percha",
+    "year": 1992,
+    "page": "583",
+    "section": "Structured findings in authors’ abstract",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/1298797/",
+    "role": "supplement",
+    "doi": "10.1016/S0099-2399(06)81327-0",
     "supplemental": true
    }
   ]
@@ -32097,6 +32728,30 @@
     "role": "textbook"
    },
    {
+    "book": "IOSR Journal of Dental and Medical Sciences",
+    "title": "Endodontic Management of Mid Root Perforation in Mandibular First Molar",
+    "year": 2016,
+    "page": "105–107",
+    "section": "Case report; p105 middle-third site, p106 two-year follow-up, p107 Fig. 3",
+    "url": "https://www.iosrjournals.org/iosr-jdms/papers/Vol15-Issue%206/Version-10/U150610105107.pdf#page=3",
+    "role": "supplement",
+    "doi": "10.9790/0853-150610105107",
+    "pdfPage": 3,
+    "supplemental": true
+   },
+   {
+    "book": "Pakistan Journal of Medical Sciences",
+    "title": "Management of concomitant strip and apical perforation in mandibular first molar",
+    "year": 2022,
+    "page": "2036–2037",
+    "section": "Fig. 3 on PDF p3；18-month follow-up Results on PDF p4",
+    "url": "https://pjms.org.pk/index.php/pjms/article/download/6009/1469/39653#page=4",
+    "role": "supplement",
+    "doi": "10.12669/pjms.38.7.6009",
+    "pdfPage": 4,
+    "supplemental": true
+   },
+   {
     "book": "Pakistan Journal of Medical Sciences",
     "title": "Management of concomitant strip and apical perforation in mandibular first molar",
     "year": 2022,
@@ -32115,6 +32770,28 @@
     "section": "Table 1, author proof p. 4; Localization of perforation",
     "url": "https://doi.org/10.1016/j.joen.2014.02.003",
     "role": "supplement",
+    "supplemental": true
+   },
+   {
+    "book": "Cohen’s Pathways of the Pulp",
+    "title": "Cohen’s Pathways of the Pulp",
+    "year": 2021,
+    "page": "398",
+    "section": "Ch. 10 — Perforation repair; MTA setting and oral fluids",
+    "pdfPage": 411,
+    "edition": "12",
+    "role": "textbook",
+    "chapter": "10 Nonsurgical Retreatment"
+   },
+   {
+    "book": "Journal of Endodontics",
+    "title": "MTA Repair of a Supracrestal Perforation: A Case Report",
+    "year": 2005,
+    "page": "212–214",
+    "section": "Case Report, follow-up Figs. 2–3, and Discussion",
+    "url": "https://doi.org/10.1097/01.don.0000137639.85637.67",
+    "role": "supplement",
+    "doi": "10.1097/01.don.0000137639.85637.67",
     "supplemental": true
    }
   ]
