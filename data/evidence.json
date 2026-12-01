@@ -371,6 +371,42 @@
     "role": "supplement"
    },
    {
+    "book": "Oral Surgery, Oral Medicine, and Oral Pathology",
+    "title": "The significance of the presence of foreign material periapically as a cause of failure of root treatment",
+    "year": 1982,
+    "page": "566–569, 572–573",
+    "section": "Table I; Results (Dentin and cementum chips); Discussion",
+    "url": "https://www.academia.edu/121236585/The_significance_of_the_presence_of_foreign_material_periapically_as_a_cause_of_failure_of_root_treatment",
+    "role": "supplement",
+    "doi": "10.1016/0030-4220(82)90196-7",
+    "pmid": "6960310",
+    "supplemental": true
+   },
+   {
+    "book": "Journal of Endodontics",
+    "title": "Therapy-resistant foreign body giant cell granuloma at the periapex of a root-filled human tooth",
+    "year": 1990,
+    "page": "589",
+    "section": "Original Abstract, biopsy and microanalysis",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/2094762/",
+    "role": "supplement",
+    "doi": "10.1016/S0099-2399(07)80202-0",
+    "pmid": "2094762",
+    "supplemental": true
+   },
+   {
+    "book": "Journal of Endodontics",
+    "title": "Biofilms and Apical Periodontitis: Study of Prevalence and Association with Clinical and Histopathologic Findings",
+    "year": 2010,
+    "page": "1277–1288",
+    "section": "Original abstract and publisher’s Biofilm Overall Prevalence excerpt",
+    "url": "https://www.sciencedirect.com/science/article/pii/S0099239910003791",
+    "role": "supplement",
+    "doi": "10.1016/j.joen.2010.04.007",
+    "pmid": "20647081",
+    "supplemental": true
+   },
+   {
     "book": "Ingle’s Endodontics",
     "edition": "6",
     "page": "334",
@@ -849,6 +885,29 @@
     "chapter": "The microbiology of the necrotic pulp",
     "section": "Antimicrobial resistance",
     "role": "supplement",
+    "supplemental": true
+   },
+   {
+    "book": "Ingle’s Endodontics",
+    "title": "Microbial and Nonmicrobial Etiologies of Endodontic Diseases",
+    "year": 2019,
+    "page": "91",
+    "section": "Chapter 3, paragraph before Apical Periodontitis as a Biofilm-associated Disease; reference 58",
+    "edition": "7",
+    "pdfPage": 116,
+    "chapter": "Chapter 3: Microbial and Nonmicrobial Etiologies of Endodontic Diseases",
+    "role": "textbook"
+   },
+   {
+    "book": "Trends in Microbiology",
+    "title": "Mechanisms of biofilm resistance to antimicrobial agents",
+    "year": 2001,
+    "page": "34",
+    "section": "Introduction, comparison with planktonic forms",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/11166241/",
+    "role": "supplement",
+    "doi": "10.1016/S0966-842X(00)01913-2",
+    "pmid": "11166241",
     "supplemental": true
    }
   ],
@@ -4654,6 +4713,41 @@
     "role": "textbook",
     "page": "20",
     "chapter": "Chapter 1 Wound Healing Subsequent to Injury"
+   },
+   {
+    "book": "Archives of Oral Biology",
+    "title": "Stimulation of prostaglandin E2 biosynthesis in rat dental pulp explants in vitro by 5-hydroxytryptamine",
+    "year": 1982,
+    "page": "961",
+    "section": "Original abstract, Results in excised rat dental pulp",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/6818936/",
+    "role": "supplement",
+    "doi": "10.1016/0003-9969(82)90103-0",
+    "pmid": "6818936",
+    "supplemental": true
+   },
+   {
+    "book": "European Journal of Pharmacology",
+    "title": "5-Hydroxytryptamine stimulates the release of prostacyclin but not thromboxane A2 from isolated rat dental pulp",
+    "year": 1987,
+    "page": "433",
+    "section": "Original abstract, isolated rat pulp and recorded prostacyclin response",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/3301370/",
+    "role": "supplement",
+    "doi": "10.1016/0014-2999(87)90320-7",
+    "pmid": "3301370",
+    "supplemental": true
+   },
+   {
+    "book": "The Dental Pulp: Biology, Pathology, and Regenerative Therapies",
+    "title": "Inflammatory Processes in the Dental Pulp",
+    "year": 2014,
+    "page": "101",
+    "section": "Chapter 7, serotonin paragraph citing references 43–44",
+    "url": "https://link.springer.com/chapter/10.1007/978-3-642-55160-4_7",
+    "role": "supplement",
+    "doi": "10.1007/978-3-642-55160-4_7",
+    "supplemental": true
    },
    {
     "book": "Archives of Oral Biology",
@@ -13600,6 +13694,30 @@
     "supplemental": true
    },
    {
+    "book": "Oral Surgery, Oral Medicine, and Oral Pathology",
+    "title": "Periodontal ligament injection: Distribution of injected solutions",
+    "year": 1983,
+    "page": "232–238",
+    "section": "55(3)；publisher preview，Abstract",
+    "url": "https://www.sciencedirect.com/science/article/pii/0030422083903195",
+    "doi": "10.1016/0030-4220(83)90319-5",
+    "pmid": "6572875",
+    "role": "supplement",
+    "supplemental": true
+   },
+   {
+    "book": "International Journal of Oral Surgery",
+    "title": "Intraligamentary--intraosseous anesthesia. A radiographic demonstration",
+    "year": 1983,
+    "page": "334–339",
+    "section": "12(5)；original Abstract，serial radiographs",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/6420359/#abstract",
+    "doi": "10.1016/S0300-9785(83)80022-2",
+    "pmid": "6420359",
+    "role": "supplement",
+    "supplemental": true
+   },
+   {
     "book": "Journal of Dental Research",
     "title": "A Clinical Trial of Intraligamentary Anesthesia",
     "year": 1989,
@@ -14320,6 +14438,40 @@
     "page": "818",
     "section": "Root-End Resection",
     "role": "textbook"
+   },
+   {
+    "book": "Journal of Endodontics",
+    "title": "Periapical Microsurgery: The Effect of Root Dentinal Defects on Short- and Long-term Outcome",
+    "year": 2015,
+    "page": "22–27",
+    "section": "41(1)；Material and Methods，Surgical phase and Figure 1；Radiographic and Clinical Evaluation",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4306457/#S3",
+    "role": "supplement",
+    "doi": "10.1016/j.joen.2014.08.007",
+    "supplemental": true
+   },
+   {
+    "book": "Journal of Dentistry (Tehran)",
+    "title": "Evaluation of Three Methods in the Diagnosis of Dentin Cracks Caused by Apical Resection",
+    "year": 2013,
+    "page": "179",
+    "section": "10(2):175–185；Table 1",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3666079/#T1",
+    "role": "supplement",
+    "pmid": "23724218",
+    "pdfPage": 5,
+    "supplemental": true
+   },
+   {
+    "book": "The Royal College of Surgeons of England",
+    "title": "Guidelines for Periradicular Surgery",
+    "year": 2020,
+    "page": "13",
+    "pdfPage": 15,
+    "section": "Root resection",
+    "url": "https://www.rcseng.ac.uk/-/media/Files/RCS/FDS/Publications/Periradicular_Surgery_Guidelines_2020.pdf#page=15",
+    "role": "supplement",
+    "supplemental": true
    },
    {
     "book": "Lasers in Surgery and Medicine",
@@ -23119,6 +23271,30 @@
     "chapter": "8 - Local Anesthesia"
    },
    {
+    "book": "Oral Surgery, Oral Medicine, and Oral Pathology",
+    "title": "Periodontal ligament injection: Distribution of injected solutions",
+    "year": 1983,
+    "page": "232–238",
+    "section": "55(3)；publisher preview，Abstract",
+    "url": "https://www.sciencedirect.com/science/article/pii/0030422083903195",
+    "doi": "10.1016/0030-4220(83)90319-5",
+    "pmid": "6572875",
+    "role": "supplement",
+    "supplemental": true
+   },
+   {
+    "book": "International Journal of Oral Surgery",
+    "title": "Intraligamentary--intraosseous anesthesia. A radiographic demonstration",
+    "year": 1983,
+    "page": "334–339",
+    "section": "12(5)；original Abstract，serial radiographs",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/6420359/#abstract",
+    "doi": "10.1016/S0300-9785(83)80022-2",
+    "pmid": "6420359",
+    "role": "supplement",
+    "supplemental": true
+   },
+   {
     "book": "Journal of Dental Research",
     "title": "A Clinical Trial of Intraligamentary Anesthesia",
     "year": 1989,
@@ -23809,6 +23985,28 @@
     "page": "560",
     "chapter": "14 Pulp Reactions to Caries and Dental Procedures",
     "role": "textbook"
+   },
+   {
+    "book": "Journal of Endodontics",
+    "title": "Vasoactive Intestinal Peptide Immunoregulatory Role at the Periapex: Associative and Mechanistic Evidences from Human and Experimental Periapical Lesions",
+    "year": 2019,
+    "page": "1228–1236",
+    "section": "45(10)；Results；Figs. 1B–C and 3C；頁碼為原刊，分圖與全文另從第一作者學位論文 Article 2.3 交叉對讀",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/31402064/#abstract",
+    "doi": "10.1016/j.joen.2019.06.013",
+    "pmid": "31402064",
+    "role": "supplement",
+    "supplemental": true
+   },
+   {
+    "book": "University of São Paulo institutional thesis repository",
+    "title": "Article 2.3 — Vasoactive intestinal peptide (VIP) immunoregulatory role at the periapex: associative and mechanistic evidences from human and experimental periapical lesions",
+    "year": 2021,
+    "page": "165–166、177、181",
+    "section": "Article 2.3；Results；Figures 1B–C, 3C；同一研究的學位論文版，紙本定位屬論文",
+    "url": "https://teses.usp.br/teses/disponiveis/25/25149/tde-05102021-091115/publico/MichelledeCamposSorianiAzevedo.pdf",
+    "role": "supplement",
+    "supplemental": true
    }
   ],
   "dispute": {
@@ -25676,6 +25874,18 @@
     "year": 1982,
     "page": "188、193",
     "section": "Materials, storage stability and Discussion, meaning of available chlorine",
+    "url": "https://www.bauersmiles.com/wp-content/uploads/2015/02/Moorer-1982.pdf#page=7",
+    "role": "supplement",
+    "doi": "10.1111/j.1365-2591.1982.tb01277.x",
+    "pdfPage": 7,
+    "supplemental": true
+   },
+   {
+    "book": "International Endodontic Journal",
+    "title": "Factors promoting the tissue dissolving capability of sodium hypochlorite",
+    "year": 1982,
+    "page": "193",
+    "section": "Discussion: definition of available chlorine",
     "url": "https://www.bauersmiles.com/wp-content/uploads/2015/02/Moorer-1982.pdf#page=7",
     "role": "supplement",
     "doi": "10.1111/j.1365-2591.1982.tb01277.x",
@@ -29185,17 +29395,45 @@
     "role": "supplement",
     "doi": "10.7717/peerj.21487",
     "supplemental": true
+   },
+   {
+    "book": "Journal of Orofacial Pain",
+    "title": "Chronic Orofacial Pain in Southern Chinese People: Experience, Associated Disability, and Help-Seeking Response",
+    "year": 2008,
+    "page": "326",
+    "section": "Table 2: Current or episodic symptom distribution",
+    "url": "https://files.jofph.com/files/article/20231221-625/pdf/jop_22_4_Leung_6.pdf#page=4",
+    "role": "supplement",
+    "doi": "10.11607/jofph.22.4.06",
+    "pmid": "19090405",
+    "pdfPage": 4,
+    "supplemental": true
+   },
+   {
+    "book": "Journal of Orofacial Pain",
+    "title": "Chronic Orofacial Pain in Southern Chinese People: Experience, Associated Disability, and Help-Seeking Response",
+    "year": 2008,
+    "page": "327",
+    "section": "Table 3: Chronic symptom distribution",
+    "url": "https://files.jofph.com/files/article/20231221-625/pdf/jop_22_4_Leung_6.pdf#page=5",
+    "role": "supplement",
+    "doi": "10.11607/jofph.22.4.06",
+    "pmid": "19090405",
+    "pdfPage": 5,
+    "supplemental": true
    }
   ],
   "dispute": {
    "type": "condition",
-   "note": "官答 C。A 的第二名要看調查對象及疼痛分類。一般牙科診所資料將齒槽痛、顳顎痛列在前兩位，美國家戶調查中口瘡則比關節痛常見。D 的神經病理性疼痛定義還需限定在體感神經系統。",
+   "note": "官答 C。A 的順位受收案和分類影響。美國一般牙科診所調查把顳顎關節和咀嚼肌合計，肌肉韌帶痛居次；香港成人電話調查中，顳部疼痛較顳顎關節痛常見。D 的神經病理性疼痛定義另須限定在體感神經系統。",
    "refs": [
     2,
     3,
     4,
     0,
-    1
+    1,
+    5,
+    6
    ]
   }
  },
@@ -33468,6 +33706,32 @@
     "pdfPage": 6,
     "url": "https://doi.org/10.1016/j.joen.2012.06.028",
     "role": "supplement",
+    "supplemental": true
+   },
+   {
+    "book": "Journal of Endodontics",
+    "title": "Radiographic and Clinical Outcomes of the Treatment of Immature Permanent Teeth by Revascularization or Apexification: A Pilot Retrospective Cohort Study",
+    "year": 2014,
+    "page": "1066",
+    "section": "Table 2 and Results；survival versus clinical success",
+    "url": "https://unitau.br/files/arquivos/category_1/Endodontia___ARTIGO_1_1424871002.pdf#page=4",
+    "role": "supplement",
+    "pdfPage": 4,
+    "doi": "10.1016/j.joen.2014.02.016",
+    "pmid": "25069909",
+    "supplemental": true
+   },
+   {
+    "book": "Turkish Journal of Trauma and Emergency Surgery",
+    "title": "Clinical and radiographic evaluation of two different apexification protocols in traumatized immature permanent incisors",
+    "year": 2025,
+    "page": "26",
+    "section": "Results: retained teeth at 24 months, alongside Tables 1–2",
+    "url": "https://pdf.journalagent.com/travma/pdfs/UTD_31_1_23_31.pdf#page=4",
+    "role": "supplement",
+    "doi": "10.14744/tjtes.2024.31532",
+    "pmid": "39775507",
+    "pdfPage": 4,
     "supplemental": true
    },
    {
