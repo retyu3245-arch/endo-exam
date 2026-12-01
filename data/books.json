@@ -1,0 +1,32 @@
+{
+  "pathways": {
+    "title": "Cohen’s Pathways of the Pulp",
+    "edition": "12",
+    "size": 228267319,
+    "signature": "6ec5b1c6b3d37b58660b17f39dc0ad64495c1ed27f5dbccbf6074538cb0d42a9"
+  },
+  "principles": {
+    "title": "Endodontics: Principles and Practice",
+    "edition": "6",
+    "size": 193194758,
+    "signature": "c48d479192734972d01eba4d75dc5338466279ff1746c3f80feb9d78d81b6df9"
+  },
+  "ingle": {
+    "title": "Ingle’s Endodontics",
+    "edition": "7",
+    "size": 71743956,
+    "signature": "0c6d945511fbcb6e069441c42a3011379b0d54eb4bc1b8b7653a909b987eb7b8"
+  },
+  "trauma": {
+    "title": "Textbook and Color Atlas of Traumatic Injuries to the Teeth",
+    "edition": "5",
+    "size": 504725137,
+    "signature": "19d877091630f6c85c49a8f46dce550956debff92d6caf2838c458652db75cfd"
+  },
+  "dentalpulp2002": {
+    "title": "Seltzer and Bender’s Dental Pulp",
+    "edition": "2002",
+    "size": 297173964,
+    "signature": "c78ed35abfe9d26393985a569c7ee147f631dd1d500bbcd4a5381a729dea2182"
+  }
+}

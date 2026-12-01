@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f6f8f8">
+  <meta name="description" content="台灣牙髓病科專科醫師筆試歷屆試題、混卷練習與錯題複習。">
+  <title>Endo 筆試題庫｜Dr.喬巴</title>
+  <link rel="icon" type="image/svg+xml" href="./icon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Noto+Sans+TC:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./style.css?v=1">
+  <script defer src="./book-reader.js"></script>
+  <script type="module" src="./app.js?v=1"></script>
+</head>
+<body>
+  <a class="skip" href="#main">跳到主要內容</a>
+  <header class="site-header">
+    <div class="shell header-inner">
+      <a class="wordmark" href="#home" aria-label="Endo 筆試題庫首頁">
+        <img src="./icon.svg" width="34" height="34" alt="">
+        <span><strong>Endo</strong> <span>筆試題庫</span></span>
+      </a>
+      <nav aria-label="主選單" class="primary-nav">
+        <a href="#home" data-nav="home">練習</a>
+        <a href="#review" data-nav="review">錯題本</a>
+        <a href="#mine" data-nav="mine">我的</a>
+      </nav>
+    </div>
+  </header>
+  <div id="storage-warning" class="storage-warning" role="alert" hidden></div>
+  <main id="main" class="shell main" tabindex="-1">
+    <p role="status">正在載入題庫…</p>
+  </main>
+  <footer class="site-footer">
+    <div class="shell footer-inner">
+      <span class="footer-mark"><strong>Dr.</strong>喬巴</span>
+      <a href="#about">關於與版權</a>
+    </div>
+  </footer>
+  <dialog id="action-dialog" aria-labelledby="dialog-title">
+    <form method="dialog" class="dialog-body">
+      <h2 id="dialog-title"></h2>
+      <p id="dialog-copy"></p>
+      <div class="dialog-actions">
+        <button value="cancel" class="button secondary">取消</button>
+        <button value="confirm" class="button primary" id="dialog-confirm">確認</button>
+      </div>
+    </form>
+  </dialog>
+  <dialog id="figure-dialog" class="figure-dialog" aria-label="原卷附圖">
+    <form method="dialog"><button class="button secondary" aria-label="關閉附圖">關閉</button></form>
+    <img alt="原卷附圖">
+  </dialog>
+  <input id="restore-file" type="file" accept=".json,application/json" hidden>
+  <div id="announcement" class="sr-only" role="status" aria-live="polite"></div>
+</body>
+</html>
