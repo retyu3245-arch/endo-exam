@@ -272,6 +272,18 @@
     "chapter": "15 Microbiology of Endodontic Infections"
    },
    {
+    "book": "Iranian Endodontic Journal",
+    "title": "Scanning Electron Microscopic/Energy-Dispersive X-Ray Analysis in Cases of Apical Periodontitis Refractory to Endodontic Treatment: A Case Series Study",
+    "year": 2019,
+    "page": "306–312",
+    "section": "Case 2, Fig. 2F–H; Case 3, Fig. 3",
+    "doi": "10.22037/iej.v14i4.26018",
+    "pmid": "36794099",
+    "supplemental": true,
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9923418/#fig2",
+    "role": "supplement"
+   },
+   {
     "book": "Journal of Endodontics",
     "title": "Biofilms and apical periodontitis: study of prevalence and association with clinical and histopathologic findings",
     "year": 2010,
@@ -288,7 +300,7 @@
  "105-09": {
   "status": "partial",
   "formalStatus": "partial",
-  "explanation": "原卷答案 B。Ingle 分開描述兩件事：MTA 硬化需要水分，但根尖逆充填時仍要控制術野，避免過多液體沖散材料。D 可理解為潮濕環境下仍能硬化。B 的汞齊與 IRM 毒性排序仍需對照同一實驗的製劑、接觸時間與細胞終點。",
+  "explanation": "官答 B。Zhu 等以人類牙周韌帶細胞與類成骨細胞測得汞齊毒性較高，符合原卷把 B 判錯的方向。Torabinejad 等用小鼠纖維母細胞，在表 1、2 的兩種檢驗中都得到汞齊毒性低於 IRM。B 的判斷取決於細胞和測量方法。D 則需區分 MTA 水合硬化所需水分，以及術野過多液體造成材料被沖散的風險。",
   "references": [
    {
     "book": "Ingle’s Endodontics",
@@ -309,6 +321,40 @@
     "role": "textbook"
    },
    {
+    "book": "Journal of Endodontics",
+    "title": "Cytotoxic evaluation of root-end filling materials in cultures of human osteoblast-like cells and periodontal ligament cells",
+    "year": 1999,
+    "page": "410–412",
+    "section": "Abstract, cytotoxicity ranking",
+    "doi": "10.1016/S0099-2399(99)80267-2",
+    "pmid": "10530239",
+    "supplemental": true,
+    "url": "https://pubmed.ncbi.nlm.nih.gov/10530239/",
+    "role": "supplement"
+   },
+   {
+    "book": "Shanghai Journal of Stomatology",
+    "title": "Effects of three root-end filling materials on human periodontal ligament cells in an in vitro wound model",
+    "year": 2011,
+    "page": "41–45",
+    "section": "Abstract, Results and Conclusion, day 2 vs days 6 and 9",
+    "pmid": "21451897",
+    "supplemental": true,
+    "url": "https://pubmed.ncbi.nlm.nih.gov/21451897/",
+    "role": "supplement"
+   },
+   {
+    "book": "Journal of Endodontics",
+    "title": "Cytotoxicity of four root end filling materials",
+    "year": 1995,
+    "page": "491–492",
+    "section": "第 491 頁表 1（瓊脂覆層）、第 492 頁表 2（放射鉻釋出），新拌與硬化材料",
+    "doi": "10.1016/S0099-2399(06)80518-2",
+    "supplemental": true,
+    "url": "https://doi.org/10.1016/S0099-2399(06)80518-2",
+    "role": "supplement"
+   },
+   {
     "book": "Cohen’s Pathways of the Pulp",
     "edition": "12",
     "pdfPage": 458,
@@ -316,28 +362,6 @@
     "chapter": "11 Periradicular Surgery",
     "section": "Glass Ionomer Cement",
     "role": "textbook"
-   },
-   {
-    "title": "Cytotoxic evaluation of root-end filling materials in cultures of human osteoblast-like cells and periodontal ligament cells",
-    "book": "Journal of Endodontics",
-    "year": 1999,
-    "page": "410–412",
-    "section": "Results and conclusions",
-    "doi": "10.1016/S0099-2399(99)80267-2",
-    "url": "https://doi.org/10.1016/S0099-2399(99)80267-2",
-    "role": "supplement",
-    "supplemental": true
-   },
-   {
-    "title": "Cytotoxicity of four root end filling materials",
-    "book": "Journal of Endodontics",
-    "year": 1995,
-    "page": "489–492",
-    "section": "Results, agar overlay and radiochromium",
-    "doi": "10.1016/S0099-2399(06)80518-2",
-    "url": "https://doi.org/10.1016/S0099-2399(06)80518-2",
-    "role": "supplement",
-    "supplemental": true
    }
   ]
  },
@@ -532,12 +556,45 @@
     "chapter": "13 Structure and Functions of the Dentin-Pulp Complex"
    },
    {
+    "book": "Cohen’s Pathways of the Pulp",
+    "edition": "12",
+    "chapter": "12 Regenerative Endodontics",
+    "pdfPage": 494,
+    "page": "481",
+    "section": "Growth Factors/Morphogens, noncollagenous matrix proteins",
+    "role": "textbook"
+   },
+   {
+    "book": "European Journal of Oral Sciences",
+    "title": "Expression profile of matrix metalloproteinases (MMPs) and tissue inhibitors of MMPs in mature human odontoblasts and pulp tissue",
+    "year": 2003,
+    "page": "117–127",
+    "section": "Abstract, MMPs expressed by mature human odontoblasts",
+    "doi": "10.1034/j.1600-0722.2003.00026.x",
+    "pmid": "12648263",
+    "supplemental": true,
+    "url": "https://pubmed.ncbi.nlm.nih.gov/12648263/",
+    "role": "supplement"
+   },
+   {
+    "book": "Frontiers in Physiology",
+    "title": "Gelatinases Cleave Dentin Sialoprotein Intracellularly",
+    "year": 2020,
+    "page": "686",
+    "section": "Figures 3–5 and Discussion, enzyme activity and dentin sialoprotein cleavage",
+    "doi": "10.3389/fphys.2020.00686",
+    "pmid": "32670089",
+    "supplemental": true,
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7330055/#sec4",
+    "role": "supplement"
+   },
+   {
     "book": "Ingle’s Endodontics",
     "edition": "7",
     "pdfPage": 148,
-    "role": "textbook",
     "page": "123",
-    "chapter": "Chapter 4: Inflammation and Immunological Responses"
+    "chapter": "Chapter 4: Inflammation and Immunological Responses",
+    "role": "textbook"
    }
   ]
  },
@@ -2150,18 +2207,48 @@
    {
     "book": "Ingle’s Endodontics",
     "edition": "7",
-    "pdfPage": 1022,
-    "role": "textbook",
     "page": "997",
-    "chapter": "Chapter 31: Management Considerations for the Medically Complex Endodontic Patient"
+    "pdfPage": 1022,
+    "chapter": "Chapter 31: Management Considerations for the Medically Complex Endodontic Patient",
+    "section": "Hepatic disease, altering medications according to hepatic compromise and the site of metabolism",
+    "role": "textbook"
+   },
+   {
+    "book": "DailyMed",
+    "title": "CARBOCAINE (mepivacaine hydrochloride) dental prescribing information",
+    "year": 2024,
+    "section": "Clinical Pharmacology, liver as the principal site of metabolism",
+    "supplemental": true,
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=1f2f9e40-e437-4124-97b7-df67dbafd154",
+    "role": "supplement"
+   },
+   {
+    "book": "U.S. Food and Drug Administration",
+    "title": "4% Citanest Plain Dental (prilocaine hydrochloride) prescribing information",
+    "year": 2018,
+    "page": "1–2",
+    "section": "Pharmacokinetics and Metabolism",
+    "supplemental": true,
+    "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2018/021382s008lbl.pdf#page=1",
+    "role": "supplement"
+   },
+   {
+    "book": "U.S. Food and Drug Administration",
+    "title": "Articaine HCl and epinephrine dental injection prescribing information",
+    "year": 2006,
+    "page": "3",
+    "section": "Clinical Pharmacology, Metabolism",
+    "supplemental": true,
+    "url": "https://www.accessdata.fda.gov/drugsatfda_docs/nda/2006/022010s000_Lbl.pdf#page=3",
+    "role": "supplement"
    },
    {
     "book": "Ingle’s Endodontics",
     "edition": "7",
     "pdfPage": 1037,
-    "role": "textbook",
     "page": "1012",
-    "chapter": "Chapter 32: Drug Interactions and Laboratory Tests"
+    "chapter": "Chapter 32: Drug Interactions and Laboratory Tests",
+    "role": "textbook"
    },
    {
     "book": "CDC National Center for Health Statistics",
@@ -2566,6 +2653,29 @@
     "role": "supplement"
    },
    {
+    "book": "International Endodontic Journal",
+    "title": "Root canal systems of the mandibular and maxillary first permanent molar teeth of South Asian Pakistanis",
+    "year": 2001,
+    "page": "263–266",
+    "section": "Abstract, sample and root canal morphology; exact DB table separately corroborated by Gopikrishna",
+    "doi": "10.1046/j.1365-2591.2001.00377.x",
+    "pmid": "11482136",
+    "supplemental": true,
+    "url": "https://pubmed.ncbi.nlm.nih.gov/11482136/",
+    "role": "named"
+   },
+   {
+    "book": "Journal of Endodontics",
+    "title": "Endodontic Management of a Maxillary First Molar with a Single Root and a Single Canal Diagnosed with the Aid of Spiral CT: A Case Report",
+    "year": 2006,
+    "page": "689",
+    "section": "Table 1, Wasti et al. (2001), DB row (30 teeth)",
+    "doi": "10.1016/j.joen.2005.10.057",
+    "supplemental": true,
+    "url": "https://www.rootcanalfoundation.com/img/pdf/J-ENDOD-2006-SINGLE-ROOTED-MAXILLARY-MOLAR-WITH-SINGLE-CANALS.pdf",
+    "role": "supplement"
+   },
+   {
     "book": "Ingle’s Endodontics",
     "edition": "7",
     "pdfPage": 78,
@@ -2667,6 +2777,17 @@
     "page": "172–176",
     "role": "supplement",
     "supplemental": true
+   },
+   {
+    "book": "International Journal of Oral Science",
+    "title": "Three-dimensional analysis of the physiological foramen geometry of maxillary and mandibular molars by means of micro-CT",
+    "year": 2017,
+    "page": "153",
+    "section": "Table 3, maxillary first molar single palatal foramen, wide diameter",
+    "doi": "10.1038/ijos.2017.29",
+    "supplemental": true,
+    "url": "https://www.nature.com/articles/ijos201729.pdf#page=3",
+    "role": "supplement"
    },
    {
     "book": "Journal of Endodontics",
@@ -2848,6 +2969,18 @@
     "role": "textbook",
     "page": "516",
     "chapter": "13 Structure and Functions of the Dentin-Pulp Complex"
+   },
+   {
+    "book": "Okajimas Folia Anatomica Japonica",
+    "title": "A Histological Study of the Organic Elements in the Human Enamel focusing on the Extent of the Odontoblast Process",
+    "year": 1998,
+    "page": "322–325",
+    "section": "Figures 3–4 and 8–9, enamel extensions and peritubular space in human premolars",
+    "doi": "10.2535/ofaj1936.74.6_317",
+    "pmid": "9584521",
+    "supplemental": true,
+    "url": "https://www.jstage.jst.go.jp/article/ofaj1936/74/6/74_317/_pdf#page=6",
+    "role": "supplement"
    },
    {
     "book": "Cohen’s Pathways of the Pulp",
@@ -3903,6 +4036,40 @@
    },
    {
     "book": "Journal of Endodontics",
+    "title": "Results of endodontic retreatment: a randomized clinical study comparing surgical and nonsurgical procedures",
+    "year": 1999,
+    "page": "816–817",
+    "section": "Results and Discussion, recurrence of periapical radiolucency or clinical symptoms in four cases",
+    "doi": "10.1016/S0099-2399(99)80304-5",
+    "pmid": "10726528",
+    "supplemental": true,
+    "url": "https://www.researchgate.net/publication/12588515_Results_of_Endodontic_Retreatment_A_randomized_clinical_study_comparing_surgical_and_non-surgical_procedures",
+    "role": "named"
+   },
+   {
+    "book": "Cochrane Database of Systematic Reviews",
+    "title": "Endodontic procedures for retreatment of periapical lesions",
+    "year": 2016,
+    "section": "Analysis 1.1, one-year healing: Kvist study data supplied by investigator",
+    "doi": "10.1002/14651858.CD005511.pub3",
+    "supplemental": true,
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6461161/",
+    "role": "supplement"
+   },
+   {
+    "book": "Journal of Endodontics",
+    "title": "Long-term Success and Survival of Endodontic Microsurgery",
+    "year": 2020,
+    "page": "149, 152, 154",
+    "section": "Abstract, teeth; Short-term vs Long-term Outcome Comparisons and Table 2, roots",
+    "doi": "10.1016/j.joen.2019.10.022",
+    "pmid": "31879031",
+    "supplemental": true,
+    "url": "https://www.researchgate.net/publication/338143046_Long-term_Success_and_Survival_of_Endodontic_Microsurgery",
+    "role": "supplement"
+   },
+   {
+    "book": "Journal of Endodontics",
     "title": "Comparison of Clinical Outcomes of Endodontic Microsurgery: 1 Year versus Long-term Follow-up",
     "year": 2014,
     "page": "492–493",
@@ -4178,7 +4345,7 @@
  "106-45": {
   "status": "partial",
   "formalStatus": "partial",
-  "explanation": "官答 A 的約 5% 對應 Reeh 等第 514 頁表 1，開髓後牙尖剛性下降約 5.6%。若按題目字面問斷裂負荷，Sabeti 等表 1 的上顎 molar 保守開髓組平均 1,705.69 N、完整牙組 2,118.85 N，相差約 19.5%，接近 C。Plotino 等表 3 在另一組牙齒則未見同樣顯著的差異。讀這題要先區分剛性與斷裂負荷，再看牙種及開髓設計。 Sabeti 作者稿的整體檢定與兩兩比較敘述不一致，這裡的 19.5% 是由表中兩組均值算得。",
+  "explanation": "官答 A 的約 5% 可對應 Reeh 等第 514 頁表 1，開髓後牙尖剛性下降約 5.6%。剛性與斷裂負荷是不同指標。Krishan 等表 3 的下顎第一 molar，保守開髓組與完整組的平均斷裂負荷相差約 21.8%，但未達顯著。Moore 等圖 3 可算出接近 D 的 43.7%，比較的卻是傳統開髓與完整牙，其保守開髓組則相差約 30.7%。不能只看百分比選答案，還需核對牙種、開髓方式及量測指標。",
   "references": [
    {
     "book": "Cohen’s Pathways of the Pulp",
@@ -4204,7 +4371,7 @@
     "year": 1989,
     "page": "514",
     "pdfPage": 3,
-    "section": "Results；Tables 1–2 ／ Results；Tables 1–2：relative cuspal stiffness",
+    "section": "Results；Tables 1–2 ／ Results；Tables 1–2：relative cuspal stiffness ／ Table 1, relative cuspal stiffness by procedural step",
     "doi": "10.1016/S0099-2399(89)80191-8",
     "supplemental": true,
     "url": "https://doi.org/10.1016/S0099-2399(89)80191-8",
@@ -4228,11 +4395,35 @@
     "title": "Impact of Access Cavity Design and Root Canal Taper on Fracture Resistance of Endodontically Treated Teeth: An Ex Vivo Investigation",
     "year": 2018,
     "page": "作者稿第 4 頁",
-    "section": "Table 1, Fracture Resistance Values of Teeth with Different Access Cavity Designs",
+    "section": "Table 1, Fracture Resistance Values of Teeth with Different Access Cavity Designs ／ Author manuscript pp. 2, 4, Results and Table 1",
     "doi": "10.1016/j.joen.2018.05.006",
     "pmid": "30049471",
     "supplemental": true,
     "url": "https://www.researchgate.net/publication/326552655_Impact_of_Access_Cavity_Design_and_Root_Canal_Taper_on_Fracture_Resistance_of_Endodontically_Treated_Teeth_An_Ex_Vivo_Investigation",
+    "role": "supplement"
+   },
+   {
+    "book": "Journal of Endodontics",
+    "title": "Impacts of conservative endodontic cavity on root canal instrumentation efficacy and resistance to fracture assessed in incisors, premolars, and molars",
+    "year": 2014,
+    "page": "1165",
+    "section": "Table 3, Load at Fracture, CEC/TEC/Control by tooth type",
+    "doi": "10.1016/j.joen.2013.12.012",
+    "pmid": "25069925",
+    "supplemental": true,
+    "url": "https://www.academia.edu/24557156/Impacts_of_Conservative_Endodontic_Cavity_on_Root_Canal_Instrumentation_Efficacy_and_Resistance_to_Fracture_Assessed_in_Incisors_Premolars_and_Molars",
+    "role": "supplement"
+   },
+   {
+    "book": "Journal of Endodontics",
+    "title": "Impacts of Contracted Endodontic Cavities on Instrumentation Efficacy and Biomechanical Responses in Maxillary Molars",
+    "year": 2016,
+    "page": "1779, 1782",
+    "section": "Abstract numerical results; Figure 3, mean load at failure in maxillary molars",
+    "doi": "10.1016/j.joen.2016.08.028",
+    "pmid": "27871481",
+    "supplemental": true,
+    "url": "https://www.sswhitedental.com/media/wysiwyg/pdfs/Contracted%20Endodontic%20Cavities.pdf#page=4",
     "role": "supplement"
    },
    {
@@ -4282,6 +4473,30 @@
     "supplemental": true,
     "pmid": "2639947",
     "doi": "10.1016/S0099-2399(89)80191-8",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/2639947/",
+    "role": "supplement"
+   },
+   {
+    "book": "Journal of Endodontics",
+    "title": "Impact of Access Cavity Design and Root Canal Taper on Fracture Resistance of Endodontically Treated Teeth: An Ex Vivo Investigation",
+    "year": 2018,
+    "page": "1402–1406",
+    "section": "Author manuscript pp. 2, 4, Results and Table 1",
+    "doi": "10.1016/j.joen.2018.05.006",
+    "pmid": "30049471",
+    "supplemental": true,
+    "url": "https://www.researchgate.net/publication/326552655_Impact_of_Access_Cavity_Design_and_Root_Canal_Taper_on_Fracture_Resistance_of_Endodontically_Treated_Teeth_An_Ex_Vivo_Investigation",
+    "role": "supplement"
+   },
+   {
+    "book": "Journal of Endodontics",
+    "title": "Reduction in tooth stiffness as a result of endodontic and restorative procedures",
+    "year": 1989,
+    "page": "514",
+    "section": "Table 1, relative cuspal stiffness by procedural step",
+    "doi": "10.1016/S0099-2399(89)80191-8",
+    "pmid": "2639947",
+    "supplemental": true,
     "url": "https://pubmed.ncbi.nlm.nih.gov/2639947/",
     "role": "supplement"
    }
@@ -4355,6 +4570,17 @@
     "page": "376",
     "role": "textbook",
     "chapter": "17 - Bleaching Discolored Nonvital Teeth"
+   },
+   {
+    "book": "Journal of Endodontics",
+    "title": "Effect of different protective base materials on hydrogen peroxide leakage during intracoronal bleaching in vitro",
+    "year": 1992,
+    "page": "114–117",
+    "section": "Abstract, bovine base thickness and human IRM position relative to the CEJ",
+    "doi": "10.1016/S0099-2399(06)81310-5",
+    "supplemental": true,
+    "url": "https://cris.tau.ac.il/en/publications/effect-of-different-protective-base-materials-on-hydrogen-peroxid/",
+    "role": "supplement"
    }
   ]
  },
@@ -4394,6 +4620,39 @@
     "role": "textbook",
     "page": "1133",
     "chapter": "Chapter 37: Endodontic Therapy in the Elderly Patient"
+   },
+   {
+    "book": "Journal of Forensic Dental Sciences",
+    "title": "Role of dental pulp in age estimation: A quantitative and morphometric study",
+    "year": 2019,
+    "page": "95–102",
+    "section": "Results and Figure 7, mean vessel diameter per square millimetre",
+    "doi": "10.4103/jfo.jfds_57_19",
+    "pmid": "32082045",
+    "supplemental": true,
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7006301/",
+    "role": "supplement"
+   },
+   {
+    "book": "Journal of Oral Science",
+    "title": "Effect of age on pulpal blood flow in human teeth during orthodontic movement",
+    "year": 2018,
+    "page": "446",
+    "section": "Abstract, baseline group difference in laser Doppler pulpal signal",
+    "doi": "10.2334/josnusd.17-0316",
+    "pmid": "30249934",
+    "supplemental": true,
+    "url": "https://www.jstage.jst.go.jp/article/josnusd/60/3/60_17-0316/_pdf#page=1",
+    "role": "supplement"
+   },
+   {
+    "book": "Ingle’s Endodontics",
+    "edition": "7",
+    "chapter": "Chapter 37: Endodontic Therapy in the Elderly Patient",
+    "page": "1133",
+    "pdfPage": 1158,
+    "section": "Age-related pulp changes",
+    "role": "textbook"
    }
   ]
  },
@@ -5323,6 +5582,27 @@
     "page": "368",
     "role": "textbook",
     "chapter": "10 Nonsurgical Retreatment"
+   },
+   {
+    "book": "Journal of Nihon University School of Dentistry",
+    "title": "Solubilizing efficiency of different gutta-percha solvents: A comparative study",
+    "year": 1997,
+    "page": "134",
+    "section": "Results, Figure 1 and Table 1, halothane, eucalyptol and turpentine",
+    "doi": "10.2334/josnusd1959.39.133",
+    "supplemental": true,
+    "url": "https://www.jstage.jst.go.jp/article/josnusd1959/39/3/39_3_133/_pdf#page=2",
+    "role": "supplement"
+   },
+   {
+    "book": "Agency for Toxic Substances and Disease Registry",
+    "title": "Toxicological Profile for Vinyl Chloride",
+    "year": 2024,
+    "page": "Table 4-2",
+    "section": "Physical and Chemical Properties of Vinyl Chloride, physical state and boiling point",
+    "supplemental": true,
+    "url": "https://www.ncbi.nlm.nih.gov/books/NBK601951/table/ch4.tab2/",
+    "role": "supplement"
    }
   ]
  },
@@ -5351,9 +5631,9 @@
   ]
  },
  "107-22": {
-  "status": "verified",
+  "status": "partial",
   "formalStatus": "partial",
-  "explanation": "選 A。術前有無根尖周病灶，是所列選項中最有直接證據的非手術根管再治療預後因子。Ng、Mann 與 Gulabivala 的系統性回顧 Table 5 依嚴格標準估計，術前有病灶組成功率 65.7%，無病灶組 93.5%，差約 28 個百分點。2022 年學會綜論也將術前根尖病灶列為重要預後因子。這裡的成功率以臨床與影像癒合判定，和保留牙齒的存留率是不同結局。",
+  "explanation": "選 A。術前有無根尖周病灶，是所列選項中最有直接證據的非手術根管再治療預後因子。Ng、Mann 與 Gulabivala 的系統性回顧 Table 5 依嚴格標準估計，術前有病灶組成功率 65.7%，無病灶組 93.5%，差約 28 個百分點。2022 年學會綜論也將術前根尖病灶列為重要預後因子。這裡的成功率以臨床與影像癒合判定，和保留牙齒的存留率是不同結局。 釘柱在研究中記錄的是術後修復，不能用來估計術前已經有釘柱的影響。現有資料支持選 A 的臨床理由，尚未在同一個與題面吻合的比較中排出這四項的相對影響。",
   "references": [
    {
     "book": "Ingle’s Endodontics",
@@ -5368,11 +5648,12 @@
     "title": "非手術性根管再治療之預後及影響因子",
     "book": "牙髓病科學雜誌（Journal of Endodontic Science）",
     "year": 2022,
-    "section": "2022;13(2)，印刷頁 11–12／單篇 PDF 第 2–3 頁，術前顯著影響因子及表二",
+    "section": "2022;13(2)，印刷頁 11–12／單篇 PDF 第 2–3 頁，術前顯著影響因子及表二 ／ 單篇 PDF 第 2 頁",
     "support": "綜論明列根尖病灶為影響非手術性再治療預後最重要的因子，直接支持 A；轉述統合資料中無病灶者的成功率比有病灶者高約 28%。",
     "url": "https://www.aeroc.org.tw/publications/magazine/2022081302/01.%E9%9D%9E%E6%89%8B%E8%A1%93%E6%80%A7%E6%A0%B9%E7%AE%A1%E5%86%8D%E6%B2%BB%E7%99%82%E4%B9%8B%E9%A0%90%E5%BE%8C%E5%8F%8A%E5%BD%B1%E9%9F%BF%E5%9B%A0%E5%AD%90.pdf",
     "role": "society",
-    "supplemental": true
+    "supplemental": true,
+    "page": "11"
    },
    {
     "book": "International Endodontic Journal",
@@ -5388,24 +5669,131 @@
     "supplemental": true
    },
    {
-    "book": "Cohen’s Pathways of the Pulp",
-    "edition": "12",
-    "pdfPage": 319,
-    "role": "textbook",
-    "page": "306",
-    "chapter": "9 Obturation of the Cleaned and Shaped Root Canal System"
+    "book": "International Endodontic Journal",
+    "title": "A prospective study of the factors affecting outcomes of nonsurgical root canal treatment: Part 1: periapical health",
+    "year": 2011,
+    "volume": "44",
+    "issue": "7",
+    "page": "594",
+    "doi": "10.1111/j.1365-2591.2011.01872.x",
+    "section": "Table 5, unadjusted preoperative tooth factors; retreatment column ／ Table 13, final multivariable logistic model, pooled primary and secondary treatment ／ Table 9, postoperative restorative factors; Core restorative material",
+    "supplemental": true,
+    "url": "https://octanecdn.com/redrocksendocom/ngnonsurgicaloutcomesperiapicalhealth.pdf#page=12",
+    "role": "supplement"
    },
    {
     "book": "Journal of Endodontics",
     "title": "Treatment Outcome in Endodontics: The Toronto Study—Phases 3 and 4: Orthograde Retreatment",
     "year": 2008,
-    "page": "136",
-    "section": "Discussion，Previous root filling quality 段；另參 Tables 1、4",
+    "volume": "34",
+    "issue": "2",
+    "page": "135",
+    "section": "Table 4, pooled phases 1–4, multivariable model for persistent disease ／ Tables 1、2、4；pooled phases 1–4",
     "doi": "10.1016/j.joen.2007.11.003",
+    "url": "https://doi.org/10.1016/j.joen.2007.11.003",
+    "role": "supplement",
+    "supplemental": true
+   },
+   {
+    "book": "International Endodontic Journal",
+    "title": "A prospective study of the factors affecting outcomes of nonsurgical root canal treatment: part 2: tooth survival",
+    "year": 2011,
+    "volume": "44",
+    "issue": "7",
+    "page": "621",
+    "section": "Results, postoperative restorative factors; cast post and core ／ Table 9, definitive models, preoperative pain",
+    "doi": "10.1111/j.1365-2591.2011.01873.x",
+    "pmid": "21366627",
+    "url": "https://www.aae.org/specialty/wp-content/uploads/sites/2/2017/07/ngnonsurgicaloutcomestoothsurvival.pdf#page=12",
+    "role": "supplement",
+    "supplemental": true
+   },
+   {
+    "book": "International Endodontic Journal",
+    "title": "A prospective study of the factors affecting outcomes of nonsurgical root canal treatment: Part 1: periapical health",
+    "year": 2011,
+    "volume": "44",
+    "issue": "7",
+    "page": "594",
+    "doi": "10.1111/j.1365-2591.2011.01872.x",
+    "section": "Table 5, unadjusted preoperative tooth factors; retreatment column",
     "supplemental": true,
-    "pdfPage": 6,
-    "url": "https://hodsollhousedental.co.uk/wp-content/uploads/2014/01/de-chevigny-phase-3-and-4-retreatment.pdf#page=6",
+    "url": "https://octanecdn.com/redrocksendocom/ngnonsurgicaloutcomesperiapicalhealth.pdf#page=12",
     "role": "supplement"
+   },
+   {
+    "book": "International Endodontic Journal",
+    "title": "A prospective study of the factors affecting outcomes of nonsurgical root canal treatment: Part 1: periapical health",
+    "year": 2011,
+    "volume": "44",
+    "issue": "7",
+    "page": "601",
+    "doi": "10.1111/j.1365-2591.2011.01872.x",
+    "section": "Table 13, final multivariable logistic model, pooled primary and secondary treatment",
+    "supplemental": true,
+    "url": "https://octanecdn.com/redrocksendocom/ngnonsurgicaloutcomesperiapicalhealth.pdf#page=19",
+    "role": "supplement"
+   },
+   {
+    "book": "Journal of Endodontics",
+    "title": "Treatment Outcome in Endodontics: The Toronto Study—Phases 3 and 4: Orthograde Retreatment",
+    "year": 2008,
+    "volume": "34",
+    "issue": "2",
+    "page": "135",
+    "section": "Table 4, pooled phases 1–4, multivariable model for persistent disease",
+    "doi": "10.1016/j.joen.2007.11.003",
+    "url": "https://doi.org/10.1016/j.joen.2007.11.003",
+    "role": "supplement",
+    "supplemental": true
+   },
+   {
+    "book": "牙髓病科學雜誌（Journal of Endodontic Science）",
+    "title": "非手術性根管再治療之預後及影響因子",
+    "year": 2022,
+    "volume": "13",
+    "issue": "2",
+    "pdfPage": 2,
+    "section": "單篇 PDF 第 2 頁",
+    "page": "11",
+    "supplemental": true,
+    "url": "https://www.aeroc.org.tw/publications/magazine/2022081302/01.%E9%9D%9E%E6%89%8B%E8%A1%93%E6%80%A7%E6%A0%B9%E7%AE%A1%E5%86%8D%E6%B2%BB%E7%99%82%E4%B9%8B%E9%A0%90%E5%BE%8C%E5%8F%8A%E5%BD%B1%E9%9F%BF%E5%9B%A0%E5%AD%90.pdf",
+    "role": "society"
+   },
+   {
+    "book": "Cohen’s Pathways of the Pulp",
+    "edition": "12",
+    "pdfPage": 319,
+    "page": "306",
+    "chapter": "9 Obturation of the Cleaned and Shaped Root Canal System",
+    "role": "textbook"
+   },
+   {
+    "book": "International Endodontic Journal",
+    "title": "A prospective study of the factors affecting outcomes of nonsurgical root canal treatment: Part 1: periapical health",
+    "year": 2011,
+    "volume": "44",
+    "issue": "7",
+    "page": "599",
+    "doi": "10.1111/j.1365-2591.2011.01872.x",
+    "section": "Table 9, postoperative restorative factors; Core restorative material",
+    "supplemental": true,
+    "url": "https://octanecdn.com/redrocksendocom/ngnonsurgicaloutcomesperiapicalhealth.pdf#page=17",
+    "role": "supplement"
+   },
+   {
+    "book": "International Endodontic Journal",
+    "title": "A prospective study of the factors affecting outcomes of nonsurgical root canal treatment: part 2: tooth survival",
+    "year": 2011,
+    "volume": "44",
+    "issue": "7",
+    "page": "621",
+    "section": "Results, postoperative restorative factors; cast post and core",
+    "doi": "10.1111/j.1365-2591.2011.01873.x",
+    "pmid": "21366627",
+    "url": "https://www.aae.org/specialty/wp-content/uploads/sites/2/2017/07/ngnonsurgicaloutcomestoothsurvival.pdf#page=12",
+    "role": "supplement",
+    "supplemental": true
    },
    {
     "book": "Journal of Endodontics",
@@ -5417,6 +5805,20 @@
     "supplemental": true,
     "url": "https://doi.org/10.1016/j.joen.2007.11.003",
     "role": "supplement"
+   },
+   {
+    "book": "International Endodontic Journal",
+    "title": "A prospective study of the factors affecting outcomes of nonsurgical root canal treatment: part 2: tooth survival",
+    "year": 2011,
+    "volume": "44",
+    "issue": "7",
+    "page": "620",
+    "section": "Table 9, definitive models, preoperative pain",
+    "doi": "10.1111/j.1365-2591.2011.01873.x",
+    "pmid": "21366627",
+    "url": "https://www.aae.org/specialty/wp-content/uploads/sites/2/2017/07/ngnonsurgicaloutcomestoothsurvival.pdf#page=11",
+    "role": "supplement",
+    "supplemental": true
    }
   ],
   "textbookSupport": "Ingle 7e p.360 的段落討論再治療預後與術前根尖狀態。"
@@ -5840,7 +6242,7 @@
  "107-32": {
   "status": "verified",
   "formalStatus": "verified",
-  "explanation": "牙本質混合層中的膠原可能遭酵素分解，使黏結界面退化；所引研究指出，使用 CHX 可減少這種退化並維持混合層穩定。因此，「CHX 會降低黏結穩定性」的方向相反。",
+  "explanation": "牙本質混合層中的膠原可能遭酵素分解，使黏結界面退化。所引研究指出，使用 CHX 可減少這種退化並維持混合層穩定。因此，「CHX 會降低黏結穩定性」的方向相反。 直接測試根內牙本質的 Lindblad 等研究，在 2% CHX 處理釘道一年後，所測組合的黏結強度維持或提高。",
   "references": [
    {
     "book": "Cohen’s Pathways of the Pulp",
@@ -5850,6 +6252,17 @@
     "page": "568",
     "section": "Stability of the Hybrid Layer",
     "role": "textbook"
+   },
+   {
+    "book": "Journal of Dentistry",
+    "title": "One year effect of chlorhexidine on bonding of fibre-reinforced composite root canal post to dentine",
+    "page": "718–722",
+    "section": "原著 Results、圖 1，一年後推出黏結強度",
+    "doi": "10.1016/j.jdent.2012.05.002",
+    "year": 2012,
+    "url": "https://doi.org/10.1016/j.jdent.2012.05.002",
+    "role": "supplement",
+    "supplemental": true
    },
    {
     "book": "Journal of Endodontics",
@@ -6278,12 +6691,23 @@
     "chapter": "13 Structure and Functions of the Dentin-Pulp Complex"
    },
    {
+    "book": "Frontiers in Physiology",
+    "title": "Human odontoblast-like cells produce nitric oxide with antibacterial activity upon TLR2 activation",
+    "year": 2015,
+    "page": "185",
+    "section": "Results, Figures 1–2 and 4, nitric oxide response and NOS2 expression in inflamed pulps",
+    "doi": "10.3389/fphys.2015.00185",
+    "supplemental": true,
+    "url": "https://www.frontiersin.org/journals/physiology/articles/10.3389/fphys.2015.00185/full",
+    "role": "supplement"
+   },
+   {
     "book": "Ingle’s Endodontics",
     "edition": "7",
     "pdfPage": 170,
-    "role": "textbook",
     "page": "145",
-    "chapter": "Chapter 5: Pulpal Pathosis"
+    "chapter": "Chapter 5: Pulpal Pathosis",
+    "role": "textbook"
    },
    {
     "book": "International Endodontic Journal",
@@ -7059,10 +7483,11 @@
     "year": 2010,
     "volume": "36",
     "issue": "8",
-    "page": "1277–1288",
+    "page": "1278–1279",
     "doi": "10.1016/j.joen.2010.04.007",
-    "section": "Results，Table 1，頁 1278–1279",
+    "section": "Methods p.1278；Table 1；Results pp.1278–1279",
     "supplemental": true,
+    "pmid": "20647081",
     "url": "https://doi.org/10.1016/j.joen.2010.04.007",
     "role": "supplement"
    },
@@ -7218,9 +7643,9 @@
   ]
  },
  "108-11": {
-  "status": "verified",
-  "formalStatus": "verified",
-  "explanation": "非手術再治療的綜論把術前根尖病灶有無列為最重要的預後因子之一，也是四選項中最直接反映根尖癒合風險者。鈣化及冠側斷械會增加清創難度，其影響也取決於能否移除或繞過阻礙。",
+  "status": "partial",
+  "formalStatus": "partial",
+  "explanation": "官答 C。Ng 等第 594 頁表 5 的再治療組中，術前有根尖病灶者癒合率為 73.5%，牙周韌帶影像完整者為 89.1%。有、無術前疼痛者則為 80.1% 與 80.2%。這支持將根尖病灶列為重要的癒合預後因子。研究沒有在同一調整模型中比較鈣化、疼痛、病灶及位於根管口的斷械，且牙齒存留與根尖癒合的結果不同，所以無法直接排出四項的影響大小。",
   "references": [
    {
     "book": "非手術性根管再治療之預後及影響因子",
@@ -7241,6 +7666,65 @@
     "role": "textbook"
    },
    {
+    "book": "Cohen’s Pathways of the Pulp",
+    "edition": "12",
+    "pdfPage": 160,
+    "page": "147",
+    "chapter": "5 Case Assessment and Treatment Planning",
+    "role": "textbook"
+   },
+   {
+    "book": "International Endodontic Journal",
+    "title": "A prospective study of the factors affecting outcomes of nonsurgical root canal treatment: Part 1: periapical health",
+    "year": 2011,
+    "volume": "44",
+    "issue": "7",
+    "page": "594",
+    "doi": "10.1111/j.1365-2591.2011.01872.x",
+    "section": "Table 5, unadjusted preoperative tooth factors; retreatment column ／ Table 6, fractured instrument and fate of foreign material; p. 602 Foreign materials in the root canal ／ Table 13, final multivariable logistic model, pooled primary and secondary treatment",
+    "supplemental": true,
+    "url": "https://octanecdn.com/redrocksendocom/ngnonsurgicaloutcomesperiapicalhealth.pdf#page=12",
+    "role": "supplement"
+   },
+   {
+    "book": "Journal of Endodontics",
+    "title": "The outcome of endodontic retreatment: a 2-yr follow-up",
+    "page": "2–3",
+    "section": "第 2 頁分組，第 3 頁表 2，鈣化與斷械分類",
+    "doi": "10.1097/00004770-200401000-00001",
+    "year": 2004,
+    "url": "https://www.urawa-micro.com/pdf/document-1.pdf#page=3",
+    "role": "supplement",
+    "supplemental": true
+   },
+   {
+    "book": "International Endodontic Journal",
+    "title": "A prospective study of the factors affecting outcomes of nonsurgical root canal treatment: part 2: tooth survival",
+    "year": 2011,
+    "volume": "44",
+    "issue": "7",
+    "page": "620",
+    "section": "Table 9, definitive models, preoperative pain",
+    "doi": "10.1111/j.1365-2591.2011.01873.x",
+    "pmid": "21366627",
+    "url": "https://www.aae.org/specialty/wp-content/uploads/sites/2/2017/07/ngnonsurgicaloutcomestoothsurvival.pdf#page=11",
+    "role": "supplement",
+    "supplemental": true
+   },
+   {
+    "book": "Journal of Endodontics",
+    "title": "Treatment Outcome in Endodontics: The Toronto Study—Phases 3 and 4: Orthograde Retreatment",
+    "year": 2008,
+    "volume": "34",
+    "issue": "2",
+    "page": "135",
+    "section": "Table 4, pooled phases 1–4, multivariable model for persistent disease",
+    "doi": "10.1016/j.joen.2007.11.003",
+    "url": "https://doi.org/10.1016/j.joen.2007.11.003",
+    "role": "supplement",
+    "supplemental": true
+   },
+   {
     "book": "牙髓病科學雜誌（Journal of Endodontic Science）",
     "title": "非手術性根管再治療之預後及影響因子",
     "year": 2022,
@@ -7249,43 +7733,70 @@
     "pdfPage": 2,
     "section": "單篇 PDF 第 2 頁",
     "page": "11",
+    "supplemental": true,
     "url": "https://www.aeroc.org.tw/publications/magazine/2022081302/01.%E9%9D%9E%E6%89%8B%E8%A1%93%E6%80%A7%E6%A0%B9%E7%AE%A1%E5%86%8D%E6%B2%BB%E7%99%82%E4%B9%8B%E9%A0%90%E5%BE%8C%E5%8F%8A%E5%BD%B1%E9%9F%BF%E5%9B%A0%E5%AD%90.pdf",
-    "role": "society",
+    "role": "society"
+   },
+   {
+    "book": "Journal of Endodontics",
+    "title": "The impact of instrument fracture on outcome of endodontic treatment",
+    "year": 2005,
+    "volume": "31",
+    "issue": "12",
+    "page": "848",
+    "section": "Table 2, location of fragments; Table 3, case-control outcome by periapical status",
+    "doi": "10.1097/01.don.0000164127.62864.7c",
+    "pmid": "16306815",
+    "url": "https://suffolkrootcanal.co.uk/wp-content/uploads/2015/04/The-impact-of-instrument-fracture-on-outcome-of-endodontic-treatment-Spili-2005.pdf#page=4",
+    "role": "supplement",
     "supplemental": true
-   },
-   {
-    "book": "International Endodontic Journal",
-    "title": "A prospective study of the factors affecting outcomes of nonsurgical root canal treatment: Part 1: periapical health",
-    "year": 2011,
-    "volume": "44",
-    "issue": "7",
-    "page": "583–609",
-    "doi": "10.1111/j.1365-2591.2011.01872.x",
-    "section": "Results，Table 11；Discussion，頁 600–601",
-    "supplemental": true,
-    "url": "https://doi.org/10.1111/j.1365-2591.2011.01872.x",
-    "role": "supplement"
-   },
-   {
-    "book": "International Endodontic Journal",
-    "title": "A prospective study of the factors affecting outcomes of nonsurgical root canal treatment: Part 1: periapical health",
-    "year": 2011,
-    "volume": "44",
-    "issue": "7",
-    "page": "583–609",
-    "doi": "10.1111/j.1365-2591.2011.01872.x",
-    "section": "Abstract；Results，Table 11，頁 600",
-    "supplemental": true,
-    "url": "https://doi.org/10.1111/j.1365-2591.2011.01872.x",
-    "role": "supplement"
    },
    {
     "book": "Cohen’s Pathways of the Pulp",
     "edition": "12",
     "pdfPage": 781,
-    "role": "textbook",
     "page": "768",
-    "chapter": "20 Managing Iatrogenic Events"
+    "chapter": "20 Managing Iatrogenic Events",
+    "role": "textbook"
+   },
+   {
+    "book": "International Endodontic Journal",
+    "title": "A prospective study of the factors affecting outcomes of nonsurgical root canal treatment: Part 1: periapical health",
+    "year": 2011,
+    "volume": "44",
+    "issue": "7",
+    "page": "594",
+    "doi": "10.1111/j.1365-2591.2011.01872.x",
+    "section": "Table 5, unadjusted preoperative tooth factors; retreatment column",
+    "supplemental": true,
+    "url": "https://octanecdn.com/redrocksendocom/ngnonsurgicaloutcomesperiapicalhealth.pdf#page=12",
+    "role": "supplement"
+   },
+   {
+    "book": "International Endodontic Journal",
+    "title": "A prospective study of the factors affecting outcomes of nonsurgical root canal treatment: Part 1: periapical health",
+    "year": 2011,
+    "volume": "44",
+    "issue": "7",
+    "page": "595, 602",
+    "doi": "10.1111/j.1365-2591.2011.01872.x",
+    "section": "Table 6, fractured instrument and fate of foreign material; p. 602 Foreign materials in the root canal",
+    "supplemental": true,
+    "url": "https://octanecdn.com/redrocksendocom/ngnonsurgicaloutcomesperiapicalhealth.pdf#page=13",
+    "role": "supplement"
+   },
+   {
+    "book": "International Endodontic Journal",
+    "title": "A prospective study of the factors affecting outcomes of nonsurgical root canal treatment: Part 1: periapical health",
+    "year": 2011,
+    "volume": "44",
+    "issue": "7",
+    "page": "601",
+    "doi": "10.1111/j.1365-2591.2011.01872.x",
+    "section": "Table 13, final multivariable logistic model, pooled primary and secondary treatment",
+    "supplemental": true,
+    "url": "https://octanecdn.com/redrocksendocom/ngnonsurgicaloutcomesperiapicalhealth.pdf#page=19",
+    "role": "supplement"
    }
   ]
  },
@@ -7600,6 +8111,33 @@
     "role": "textbook",
     "page": "86",
     "chapter": "Chapter 3: Microbial and Nonmicrobial Etiologies of Endodontic Diseases"
+   },
+   {
+    "book": "American Journal of Dentistry",
+    "title": "Biocompatibility of a glass ionomer luting agent. 2. Crown cementation",
+    "year": 1991,
+    "volume": "4",
+    "page": "134–141",
+    "section": "Abstract: primate crown cementation / Class V preparations; RDT <1 mm and inflammatory response",
+    "supplemental": true,
+    "pmid": "1863434",
+    "issue": "3",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/1863434/",
+    "role": "supplement"
+   },
+   {
+    "book": "Journal of Dental Research",
+    "title": "Dentin permeability: determinants of hydraulic conductance",
+    "year": 1978,
+    "volume": "57",
+    "page": "187–193",
+    "section": "Abstract: effect of dentin thickness on measured hydraulic conductance",
+    "supplemental": true,
+    "doi": "10.1177/00220345780570020601",
+    "pmid": "277512",
+    "issue": "2",
+    "url": "https://journals.sagepub.com/doi/10.1177/00220345780570020601",
+    "role": "supplement"
    }
   ]
  },
@@ -8102,6 +8640,20 @@
     "page": "606",
     "section": "Microbiota of Root Canal–Treated Teeth",
     "role": "textbook"
+   },
+   {
+    "book": "International Journal of Systematic and Evolutionary Microbiology",
+    "title": "Dialister invisus sp. nov., isolated from the human oral cavity",
+    "year": 2003,
+    "volume": "53",
+    "issue": "6",
+    "page": "1937–1940",
+    "doi": "10.1099/ijs.0.02640-0",
+    "section": "Title and formal species description",
+    "supplemental": true,
+    "pmid": "14657126",
+    "url": "https://doi.org/10.1099/ijs.0.02640-0",
+    "role": "supplement"
    },
    {
     "book": "Journal of Endodontics",
@@ -8639,7 +9191,7 @@
  "108-39": {
   "status": "verified",
   "formalStatus": "verified",
-  "explanation": "下顎第一大臼齒在遠心舌側多出的一根稱為 radix entomolaris。B 將這種牙根稱為 radix paramolaris，因此名稱錯誤。",
+  "explanation": "下顎第一大臼齒在遠心舌側多出的一根稱為 radix entomolaris。B 將這種牙根稱為 radix paramolaris，因此名稱錯誤。 C 的族群範圍也須核對分母。Ingle 第 7 版第 33 頁列 10.1% 至 29.3%，和原卷的上限 26.8% 不同。",
   "references": [
    {
     "book": "Ingle’s Endodontics",
@@ -8660,6 +9212,84 @@
     "supplemental": true
    },
    {
+    "book": "Journal of Endodontics",
+    "title": "Middle mesial canal of the mandibular first molar: a case report and literature review",
+    "year": 2004,
+    "volume": "30",
+    "page": "185–186",
+    "section": "Abstract: historical fifth-canal estimate, discussed in the middle-mesial case",
+    "supplemental": true,
+    "doi": "10.1097/00004770-200403000-00015",
+    "pmid": "15055441",
+    "issue": "3",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/15055441/",
+    "role": "supplement"
+   },
+   {
+    "book": "BMC Oral Health",
+    "title": "Classification and morphology of middle mesial canals of mandibular first molars in a southern Chinese subpopulation: a cone-beam computed tomographic study",
+    "year": 2020,
+    "volume": "20",
+    "page": "358",
+    "section": "Results; Table 2, number and percentage by age",
+    "supplemental": true,
+    "doi": "10.1186/s12903-020-01339-5",
+    "pmid": "33302951",
+    "url": "https://link.springer.com/article/10.1186/s12903-020-01339-5",
+    "role": "supplement"
+   },
+   {
+    "book": "Ingle’s Endodontics",
+    "edition": "7",
+    "pdfPage": 58,
+    "page": "33",
+    "chapter": "Chapter 1: Anatomy and Morphology of Teeth and Their Root Canal Systems",
+    "section": "Mandibular First Molar；references 92 and 176",
+    "role": "textbook"
+   },
+   {
+    "book": "International Endodontic Journal",
+    "title": "Root and canal morphology of Burmese mandibular molars",
+    "year": 2001,
+    "volume": "34",
+    "issue": "5",
+    "page": "359–370",
+    "doi": "10.1046/j.1365-2591.2001.00399.x",
+    "section": "Abstract；mandibular first molars",
+    "supplemental": true,
+    "pmid": "11482719",
+    "url": "https://doi.org/10.1046/j.1365-2591.2001.00399.x",
+    "role": "supplement"
+   },
+   {
+    "book": "International Endodontic Journal",
+    "title": "Use of cone-beam computed tomography to evaluate root and canal morphology of mandibular molars in Chinese individuals",
+    "year": 2011,
+    "volume": "44",
+    "issue": "11",
+    "page": "990–999",
+    "doi": "10.1111/j.1365-2591.2011.01904.x",
+    "section": "Abstract；three roots in Chinese mandibular first molars",
+    "supplemental": true,
+    "pmid": "21658074",
+    "url": "https://doi.org/10.1111/j.1365-2591.2011.01904.x",
+    "role": "supplement"
+   },
+   {
+    "book": "West China Journal of Stomatology",
+    "title": "Morphological study of distal furcation in mandibular first molars based on cone beam computed tomography images in Beijing population",
+    "year": 2024,
+    "volume": "42",
+    "issue": "3",
+    "page": "331",
+    "doi": "10.7518/hxkq.2024.2023348",
+    "section": "Table 1；tooth-based and subject-based prevalence",
+    "supplemental": true,
+    "pmid": "39049652",
+    "url": "https://doi.org/10.7518/hxkq.2024.2023348",
+    "role": "supplement"
+   },
+   {
     "book": "Endodontics: Principles and Practice",
     "edition": "6",
     "pdfPage": 248,
@@ -8671,9 +9301,9 @@
     "book": "Ingle’s Endodontics",
     "edition": "7",
     "pdfPage": 64,
-    "role": "textbook",
     "page": "39",
-    "chapter": "Chapter 1: Anatomy and Morphology of Teeth and Their Root Canal Systems"
+    "chapter": "Chapter 1: Anatomy and Morphology of Teeth and Their Root Canal Systems",
+    "role": "textbook"
    },
    {
     "book": "Journal of Dental Sciences",
@@ -9151,7 +9781,7 @@
  "109-04": {
   "status": "verified",
   "formalStatus": "verified",
-  "explanation": "懷疑縱向牙根斷裂時，若臨床檢查與口內二維影像無法判定，可考慮有限視野 CBCT 輔助診斷；其判讀仍受裂縫大小、根管填充物或牙釘造成的偽影，以及影像解析度影響。因此不能一概稱 CBCT 為診斷縱向牙根斷裂的最佳方法。",
+  "explanation": "懷疑縱向牙根斷裂時，若臨床檢查與口內二維影像無法判定，可考慮有限視野 CBCT 輔助診斷。其判讀仍受裂縫大小、根管填充物或牙釘造成的偽影，以及影像解析度影響。因此不能一概稱 CBCT 為診斷縱向牙根斷裂的最佳方法。 A 所述的術前根尖定位有指引依據。考試當時的 AAE／AAOMR 文件寫「應考慮」，ESE 說明要先評估傳統影像與手術複雜度。",
   "references": [
    {
     "book": "Cohen’s Pathways of the Pulp",
@@ -9170,6 +9800,36 @@
     "page": "71",
     "section": "AAE–AAOMR Recommendation 7",
     "role": "textbook"
+   },
+   {
+    "book": "AAE／AAOMR",
+    "title": "Use of cone beam computed tomography in endodontics — 2015/2016 update",
+    "page": "4",
+    "section": "Surgical Retreatment，Recommendation 9",
+    "url": "https://www.aae.org/specialty/wp-content/uploads/sites/2/2017/07/conebeamstatement.pdf#page=4",
+    "role": "society",
+    "supplemental": true
+   },
+   {
+    "book": "International Endodontic Journal",
+    "title": "European Society of Endodontology position statement: Use of cone beam computed tomography in Endodontics",
+    "page": "1676–1677",
+    "section": "Criteria for use，複雜根尖周手術術前評估",
+    "doi": "10.1111/iej.13187",
+    "year": 2019,
+    "url": "https://doi.org/10.1111/iej.13187",
+    "role": "society",
+    "supplemental": true
+   },
+   {
+    "book": "Journal of Endodontics",
+    "title": "AAE and AAOMR Joint Position Statement: Use of Cone-Beam Computed Tomography in Endodontics 2025 Update",
+    "page": "7",
+    "section": "Surgical retreatment，Recommendation 7",
+    "year": 2026,
+    "url": "https://www.jendodon.com/article/S0099-2399%2825%2900584-9/pdf",
+    "role": "society",
+    "supplemental": true
    },
    {
     "book": "Cohen’s Pathways of the Pulp",
@@ -9204,12 +9864,63 @@
     "chapter": "4 Diagnosis of the Nonodontogenic Toothache"
    },
    {
+    "book": "Cohen’s Pathways of the Pulp",
+    "edition": "12",
+    "chapter": "4 Diagnosis of the Nonodontogenic Toothache",
+    "pdfPage": 134,
+    "page": "121",
+    "section": "Musculoskeletal and Somatic Pain → Myofascial Pain",
+    "role": "textbook"
+   },
+   {
+    "book": "Journal of Orofacial Pain",
+    "title": "Experimental Chewing in Myofascial Pain Patients",
+    "year": 2002,
+    "volume": "16",
+    "issue": "1",
+    "page": "25",
+    "section": "Results, Chewing Test; Table 4 and Fig. 2",
+    "doi": "10.11607/jofph.16103",
+    "pmid": "11889656",
+    "supplemental": true,
+    "url": "https://files.jofph.com/files/article/20231227-842/pdf/jop_16_1_Gavish.pdf#page=4",
+    "role": "supplement"
+   },
+   {
+    "book": "Journal of Oral & Facial Pain and Headache",
+    "title": "Diagnostic Criteria for Temporomandibular Disorders (DC/TMD) for Clinical and Research Applications",
+    "year": 2014,
+    "volume": "28",
+    "issue": "1",
+    "page": "14, 18",
+    "section": "Table 5 and Features of the DC/TMD History and Examination Protocol",
+    "doi": "10.11607/jop.1151",
+    "pmid": "24482784",
+    "supplemental": true,
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4478082/",
+    "role": "supplement"
+   },
+   {
+    "book": "Journal of Endodontics",
+    "title": "Differential Diagnoses for Persistent Pain after Root Canal Treatment: A Study in the National Dental Practice-based Research Network",
+    "year": 2015,
+    "volume": "41",
+    "issue": "4",
+    "page": "460–461",
+    "section": "Results: palpation findings; Fig. 1 and Table 3; Discussion: referred pain",
+    "doi": "10.1016/j.joen.2014.12.012",
+    "pmid": "25732400",
+    "supplemental": true,
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4380676/",
+    "role": "supplement"
+   },
+   {
     "book": "Ingle’s Endodontics",
     "edition": "7",
     "pdfPage": 235,
-    "role": "textbook",
     "page": "210",
-    "chapter": "Chapter 7: Dental Innervations and Pain of Pulpal Origin"
+    "chapter": "Chapter 7: Dental Innervations and Pain of Pulpal Origin",
+    "role": "textbook"
    },
    {
     "book": "Cohen’s Pathways of the Pulp",
@@ -9370,9 +10081,9 @@
   ]
  },
  "109-10": {
-  "status": "verified",
-  "formalStatus": "verified",
-  "explanation": "指定期刊綜論把術前根尖病灶有無列為非手術根管再治療最重要的預後因素。冠側斷械是否有影響則取決於能否旁通以及它是否阻礙根尖清創。題目問的是根尖癒合預後，不宜將術前有疼痛或單一器械問題視為一概更重要。",
+  "status": "partial",
+  "formalStatus": "partial",
+  "explanation": "官答 C。Ng 等第 594 頁表 5 的再治療組中，術前有根尖病灶者癒合率為 73.5%，牙周韌帶影像完整者為 89.1%。有、無術前疼痛者則為 80.1% 與 80.2%。這支持將根尖病灶列為重要的癒合預後因子。研究沒有在同一調整模型中比較鈣化、疼痛、病灶及位於根管口的斷械，且牙齒存留與根尖癒合的結果不同，所以無法直接排出四項的影響大小。",
   "references": [
    {
     "book": "非手術性根管再治療之預後及影響因子",
@@ -9396,9 +10107,9 @@
     "book": "Cohen’s Pathways of the Pulp",
     "edition": "12",
     "pdfPage": 160,
-    "role": "textbook",
     "page": "147",
-    "chapter": "5 Case Assessment and Treatment Planning"
+    "chapter": "5 Case Assessment and Treatment Planning",
+    "role": "textbook"
    },
    {
     "book": "International Endodontic Journal",
@@ -9406,11 +10117,97 @@
     "year": 2011,
     "volume": "44",
     "issue": "7",
-    "page": "583–609",
+    "page": "594",
     "doi": "10.1111/j.1365-2591.2011.01872.x",
-    "section": "Results，Table 11；Discussion，頁 600–601",
+    "section": "Table 5, unadjusted preoperative tooth factors; retreatment column ／ Table 6, fractured instrument and fate of foreign material; p. 602 Foreign materials in the root canal ／ Table 13, final multivariable logistic model, pooled primary and secondary treatment",
     "supplemental": true,
-    "url": "https://doi.org/10.1111/j.1365-2591.2011.01872.x",
+    "url": "https://octanecdn.com/redrocksendocom/ngnonsurgicaloutcomesperiapicalhealth.pdf#page=12",
+    "role": "supplement"
+   },
+   {
+    "book": "Journal of Endodontics",
+    "title": "The outcome of endodontic retreatment: a 2-yr follow-up",
+    "page": "2–3",
+    "section": "第 2 頁分組，第 3 頁表 2，鈣化與斷械分類",
+    "doi": "10.1097/00004770-200401000-00001",
+    "year": 2004,
+    "url": "https://www.urawa-micro.com/pdf/document-1.pdf#page=3",
+    "role": "supplement",
+    "supplemental": true
+   },
+   {
+    "book": "International Endodontic Journal",
+    "title": "A prospective study of the factors affecting outcomes of nonsurgical root canal treatment: part 2: tooth survival",
+    "year": 2011,
+    "volume": "44",
+    "issue": "7",
+    "page": "620",
+    "section": "Table 9, definitive models, preoperative pain",
+    "doi": "10.1111/j.1365-2591.2011.01873.x",
+    "pmid": "21366627",
+    "url": "https://www.aae.org/specialty/wp-content/uploads/sites/2/2017/07/ngnonsurgicaloutcomestoothsurvival.pdf#page=11",
+    "role": "supplement",
+    "supplemental": true
+   },
+   {
+    "book": "Journal of Endodontics",
+    "title": "Treatment Outcome in Endodontics: The Toronto Study—Phases 3 and 4: Orthograde Retreatment",
+    "year": 2008,
+    "volume": "34",
+    "issue": "2",
+    "page": "135",
+    "section": "Table 4, pooled phases 1–4, multivariable model for persistent disease",
+    "doi": "10.1016/j.joen.2007.11.003",
+    "url": "https://doi.org/10.1016/j.joen.2007.11.003",
+    "role": "supplement",
+    "supplemental": true
+   },
+   {
+    "book": "牙髓病科學雜誌（Journal of Endodontic Science）",
+    "title": "非手術性根管再治療之預後及影響因子",
+    "year": 2022,
+    "volume": "13",
+    "issue": "2",
+    "pdfPage": 2,
+    "section": "單篇 PDF 第 2 頁",
+    "page": "11",
+    "supplemental": true,
+    "url": "https://www.aeroc.org.tw/publications/magazine/2022081302/01.%E9%9D%9E%E6%89%8B%E8%A1%93%E6%80%A7%E6%A0%B9%E7%AE%A1%E5%86%8D%E6%B2%BB%E7%99%82%E4%B9%8B%E9%A0%90%E5%BE%8C%E5%8F%8A%E5%BD%B1%E9%9F%BF%E5%9B%A0%E5%AD%90.pdf",
+    "role": "society"
+   },
+   {
+    "book": "Journal of Endodontics",
+    "title": "The impact of instrument fracture on outcome of endodontic treatment",
+    "year": 2005,
+    "volume": "31",
+    "issue": "12",
+    "page": "848",
+    "section": "Table 2, location of fragments; Table 3, case-control outcome by periapical status",
+    "doi": "10.1097/01.don.0000164127.62864.7c",
+    "pmid": "16306815",
+    "url": "https://suffolkrootcanal.co.uk/wp-content/uploads/2015/04/The-impact-of-instrument-fracture-on-outcome-of-endodontic-treatment-Spili-2005.pdf#page=4",
+    "role": "supplement",
+    "supplemental": true
+   },
+   {
+    "book": "Cohen’s Pathways of the Pulp",
+    "edition": "12",
+    "pdfPage": 781,
+    "page": "768",
+    "chapter": "20 Managing Iatrogenic Events",
+    "role": "textbook"
+   },
+   {
+    "book": "International Endodontic Journal",
+    "title": "A prospective study of the factors affecting outcomes of nonsurgical root canal treatment: Part 1: periapical health",
+    "year": 2011,
+    "volume": "44",
+    "issue": "7",
+    "page": "594",
+    "doi": "10.1111/j.1365-2591.2011.01872.x",
+    "section": "Table 5, unadjusted preoperative tooth factors; retreatment column",
+    "supplemental": true,
+    "url": "https://octanecdn.com/redrocksendocom/ngnonsurgicaloutcomesperiapicalhealth.pdf#page=12",
     "role": "supplement"
    },
    {
@@ -9419,11 +10216,24 @@
     "year": 2011,
     "volume": "44",
     "issue": "7",
-    "page": "583–609",
+    "page": "595, 602",
     "doi": "10.1111/j.1365-2591.2011.01872.x",
-    "section": "Abstract；Results，Table 11，頁 600",
+    "section": "Table 6, fractured instrument and fate of foreign material; p. 602 Foreign materials in the root canal",
     "supplemental": true,
-    "url": "https://doi.org/10.1111/j.1365-2591.2011.01872.x",
+    "url": "https://octanecdn.com/redrocksendocom/ngnonsurgicaloutcomesperiapicalhealth.pdf#page=13",
+    "role": "supplement"
+   },
+   {
+    "book": "International Endodontic Journal",
+    "title": "A prospective study of the factors affecting outcomes of nonsurgical root canal treatment: Part 1: periapical health",
+    "year": 2011,
+    "volume": "44",
+    "issue": "7",
+    "page": "601",
+    "doi": "10.1111/j.1365-2591.2011.01872.x",
+    "section": "Table 13, final multivariable logistic model, pooled primary and secondary treatment",
+    "supplemental": true,
+    "url": "https://octanecdn.com/redrocksendocom/ngnonsurgicaloutcomesperiapicalhealth.pdf#page=19",
     "role": "supplement"
    }
   ]
@@ -10618,6 +11428,14 @@
     "role": "named"
    },
    {
+    "book": "National Library of Medicine",
+    "title": "Ingle’s endodontics 6，書目與章節作者",
+    "section": "Contents，第 6 章署名",
+    "url": "https://www.ncbi.nlm.nih.gov/nlmcatalog/101486251",
+    "role": "supplement",
+    "supplemental": true
+   },
+   {
     "book": "Ingle’s Endodontics",
     "edition": "7",
     "pdfPage": 63,
@@ -11779,7 +12597,7 @@
  "111-20": {
   "status": "verified",
   "formalStatus": "verified",
-  "explanation": "選 D。垂直牙根斷裂可造成局部深牙周囊袋，但早期的狹窄囊袋可能難以探測，因此不能說一定會有可辨識的深窄囊袋。",
+  "explanation": "選 D。垂直牙根斷裂可造成局部深牙周囊袋，但早期的狹窄囊袋可能難以探測，因此不能說一定會有可辨識的深窄囊袋。 A 的兩個結果要分開看。撕裂病例常見局部牙周骨破壞，但現有病例系列不足以證明牙髓炎同樣常見。",
   "references": [
    {
     "book": "Cohen’s Pathways of the Pulp",
@@ -11796,8 +12614,9 @@
     "page": "2044-2073",
     "doi": "10.1111/iej.13611",
     "pmid": "34403513",
-    "section": "摘要",
-    "role": "review"
+    "section": "摘要 ／ Clinical manifestations: Fully detached cemental fragments ／ Pathogenesis: Bacterial involvement and possible pulpal inflammation",
+    "role": "review",
+    "url": "https://doi.org/10.1111/iej.13611"
    },
    {
     "book": "Cohen’s Pathways of the Pulp",
@@ -11826,30 +12645,61 @@
     "supplemental": true
    },
    {
+    "book": "Journal of Endodontics",
+    "title": "Cemental tear: clinical characteristics and its predisposing factors",
+    "journal": "Journal of Endodontics",
+    "year": 2011,
+    "page": "615–617",
+    "section": "Results and Table 2, periodontal bone loss, probing depth, and pulp testing denominators",
+    "doi": "10.1016/j.joen.2011.02.017",
+    "pmid": "21496658",
+    "supplemental": true,
+    "volume": "37",
+    "issue": "5",
+    "url": "https://pure.lib.cgu.edu.tw/en/publications/cemental-tear-clinical-characteristics-and-its-predisposing-facto/",
+    "role": "supplement"
+   },
+   {
     "book": "Heliyon",
     "title": "Clinical, radiographic features and prognosis of cemental tear: A retrospective study of 63 teeth",
     "year": 2024,
     "volume": "10",
     "issue": "10",
     "page": "e30999",
-    "section": "PDF p. 3 Fig. 2E; Table 1; §3.2 Clinical examinations",
+    "section": "Fig. 2E；§3.1–3.2, primary diagnosis and vitality；Discussion p. 9, untreated teeth and caries",
     "doi": "10.1016/j.heliyon.2024.e30999",
     "supplemental": true,
+    "pmid": "38826719",
     "url": "https://www.cell.com/article/S2405844024070300/pdf#page=3",
     "role": "supplement"
    },
    {
-    "book": "International Endodontic Journal",
     "title": "Cemental tear: Literature review, proposed classification and recommendations for treatment",
+    "book": "International Endodontic Journal",
     "year": 2021,
     "volume": "54",
     "issue": "11",
-    "page": "2044–2073",
+    "page": "2058",
+    "section": "Clinical manifestations: Fully detached cemental fragments",
+    "pdfPage": 15,
     "doi": "10.1111/iej.13611",
-    "section": "Clinical features，頁 2057–2058；Table 3，頁 2054",
-    "supplemental": true,
+    "pmid": "34403513",
     "url": "https://doi.org/10.1111/iej.13611",
-    "role": "supplement"
+    "role": "review"
+   },
+   {
+    "title": "Cemental tear: Literature review, proposed classification and recommendations for treatment",
+    "book": "International Endodontic Journal",
+    "year": 2021,
+    "volume": "54",
+    "issue": "11",
+    "page": "2053",
+    "section": "Pathogenesis: Bacterial involvement and possible pulpal inflammation",
+    "pdfPage": 10,
+    "doi": "10.1111/iej.13611",
+    "pmid": "34403513",
+    "url": "https://doi.org/10.1111/iej.13611",
+    "role": "review"
    }
   ],
   "textbookSupport": "Cohen 12e 書頁 858（PDF 871）：狹窄、局部的深囊袋是警訊，不能單獨當成必要條件。"
@@ -12880,21 +13730,14 @@
     "book": "Endodontic Topics",
     "title": "Root canal morphology and its relationship to endodontic procedures",
     "year": 2005,
-    "page": "3–29",
-    "section": "Accessory canals，Fig. 5A–C",
+    "page": "5",
+    "section": "Fig. 5A–C；Fig. 5B caption",
     "doi": "10.1111/j.1601-1546.2005.00129.x",
     "supplemental": true,
-    "url": "https://doi.org/10.1111/j.1601-1546.2005.00129.x",
+    "volume": "10",
+    "issue": "1",
+    "url": "https://onlinelibrary.wiley.com/doi/full/10.1111/j.1601-1546.2005.00129.x",
     "role": "supplement"
-   },
-   {
-    "book": "Endodontics: Principles and Practice",
-    "edition": "6",
-    "chapter": "12 - Root Canal Anatomy",
-    "page": "234",
-    "pdfPage": 245,
-    "section": "Accessory Canals／髓腔底根叉通道起點",
-    "role": "textbook"
    },
    {
     "book": "Oral Surgery, Oral Medicine, and Oral Pathology",
@@ -12907,6 +13750,29 @@
     "supplemental": true,
     "url": "https://doi.org/10.1016/0030-4220(74)90073-5",
     "role": "supplement"
+   },
+   {
+    "book": "International Endodontic Journal",
+    "title": "A new system for classifying accessory canal morphology",
+    "year": 2018,
+    "volume": "51",
+    "issue": "2",
+    "page": "168–169",
+    "doi": "10.1111/iej.12800",
+    "section": "Chamber canal；Accessory canal；Fig. 5",
+    "supplemental": true,
+    "pmid": "28635100",
+    "url": "https://doi.org/10.1111/iej.12800",
+    "role": "supplement"
+   },
+   {
+    "book": "Endodontics: Principles and Practice",
+    "edition": "6",
+    "chapter": "12 - Root Canal Anatomy",
+    "page": "234",
+    "pdfPage": 245,
+    "section": "Accessory Canals／髓腔底根叉通道起點",
+    "role": "textbook"
    }
   ],
   "textbookSupport": "Principles 6e pp.230、256 的分類表顯示 III 型 1–2–1；下顎正中、側門齒的彙整各以 I 型最多、III 型次之。Cohen’s Pathways 12e p.196 圖 7.8 的 80% 是連向根叉的單一側根管由遠心主根管延伸的比例，不適用所有根叉管。"
@@ -13341,17 +14207,40 @@
     "role": "textbook"
    },
    {
+    "book": "Cohen’s Pathways of the Pulp",
+    "edition": "12",
+    "chapter": "11 Periradicular Surgery",
+    "pdfPage": 449,
+    "page": "436",
+    "section": "Hard-Tissue Access；47–50°C、1 min",
+    "role": "textbook"
+   },
+   {
     "book": "Journal of Oral and Maxillofacial Surgery",
     "title": "The effect of heat on bone regeneration: An experimental study in the rabbit using the bone growth chamber",
     "year": 1984,
     "volume": "42",
     "issue": "11",
-    "page": "705–711",
+    "page": "705",
     "doi": "10.1016/0278-2391(84)90417-8",
     "section": "Abstract，頁 705",
     "supplemental": true,
     "pmid": "6593442",
     "url": "https://doi.org/10.1016/0278-2391(84)90417-8",
+    "role": "supplement"
+   },
+   {
+    "book": "Journal of Prosthetic Dentistry",
+    "title": "Temperature threshold levels for heat-induced bone tissue injury: A vital-microscopic study in the rabbit",
+    "year": 1983,
+    "volume": "50",
+    "issue": "1",
+    "page": "104–106",
+    "doi": "10.1016/0022-3913(83)90174-9",
+    "section": "Results, group C；p.105 Fig. 5；Discussion",
+    "supplemental": true,
+    "pmid": "6576145",
+    "url": "https://doi.org/10.1016/0022-3913(83)90174-9",
     "role": "supplement"
    },
    {
@@ -14232,7 +15121,7 @@
  "112-24": {
   "status": "verified",
   "formalStatus": "verified",
-  "explanation": "乾冰柱離開裝置時約為 −78 °C，施用於牙齒時的有效溫度約為 −56 °C；所附頁面列出的四氟乙烷溫度較高，因此選 A。",
+  "explanation": "官答 A，乾冰柱。Linsuwanont 等將四種冷刺激用於同一套離體牙測試，實驗設定為乾冰 −72 °C、冷媒噴劑 −50 °C、冰柱 0 °C、冰水 2 °C。第 207 頁圖 2 顯示牙齒各處的溫度隨時間變化。題目問的是刺激物的最低溫，牙髓側的溫度和降溫速度是另外兩個指標。該實驗使用的噴劑為 Miracold Plus，題目列的 Endo Ice 可另查指定教材。",
   "references": [
    {
     "book": "Ingle’s Endodontics",
@@ -14242,6 +15131,17 @@
     "page": "245",
     "section": "Cold Tests",
     "role": "textbook"
+   },
+   {
+    "book": "International Endodontic Journal",
+    "title": "Thermal transfer in extracted incisors during thermal pulp sensitivity testing",
+    "page": "204–207",
+    "section": "第 204 頁方法摘要及第 207 頁圖 2，五秒施測",
+    "doi": "10.1111/j.1365-2591.2007.01341.x",
+    "year": 2008,
+    "url": "https://doi.org/10.1111/j.1365-2591.2007.01341.x",
+    "role": "supplement",
+    "supplemental": true
    }
   ]
  },
@@ -14397,7 +15297,7 @@
  "112-30": {
   "status": "verified",
   "formalStatus": "verified",
-  "explanation": "乙醯胺酚主要在肝臟代謝，因此「主要由腎臟代謝」是錯誤選項。所附頁面也支持健康成人每日不超過 3000 mg 的建議，以及無法服用 NSAIDs 時可考慮乙醯胺酚與鴉片類藥物的組合。",
+  "explanation": "官答 B。乙醯胺酚主要在肝臟代謝。C 的 3,000 mg 可對應特定 500 mg 非處方產品未經醫師指示時的每日用量。主管機關另有涵蓋所有含乙醯胺酚藥品的總量說明。解讀時要分清品項標示與總量限制。",
   "references": [
    {
     "book": "Cohen’s Pathways of the Pulp",
@@ -14407,6 +15307,30 @@
     "page": "179",
     "section": "Acetaminophen",
     "role": "textbook"
+   },
+   {
+    "book": "DailyMed",
+    "title": "TYLENOL Extra Strength，acetaminophen 500 mg",
+    "section": "Drug Facts，Active ingredient、Directions、Liver warning",
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=103d109d-f520-409c-8da2-eb6b0fbec891",
+    "role": "supplement",
+    "supplemental": true
+   },
+   {
+    "book": "U.S. Food and Drug Administration",
+    "title": "Acetaminophen",
+    "section": "Always read the label，24 小時總量",
+    "url": "https://www.fda.gov/drugs/safe-use-over-counter-pain-relievers-and-fever-reducers/acetaminophen",
+    "role": "supplement",
+    "supplemental": true
+   },
+   {
+    "book": "衛生福利部食品藥物管理署",
+    "title": "聽說吃止痛藥會傷肝，這是真的嗎？",
+    "section": "乙醯胺酚用量及肝毒性段落",
+    "url": "https://www.fda.gov.tw/TC/newsContent.aspx?cid=5049&id=27307",
+    "role": "supplement",
+    "supplemental": true
    },
    {
     "book": "Cohen’s Pathways of the Pulp",
@@ -14420,9 +15344,9 @@
     "book": "Cohen’s Pathways of the Pulp",
     "edition": "12",
     "pdfPage": 764,
-    "role": "textbook",
     "page": "751",
-    "chapter": "19 Management of Endodontic Emergencies"
+    "chapter": "19 Management of Endodontic Emergencies",
+    "role": "textbook"
    }
   ]
  },
@@ -14501,6 +15425,28 @@
     "role": "textbook",
     "page": "739",
     "chapter": "Chapter 27 Reinforcing Endodontically Treated Teeth"
+   },
+   {
+    "book": "Ingle’s Endodontics",
+    "edition": "7",
+    "pdfPage": 86,
+    "page": "61",
+    "chapter": "Chapter 2: Structure and Function of the Pulp–Dentin Complex",
+    "section": "Dentin Structure, first paragraph",
+    "role": "textbook"
+   },
+   {
+    "book": "Journal of the Royal Society Interface",
+    "title": "In situ X-ray scattering evaluation of heat-induced ultrastructural changes in dental tissues and synthetic hydroxyapatite",
+    "year": 2014,
+    "volume": "11",
+    "page": "20130928",
+    "section": "§2.1 samples；§3.3 Thermogravimetry, Fig. 6a",
+    "supplemental": true,
+    "doi": "10.1098/rsif.2013.0928",
+    "issue": "95",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4006230/",
+    "role": "supplement"
    },
    {
     "book": "Seltzer and Bender’s Dental Pulp",
@@ -16046,7 +16992,31 @@
     "page": "253–261",
     "section": "Results／CGRP and TRPV1 共定位圖、iCGRP release",
     "doi": "10.1016/j.pain.2009.03.027",
+    "supplemental": true,
     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2759350/",
+    "role": "supplement"
+   },
+   {
+    "title": "The potentiating effect of calcitonin gene-related peptide on transient receptor potential vanilloid-1 activity and the electrophysiological responses of rat trigeminal neurons to nociceptive stimuli",
+    "book": "The Journal of Physiological Sciences",
+    "year": 2018,
+    "page": "264–266",
+    "section": "Results／Figs. 3–4；TRPV1 電流及受體依賴性",
+    "doi": "10.1007/s12576-017-0529-9",
+    "pdfPage": 5,
+    "url": "https://jps.biomedcentral.com/counter/pdf/10.1007/s12576-017-0529-9#page=5",
+    "role": "supplement",
+    "supplemental": true
+   },
+   {
+    "title": "Expression of calcitonin gene-related peptide-1 receptor mRNA in human tooth pulp and trigeminal ganglion",
+    "book": "Archives of Oral Biology",
+    "year": 1999,
+    "page": "1–6",
+    "section": "Abstract／Results：人 molar 牙髓及三叉神經節受體 mRNA",
+    "doi": "10.1016/S0003-9969(98)00102-2",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/10075144/",
+    "pmid": "10075144",
     "role": "supplement",
     "supplemental": true
    },
@@ -16059,9 +17029,9 @@
     "volume": "12",
     "issue": "12",
     "doi": "10.3390/biom12121747",
+    "supplemental": true,
     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9775440/",
-    "role": "supplement",
-    "supplemental": true
+    "role": "supplement"
    }
   ]
  },
@@ -16661,15 +17631,28 @@
     "supplemental": true
    },
    {
-    "book": "International Endodontic Journal",
+    "title": "AAE and AAOMR Joint Position Statement: Use of Cone Beam Computed Tomography in Endodontics 2015/2016 Update",
+    "book": "American Association of Endodontists and American Academy of Oral and Maxillofacial Radiology",
+    "year": 2016,
+    "page": "1、3",
+    "section": "封面審核註記、Recommendation 2／Rationale，引用 15",
+    "pdfPage": 3,
+    "url": "https://www.aae.org/specialty/wp-content/uploads/sites/2/2017/07/conebeamstatement.pdf#page=3",
+    "role": "society",
+    "supplemental": true
+   },
+   {
     "title": "Diagnostic yield of conventional radiographic and cone-beam computed tomographic images in patients with atypical odontalgia",
-    "journal": "International Endodontic Journal",
+    "book": "International Endodontic Journal",
     "year": 2011,
-    "page": "1096",
-    "section": "表 4，AO 與 SAP 分組、可確定及判讀不確定的影像",
+    "page": "1096–1098",
+    "section": "第 1096 頁表 4，確定與不確定判讀、非典型牙痛組與陽性對照。討論段的額外檢出率",
     "doi": "10.1111/j.1365-2591.2011.01923.x",
+    "pmid": "21790664",
     "supplemental": true,
-    "url": "https://doi.org/10.1111/j.1365-2591.2011.01923.x",
+    "volume": "44",
+    "issue": "12",
+    "url": "https://onlinelibrary.wiley.com/doi/10.1111/j.1365-2591.2011.01923.x",
     "role": "supplement"
    }
   ],
@@ -16678,7 +17661,7 @@
  "113-22": {
   "status": "partial",
   "formalStatus": "partial",
-  "explanation": "縮小體素可提高解析度，但取得足夠影像訊號可能需要增加輻射曝露，因此 C 不能當作降劑量設定。縮小視野與降低管電流有降劑量依據。較短曝射時間通常與脈衝曝射搭配建議；所附頁面未證明「縮短時間並使用連續曝射」必然無法降低劑量，故不足以確認 D。",
+  "explanation": "原卷 C 或 D 擇一皆給分。縮小體素時，為維持影像品質可能需要較高曝露，因此 C 不能當作固定的減量設定。D 缺少比較的起點。原研究表 5 顯示，同一連續曝射機型、同一視野下，縮短掃描並由全圈改半圈，量得的有效劑量確實下降。該實驗沒有把脈衝與連續模式單獨比較。",
   "references": [
    {
     "book": "Endodontics: Principles and Practice",
@@ -16711,6 +17694,15 @@
     "page": "59",
     "role": "textbook",
     "chapter": "2 Radiographic Interpretation"
+   },
+   {
+    "book": "British Journal of Radiology",
+    "title": "Effective radiation dose and eye lens dose in dental cone beam CT: effect of field of view and angle of rotation",
+    "section": "表 1–2，機型與曝射參數。表 5，有效劑量",
+    "year": 2014,
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4170857/#tbl5",
+    "role": "supplement",
+    "supplemental": true
    },
    {
     "book": "Cohen’s Pathways of the Pulp",
@@ -17443,7 +18435,7 @@
  "113-37": {
   "status": "verified",
   "formalStatus": "verified",
-  "explanation": "選 D。Ingle 彙整垂直牙根斷裂的臨床研究，深探診缺損發生於 64–93% 的病例，故不能作為必有徵象。根折早期的窄入口可能容易漏探，病史與影像不確定時可經探索手術確認。Cohen Fig. 25.11 說明下顎 molar 的頸部牙釉質突起可影響根叉牙周組織。牙骨質撕裂可引起或模擬急性牙周或根尖組織病變，需配合牙髓測試鑑別。",
+  "explanation": "選 D。Ingle 彙整垂直牙根斷裂的臨床研究，深探診缺損發生於 64–93% 的病例，故不能作為必有徵象。根折早期的窄入口可能容易漏探，病史與影像不確定時可經探索手術確認。Cohen Fig. 25.11 說明下顎 molar 的頸部牙釉質突起可影響根叉牙周組織。牙骨質撕裂可引起或模擬急性牙周或根尖組織病變，需配合牙髓測試鑑別。 A 的兩個結果要分開看。撕裂病例常見局部牙周骨破壞，但現有病例系列不足以證明牙髓炎同樣常見。",
   "references": [
    {
     "book": "Ingle’s Endodontics",
@@ -17487,11 +18479,12 @@
     "journal": "Journal of Endodontics",
     "year": 2011,
     "page": "611–618",
-    "section": "Abstract — Results and Conclusions",
+    "section": "Abstract — Results and Conclusions ／ Results and Table 2, periodontal bone loss, probing depth, and pulp testing denominators",
     "doi": "10.1016/j.joen.2011.02.017",
     "pmid": "21496658",
     "supplemental": true,
-    "role": "supplement"
+    "role": "supplement",
+    "url": "https://pure.lib.cgu.edu.tw/en/publications/cemental-tear-clinical-characteristics-and-its-predisposing-facto/"
    },
    {
     "book": "Endodontics: Principles and Practice",
@@ -17511,6 +18504,49 @@
     "url": "https://www.aeroc.org.tw/publications/magazine/2025081602/3.%E5%9E%82%E7%9B%B4%E7%89%99%E6%A0%B9%E6%96%B7%E8%A3%82%E7%89%99%E9%BD%92%E6%8E%A5%E5%8F%97%E6%A0%B9%E5%B0%96%E5%91%A8%E5%9C%8D%E6%89%8B%E8%A1%93%E4%B9%8B%E9%A0%90%E5%BE%8C%E5%9B%A0%E7%B4%A0-%E5%9B%9E%E6%BA%AF%E6%80%A7%E7%A0%94%E7%A9%B6.pdf",
     "role": "supplement",
     "supplemental": true
+   },
+   {
+    "book": "Heliyon",
+    "title": "Clinical, radiographic features and prognosis of cemental tear: A retrospective study of 63 teeth",
+    "year": 2024,
+    "volume": "10",
+    "issue": "10",
+    "page": "e30999",
+    "section": "Fig. 2E；§3.1–3.2, primary diagnosis and vitality；Discussion p. 9, untreated teeth and caries",
+    "doi": "10.1016/j.heliyon.2024.e30999",
+    "supplemental": true,
+    "pmid": "38826719",
+    "url": "https://www.cell.com/article/S2405844024070300/pdf#page=3",
+    "role": "supplement"
+   },
+   {
+    "title": "Cemental tear: Literature review, proposed classification and recommendations for treatment",
+    "book": "International Endodontic Journal",
+    "year": 2021,
+    "volume": "54",
+    "issue": "11",
+    "page": "2058",
+    "section": "Clinical manifestations: Fully detached cemental fragments ／ Pathogenesis: Bacterial involvement and possible pulpal inflammation",
+    "pdfPage": 15,
+    "doi": "10.1111/iej.13611",
+    "pmid": "34403513",
+    "url": "https://doi.org/10.1111/iej.13611",
+    "role": "review"
+   },
+   {
+    "book": "Journal of Endodontics",
+    "title": "Cemental tear: clinical characteristics and its predisposing factors",
+    "journal": "Journal of Endodontics",
+    "year": 2011,
+    "page": "615–617",
+    "section": "Results and Table 2, periodontal bone loss, probing depth, and pulp testing denominators",
+    "doi": "10.1016/j.joen.2011.02.017",
+    "pmid": "21496658",
+    "supplemental": true,
+    "volume": "37",
+    "issue": "5",
+    "url": "https://pure.lib.cgu.edu.tw/en/publications/cemental-tear-clinical-characteristics-and-its-predisposing-facto/",
+    "role": "supplement"
    },
    {
     "title": "Cemental tear: Literature review, proposed classification and recommendations for treatment",
@@ -17571,7 +18607,7 @@
  "113-39": {
   "status": "partial",
   "formalStatus": "partial",
-  "explanation": "官方選 D，但尚無法確認 D 錯誤。教科書建議覆髓材料厚度為 1.5～3 mm；「1 mm 以上」較不精確，卻包含建議範圍，不能僅憑此直接判錯。臨床上，使用 1.5%～5.25% 次氯酸鈉後若達 10 分鐘仍無法控制出血，應評估根部牙髓，再考慮冠髓切除或牙髓切除。止血時間可協助判斷，但不能單獨準確判定發炎程度。仍缺少能直接否定 D 的術式專屬厚度標準。",
+  "explanation": "官答 D。Ingle 的兩次就診直接覆髓方案建議 MTA 厚度至少 1.5 mm。Bogen 等使用 1.5–3.0 mm，Patel 與 Cohenca 的未成熟恆牙病例則記錄 1–2 mm。若把 D 理解成在 Ingle 方案中放 1.0 mm 就足夠，與教材有出入。「1 mm 以上」也涵蓋研究所用的厚度，不能把這些研究當成 1 mm 必定失敗的證明。兩項研究都未直接比較厚度以確立通用下限。",
   "references": [
    {
     "book": "Cohen’s Pathways of the Pulp",
@@ -17590,6 +18626,37 @@
     "chapter": "24 Vital Pulp Therapy"
    },
    {
+    "book": "Ingle’s Endodontics",
+    "edition": "7",
+    "chapter": "Chapter 27: Vital Pulp Therapy",
+    "pdfPage": 926,
+    "page": "901",
+    "section": "Direct Pulp Capping Treatment Recommendations, step 5",
+    "role": "textbook"
+   },
+   {
+    "book": "Journal of the American Dental Association",
+    "title": "Direct pulp capping with mineral trioxide aggregate: an observational study",
+    "year": 2008,
+    "page": "307–308",
+    "section": "Methods and Materials, thickness on p. 307; results of open-apex subgroup on p. 308",
+    "doi": "10.14219/jada.archive.2008.0160",
+    "supplemental": true,
+    "url": "https://www.shastadentalsupply.com/estore/docs/BogenADA.pdf#page=3",
+    "role": "supplement"
+   },
+   {
+    "book": "Dental Traumatology",
+    "title": "Maturogenesis of a cariously exposed immature permanent tooth using MTA for direct pulp capping: a case report",
+    "year": 2006,
+    "page": "329",
+    "section": "Case Report, capping layer and Figure 3",
+    "doi": "10.1111/j.1600-9657.2006.00471.x",
+    "supplemental": true,
+    "url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1111/j.1600-9657.2006.00471.x#page=2",
+    "role": "supplement"
+   },
+   {
     "book": "Cohen’s Pathways of the Pulp",
     "edition": "12",
     "pdfPage": 935,
@@ -17604,14 +18671,6 @@
     "role": "textbook",
     "page": "926",
     "chapter": "24 Vital Pulp Therapy"
-   },
-   {
-    "book": "Ingle’s Endodontics",
-    "edition": "7",
-    "pdfPage": 926,
-    "role": "textbook",
-    "page": "901",
-    "chapter": "Chapter 27: Vital Pulp Therapy"
    }
   ]
  },
@@ -18534,7 +19593,7 @@
  "114-13": {
   "status": "partial",
   "formalStatus": "partial",
-  "explanation": "官答 D。IL-1 與 TNF 能促進破骨作用。Sato 等圖 3D 顯示，IL-17 在含支持細胞的共培養中有促進作用，只有破骨前驅細胞時卻未見同樣結果。Cohen 與 Ingle 對 IL-17 的描述也涉及不同路徑。至於 D 所稱的「IGF-β」，IGF-1、IGF-2 和 TGF-β 是不同因子，教材不足以確認題列名稱與作用。",
+  "explanation": "官答 D。IL-1 與 TNF 能促進破骨作用。Sato 等圖 3D 顯示，IL-17 在含支持細胞的共培養中有促進作用，只有破骨前驅細胞時卻未見同樣結果。Cohen 與 Ingle 對 IL-17 的描述也涉及不同路徑。至於 D 所稱的「IGF-β」，IGF-1、IGF-2 和 TGF-β 是不同因子，教材不足以確認題列名稱與作用。 Takayanagi 等所研究的 IFN-β 可抑制 RANKL 誘導的破骨細胞分化，但沒有正式勘誤能把原卷寫的 IGF-β 改讀成 IFN-β。",
   "references": [
    {
     "book": "Cohen’s Pathways of the Pulp",
@@ -18559,7 +19618,8 @@
     "pdfPage": 194,
     "page": "176",
     "role": "textbook",
-    "chapter": "Chapter 7 Bone-Resorbing Osteoclasts"
+    "chapter": "Chapter 7 Bone-Resorbing Osteoclasts",
+    "section": "骨基質的 IGF-1、IGF-2"
    },
    {
     "title": "Th17 functions as an osteoclastogenic helper T cell subset that links T cell activation and bone destruction",
@@ -18580,6 +19640,29 @@
     "chapter": "Chapter 15: Pathologic Tooth Resorption",
     "section": "Fig. 15-3，OPG/RANK/RANKL 系統的抑制",
     "role": "textbook"
+   },
+   {
+    "book": "Textbook and Color Atlas of Traumatic Injuries to the Teeth",
+    "edition": "5",
+    "pdfPage": 196,
+    "page": "178",
+    "chapter": "Chapter 7 Bone-Resorbing Osteoclasts",
+    "section": "Cytokines，Fig. 7.5；IFN-β 自分泌負回饋",
+    "role": "textbook"
+   },
+   {
+    "title": "RANKL maintains bone homeostasis through c-Fos-dependent induction of interferon-β",
+    "book": "Nature",
+    "year": 2002,
+    "page": "744–749",
+    "section": "頁 744，原刊摘要：RANKL 誘導的 IFN-β 負回饋",
+    "doi": "10.1038/416744a",
+    "volume": "416",
+    "issue": "6882",
+    "pmid": "11961557",
+    "url": "https://www.nature.com/articles/416744a",
+    "role": "supplement",
+    "supplemental": true
    },
    {
     "book": "Cohen’s Pathways of the Pulp",
@@ -18972,7 +20055,7 @@
  "114-23": {
   "status": "unresolved",
   "formalStatus": "unresolved",
-  "explanation": "兩張題片中，多生牙與鄰近中門齒的投影位置不同。依 Ingle Fig. 9A-8 的 SLOB 圖解，須把多生牙對穩定參照牙的相對位移，和 X 光管球的實際移向對照；同向指向腭／舌側，反向指向頰側。題片沒有交代 A 到 B 的管球移向，目前也未找到可補足角度的原圖圖說，因此無法獨立確認官方答案 B（腭側）。",
+  "explanation": "官答 B（腭側）。先選鄰近中門齒為參照，觀察多生牙影像在 A、B 兩片的相對位移，再與已知管球移向比較。同向指向腭側，反向指向頰側。原卷第 7 頁未記錄第二次投照的管球方向，目前仍無法從這組題片獨立驗出 B。詳見 Ingle 圖 9A-8，以及另一病例如何在第 38 頁圖 2 記錄投照方向。",
   "references": [
    {
     "book": "Ingle’s Endodontics",
@@ -18991,6 +20074,16 @@
     "pdfPage": 299,
     "page": "274",
     "role": "textbook"
+   },
+   {
+    "book": "Malta Medical Journal",
+    "title": "Mesiodens Preventing Eruption of a Permanent Central Incisor",
+    "page": "38",
+    "section": "圖 2，另一病例的根尖片與水平管球移位圖說",
+    "year": 2005,
+    "url": "https://www.um.edu.mt/library/oar/handle/123456789/15711",
+    "role": "supplement",
+    "supplemental": true
    }
   ]
  },
@@ -19222,8 +20315,47 @@
  "114-30": {
   "status": "partial",
   "formalStatus": "partial",
-  "explanation": "官方選 B。Ingle 確實寫到 1:50,000 epinephrine 的局部麻醉注射可造成短暫心搏過速，約四分鐘內恢復，但四分鐘的起算點是注射後。原卷 B 把它寫成「手術後的 4 分鐘內」。教材沒有這個術後時間點，兩者不可混用。",
+  "explanation": "官答 B。Ingle 第 7 版第 807 頁及 Kim 等的圖譜第 65 頁描述門診局麻注射後短暫的心跳變化，約四分鐘內恢復。原卷寫的是「手術後」，起算點與教材的「注射後」不同。Ingle 該句引文所列研究是將藥物用於骨腔，不能據此驗證注射後的精確時間。",
   "references": [
+   {
+    "book": "Ingle’s Endodontics",
+    "edition": "7",
+    "chapter": "Chapter 24: Surgical Endodontics",
+    "section": "Systemic Effects of Vasoconstrictors in Local Anesthetics ／ Local Anesthetic Agents, 1:50,000 epinephrine paragraph preceding Systemic Effects of Vasoconstrictors in Local Anesthetics",
+    "pdfPage": 832,
+    "page": "807",
+    "role": "textbook"
+   },
+   {
+    "book": "Ingle’s Endodontics",
+    "edition": "7",
+    "chapter": "Chapter 24: Surgical Endodontics",
+    "pdfPage": 857,
+    "page": "832",
+    "section": "References, no. 64 (Besner 1972)",
+    "role": "textbook"
+   },
+   {
+    "book": "Virginia Dental Journal",
+    "title": "Systemic effects of racemic epinephrine when applied to the bone cavity during periapical surgery",
+    "year": 1972,
+    "page": "9–12",
+    "section": "Vol. 49(5), bibliographic record and title",
+    "pmid": "4538896",
+    "supplemental": true,
+    "url": "https://pubmed.ncbi.nlm.nih.gov/4538896/",
+    "role": "supplement"
+   },
+   {
+    "book": "Color Atlas of Microsurgery in Endodontics",
+    "title": "Anesthesia and Hemostasis",
+    "year": 2001,
+    "page": "65",
+    "section": "Chapter 7, clinic population observation of pulse after injection",
+    "supplemental": true,
+    "url": "https://www.scribd.com/document/810244245/Color-Atlas-of-Microsurgery-in-Endodontics-Syngcuk-Kim-DDS-PhD-Gabriele-Pecora-MD-DDS-Etc-Adobe",
+    "role": "supplement"
+   },
    {
     "book": "Ingle’s Endodontics",
     "edition": "7",
@@ -19231,6 +20363,15 @@
     "section": "Systemic Effects of Vasoconstrictors in Local Anesthetics",
     "pdfPage": 832,
     "page": "807",
+    "role": "textbook"
+   },
+   {
+    "book": "Ingle’s Endodontics",
+    "edition": "7",
+    "chapter": "Chapter 24: Surgical Endodontics",
+    "pdfPage": 832,
+    "page": "807",
+    "section": "Local Anesthetic Agents, 1:50,000 epinephrine paragraph preceding Systemic Effects of Vasoconstrictors in Local Anesthetics",
     "role": "textbook"
    }
   ]
@@ -20260,12 +21401,35 @@
     "chapter": "16 Pathobiology of Apical Periodontitis"
    },
    {
+    "title": "Hertwig's epithelial root sheath cells do not transform into cementoblasts in rat molar cementogenesis",
+    "book": "Annals of Anatomy",
+    "year": 2009,
+    "page": "547–555",
+    "section": "Results／Histology，圖 1D–I；圖 2E–H 根鞘來源細胞與牙骨質共存",
+    "doi": "10.1016/j.aanat.2009.07.004",
+    "pdfPage": 6,
+    "url": "https://eprints.lib.hokudai.ac.jp/repo/huscap/all/39726/Yamamoto_AnnAnat2009.pdf#page=6",
+    "role": "supplement",
+    "supplemental": true
+   },
+   {
+    "title": "The Structure and Origin of Hopewell-Smith Hyaline Layer and Intermediate Cementum in Human and Rat Teeth",
+    "book": "Journal of the Japanese Society of Periodontology",
+    "year": 2000,
+    "page": "298–306",
+    "section": "Abstract／human and rat histology：mantle dentin 與歷史命名",
+    "doi": "10.2329/perio.42.298",
+    "url": "https://www.jstage.jst.go.jp/article/perio1968/42/4/42_4_298/_article/-char/en",
+    "role": "supplement",
+    "supplemental": true
+   },
+   {
     "book": "Textbook and Color Atlas of Traumatic Injuries to the Teeth",
     "edition": "5",
     "pdfPage": 90,
-    "role": "textbook",
     "page": "72",
-    "chapter": "Chapter 2 Response of Oral Tissues to Trauma"
+    "chapter": "Chapter 2 Response of Oral Tissues to Trauma",
+    "role": "textbook"
    }
   ]
  },
@@ -20540,8 +21704,53 @@
     "page": "553–555",
     "section": "Results／Figs. 1–2，pulpal exposure",
     "doi": "10.1016/S0099-2399(06)81213-6",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/1284347/",
     "pmid": "1284347",
+    "supplemental": true,
+    "url": "https://pubmed.ncbi.nlm.nih.gov/1284347/",
+    "role": "supplement"
+   },
+   {
+    "title": "Pulpal exposure alters neuropeptide levels in inflamed dental pulp and trigeminal ganglia: Evaluation of axonal transport",
+    "book": "Journal of Endodontics",
+    "year": 1999,
+    "page": "718–721",
+    "section": "Abstract／Results：7–14 天牙髓含量峰值與神經運輸差異",
+    "doi": "10.1016/S0099-2399(99)80116-2",
+    "url": "https://www.sciencedirect.com/science/article/abs/pii/S0099239999801162",
+    "role": "supplement",
+    "supplemental": true
+   },
+   {
+    "title": "Temporospatial Expression of Neuropeptide Substance P in Dental Pulp Stem Cells During Odontoblastic Differentiation in Vitro and Reparative Dentinogenesis in Vivo",
+    "book": "Journal of Endodontics",
+    "year": 2023,
+    "page": "280、282",
+    "section": "Figures 2A–C、4C2–E2；人牙髓幹細胞培養與大鼠覆髓後組織各自解讀",
+    "doi": "10.1016/j.joen.2022.12.006",
+    "url": "https://www.sciencedirect.com/science/article/pii/S0099239922008445",
+    "role": "supplement",
+    "supplemental": true
+   },
+   {
+    "title": "Invasion of bacteria into dentinal tubules. Experiments in vivo and in vitro",
+    "book": "Acta Odontologica Scandinavica",
+    "year": 1974,
+    "page": "64、68–69",
+    "section": "Results：Effect of an outward fluid flow；Discussion／配對離體牙的小管侵犯",
+    "doi": "10.3109/00016357409002533",
+    "pdfPage": 4,
+    "url": "https://medicaljournalssweden.se/actaodontologica/article/download/37298/42446/94930#page=4",
+    "role": "supplement",
+    "supplemental": true
+   },
+   {
+    "title": "The effects of outward forced convective flow on inward diffusion in human dentine in vitro",
+    "book": "Archives of Oral Biology",
+    "year": 1993,
+    "page": "577–582",
+    "section": "Abstract／Results：離體有塗抹層牙本質的碘離子內向擴散",
+    "doi": "10.1016/0003-9969(93)90122-3",
+    "url": "https://www.sciencedirect.com/science/article/pii/0003996993901223",
     "role": "supplement",
     "supplemental": true
    },
@@ -20621,7 +21830,7 @@
  "115-12": {
   "status": "partial",
   "formalStatus": "partial",
-  "explanation": "依 Cohen 列出的三種連接，原卷預期選 B：教材列橋粒、間隙連接與緊密連接，並描述點狀橋粒的機械連結。不過同一段又把 desmosomes 括註為 zonula adherens，混用了橋粒與黏著連接的術語。Arana-Chavez 與 Katchburian 的大鼠發育研究背景亦明列成熟造牙本質細胞可見黏著、間隙與緊密連接。這個動物資料不能直接推定人體所有情況，但使「不包括 adherens junctions」無法當成普遍結論。",
+  "explanation": "官答 B。Cohen 將橋粒、緊密連接和間隙連接列為造牙本質細胞間的連接，卻在橋粒旁使用 zonula adherens 一詞。點狀橋粒（macula adherens）和帶狀黏著連接（zonula adherens）是不同構造。Köling 等在 13–16 歲受試者的相鄰造牙本質細胞之間觀察到後者，見 1981 年原文第 357、359 頁。圖 1–3 顯示的皆為間隙連接。題目未限年齡，所以依原卷選 B 計分，但人體研究不支持「不包括黏著連接」的普遍說法。",
   "references": [
    {
     "book": "Cohen’s Pathways of the Pulp",
@@ -20642,6 +21851,34 @@
     "role": "textbook"
    },
    {
+    "title": "Membrane junctions on odontoblasts: A freeze-fracture study",
+    "book": "Acta Odontologica Scandinavica",
+    "year": 1981,
+    "page": "355、357–359",
+    "section": "Materials and Methods；Observations p.357、Discussion p.359 的帶狀黏著連接；圖 1–3 是間隙連接",
+    "doi": "10.3109/00016358109162707",
+    "pdfPage": 3,
+    "volume": "39",
+    "issue": "6",
+    "url": "https://medicaljournalssweden.se/actaodontologica/article/download/38081/43246/95895#page=3",
+    "role": "supplement",
+    "supplemental": true
+   },
+   {
+    "title": "Structural relationships in the human odontoblast layer, as demonstrated by freeze-fracture electron microscopy",
+    "book": "Journal of Endodontics",
+    "year": 1988,
+    "page": "239–246",
+    "section": "原刊摘要：發育完成的恆牙、橋粒、間隙連接及部分牙齒的緊密連接",
+    "doi": "10.1016/S0099-2399(88)80177-8",
+    "volume": "14",
+    "issue": "5",
+    "pmid": "3251978",
+    "url": "https://www.sciencedirect.com/science/article/pii/S0099239988801778",
+    "role": "supplement",
+    "supplemental": true
+   },
+   {
     "title": "Intercellular Junctions Between Human Odontoblasts: A Freeze-Fracture Study after Demineralization",
     "book": "Acta Anatomica",
     "year": 1985,
@@ -20650,7 +21887,19 @@
     "page": "138–144",
     "section": "Abstract: Human odontoblast cell bodies",
     "doi": "10.1159/000145995",
+    "supplemental": true,
     "url": "https://doi.org/10.1159/000145995",
+    "role": "supplement"
+   },
+   {
+    "title": "E- and N-Cadherin Distribution in Developing and Functional Human Teeth under Normal and Pathological Conditions",
+    "book": "The American Journal of Pathology",
+    "year": 2002,
+    "page": "2128–2130",
+    "section": "Results：Intact, Carious, and Injured Permanent Human Teeth；Figs. 3–4",
+    "doi": "10.1016/S0002-9440(10)61161-3",
+    "pdfPage": 7,
+    "url": "https://ajp.amjpathol.org/article/S0002944010611613/pdf#page=7",
     "role": "supplement",
     "supplemental": true
    },
@@ -20664,9 +21913,9 @@
     "section": "Figure 6B–C: Odontoblast junctions by transmission electron microscopy",
     "doi": "10.1371/journal.pone.0086011",
     "pdfPage": 8,
+    "supplemental": true,
     "url": "https://doi.org/10.1371/journal.pone.0086011",
-    "role": "supplement",
-    "supplemental": true
+    "role": "supplement"
    }
   ]
  },
@@ -21090,6 +22339,48 @@
     "supplemental": true
    },
    {
+    "book": "International Endodontic Journal",
+    "title": "Position statement on longitudinal cracks and fractures of teeth",
+    "year": 2025,
+    "volume": "58",
+    "issue": "3",
+    "page": "384, 386",
+    "section": "ESE: Cracked teeth → Clinical and radiographic features；Vertical root fractures in root-filled teeth → Clinical and radiographic presentation",
+    "doi": "10.1111/iej.14186",
+    "pmid": "39840523",
+    "supplemental": true,
+    "url": "https://onlinelibrary.wiley.com/doi/10.1111/iej.14186",
+    "role": "supplement"
+   },
+   {
+    "book": "Journal of Endodontics",
+    "title": "Accuracy of High-resolution Small-volume Cone-Beam Computed Tomography in the Diagnosis of Vertical Root Fracture: An In Vivo Analysis",
+    "year": 2020,
+    "volume": "46",
+    "issue": "8",
+    "page": "1059–1066",
+    "section": "Abstract: 85 suspected VRF teeth, exploratory surgery reference, CBCT vs periapical radiography",
+    "doi": "10.1016/j.joen.2020.04.015",
+    "pmid": "32417290",
+    "supplemental": true,
+    "url": "https://pubmed.ncbi.nlm.nih.gov/32417290/",
+    "role": "supplement"
+   },
+   {
+    "book": "Journal of Clinical and Experimental Dentistry",
+    "title": "In vivo detection of vertical root fractures in endodontically treated teeth: Accuracy of cone-beam computed tomography and assessment of potential predictor variables",
+    "year": 2021,
+    "volume": "13",
+    "issue": "2",
+    "page": "e120–e124",
+    "section": "Eligibility and Results；p. e123 Fig. 2, surgically confirmed fracture without CBCT fracture line；p. e124 Fig. 3, false-positive CBCT line",
+    "doi": "10.4317/jced.57471",
+    "pmid": "33574996",
+    "supplemental": true,
+    "url": "https://www.medicinaoral.com/medoralfree01/aop/57471.pdf#page=4",
+    "role": "supplement"
+   },
+   {
     "title": "Comparison of diagnosis of cracked tooth using contrast-enhanced CBCT and micro-CT",
     "book": "Dentomaxillofacial Radiology",
     "year": 2021,
@@ -21098,9 +22389,9 @@
     "page": "20210003",
     "section": "Results／Table 1（普通 CBCT 與顯微 CT）",
     "doi": "10.1259/dmfr.20210003",
+    "supplemental": true,
     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8474134/",
-    "role": "supplement",
-    "supplemental": true
+    "role": "supplement"
    },
    {
     "title": "Detection of simulated vertical root fractures; which is better multi-detector computed tomography or cone beam computed tomography?",
@@ -21111,9 +22402,9 @@
     "page": "60–65",
     "section": "Abstract／Results，ROC comparison",
     "doi": "10.1016/j.ejrnm.2017.07.003",
+    "supplemental": true,
     "url": "https://www.sciencedirect.com/science/article/pii/S0378603X17301316",
-    "role": "supplement",
-    "supplemental": true
+    "role": "supplement"
    },
    {
     "book": "Cohen’s Pathways of the Pulp",
@@ -21187,6 +22478,17 @@
     "supplemental": true
    },
    {
+    "title": "Baseline characteristics as 3-year predictors of tooth fracture and crack progression: Findings from The National Dental Practice-Based Research Network",
+    "book": "Journal of the American Dental Association",
+    "year": 2021,
+    "page": "146–156",
+    "section": "Results、Tables 1、4：性別與牙體斷裂、裂紋進展分開分析",
+    "doi": "10.1016/j.adaj.2020.09.023",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8767416/",
+    "role": "supplement",
+    "supplemental": true
+   },
+   {
     "book": "Journal of Endodontics",
     "title": "Was the Coronavirus Disease 2019 Pandemic Associated with an Increased Rate of Cracked Teeth?",
     "year": "2022",
@@ -21196,9 +22498,9 @@
     "issue": "10",
     "page": "1241–1247",
     "section": "Results／Table 3，按年分層的 logistic regression",
+    "supplemental": true,
     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9273286/#tbl3",
-    "role": "supplement",
-    "supplemental": true
+    "role": "supplement"
    }
   ],
   "textbookSupport": "Ingle 7e Ch.13 及 Cohen’s Pathways 12e Ch.22 支持年齡、齒質結構及咬合負荷等可能因素；題幹未給作者，歸因於下列綜論是病例題面相近的補充，不表示性別在所有研究都沒有關聯。"
@@ -21490,10 +22792,47 @@
     "book": "Cohen’s Pathways of the Pulp",
     "edition": "12",
     "pdfPage": 472,
-    "section": "GTR protocol for periradicular surgery — step 1, Figs. 11.62–11.63",
+    "section": "GTR protocol for periradicular surgery，步驟 1：覆蓋距離與骨移植材支撐",
     "page": "459",
     "chapter": "11 Periradicular Surgery",
     "role": "textbook"
+   },
+   {
+    "book": "Cohen’s Pathways of the Pulp",
+    "edition": "12",
+    "pdfPage": 471,
+    "page": "458",
+    "chapter": "11 Periradicular Surgery",
+    "section": "Guided tissue regeneration：膜塌陷與維持空間",
+    "role": "textbook"
+   },
+   {
+    "title": "Surgical management of combined apico-marginal and through & through peri-radicular lesion with GTR using bio-resorbable membrane, microscope and cone beam computed tomography: A Case Report",
+    "book": "Journal of Advanced Medical and Dental Sciences Research",
+    "year": 2018,
+    "page": "43–44",
+    "section": "Surgical Technique；Fig. 2D",
+    "volume": "6",
+    "issue": "11",
+    "pdfPage": 2,
+    "url": "https://jamdsr.com/uploadfiles/11surgicaltunnelandapicomarginalVOL6issue11pp42-47.20190311062752.pdf#page=2",
+    "role": "supplement",
+    "supplemental": true
+   },
+   {
+    "title": "Regenerative Therapy Modality for Treatment of True Combined Endodontic-Periodontal Lesions: A Randomized Controlled Clinical Trial",
+    "book": "International Journal of Environmental Research and Public Health",
+    "year": 2021,
+    "page": "6220",
+    "section": "Methods §2.4，GTR 手術方法，PDF 頁 5",
+    "doi": "10.3390/ijerph18126220",
+    "volume": "18",
+    "issue": "12",
+    "pdfPage": 5,
+    "pmid": "34201328",
+    "url": "https://www.mdpi.com/1660-4601/18/12/6220",
+    "role": "supplement",
+    "supplemental": true
    },
    {
     "title": "Impact of different regenerative techniques and materials on the healing outcome of endodontic surgery: a systematic review and meta-analysis",
@@ -22426,7 +23765,7 @@
  "115-50": {
   "status": "partial",
   "formalStatus": "verified",
-  "explanation": "原卷複選 B、C、D。指定教材提到 B 的植入前口外治療做法。IADT 2020 對根尖未閉合恆牙另有建議，即使口外時間超過 60 分鐘，仍再植並追蹤再血管化，確認牙髓壞死及感染後才介入。根尖已閉合者則建議再植後兩週內開始根管治療。D 的追蹤間隔也須按所採指引分辨。",
+  "explanation": "官答 B、C、D。B 可追到教材與 IADT 2007、2012 的開放根尖、口外乾燥逾 60 分鐘處置，當時允許再植前完成根管治療。IADT 2020 第 3.2.3 節改為先再植、密切追蹤，待確認牙髓壞死及感染後再介入。D 的每 3–4 週複查見 Cohen，而 IADT 2020 第 11.1 節另列開放根尖的追蹤時點。讀題時要同時確認根尖是否閉合、口外乾燥時間及採用的版次。",
   "references": [
    {
     "book": "Cohen’s Pathways of the Pulp",
@@ -22443,7 +23782,7 @@
     "chapter": "21 The Role of Endodontics After Dental Traumatic Injuries",
     "pdfPage": 854,
     "page": "841",
-    "section": "Follow-up After Less Than 60 Minutes of Dry Time",
+    "section": "Follow-up After Less Than 60 Minutes of Dry Time ／ Follow-up, open apex vitality surveillance",
     "role": "textbook"
    },
    {
@@ -22462,12 +23801,134 @@
     "volume": "36",
     "issue": "4",
     "page": "331–342",
-    "section": "§3.1、§3.2.3、§10、§11.1 · Replantation, endodontic considerations and follow-up",
+    "section": "§3.1、§3.2.3、§10、§11.1 · Replantation, endodontic considerations and follow-up ／ §3.2.3, open apex and dry time >60 min; §10, closed-apex endodontic considerations ／ §3.2.2, open apex and dry time <60 min; §11.1, open-apex recall",
     "doi": "10.1111/edt.12573",
     "support": "根尖未閉合的恆牙即使口外時間超過 60 分鐘，指引仍安排再植後追蹤再血管化；若確認牙髓壞死及感染則介入。根尖已閉合的再植牙應在兩週內開始根管治療。",
     "url": "https://www.aapd.org/globalassets/media/policies_guidelines/e_iadt-avulsion.pdf",
     "role": "society",
+    "supplemental": true,
+    "pmid": "32460393"
+   },
+   {
+    "book": "Dental Traumatology",
+    "title": "Guidelines for the management of traumatic dental injuries. II. Avulsion of permanent teeth",
+    "year": 2007,
+    "page": "135",
+    "section": "Table 2 (2c), open apex and dry time >60 min ／ Table 2 (2b), open apex and dry time <60 min; follow-up and clinical control",
+    "doi": "10.1111/j.1600-9657.2007.00605.x",
+    "supplemental": true,
+    "url": "https://porrasmaxilofacial.weebly.com/uploads/2/6/3/7/26372720/dental_trauma_guidelines_ii_avulsion_-_flores_anderson_andreassen.pdf#page=6",
+    "role": "society"
+   },
+   {
+    "book": "Dental Traumatology",
+    "title": "International Association of Dental Traumatology guidelines for the management of traumatic dental injuries: 2. Avulsion of permanent teeth",
+    "year": 2012,
+    "page": "91",
+    "section": "§2c, open apex and dry time >60 min ／ §2b, open apex and dry time <60 min; Endodontic considerations and Clinical control",
+    "doi": "10.1111/j.1600-9657.2012.01125.x",
+    "supplemental": true,
+    "url": "https://wp.ufpel.edu.br/ucbmf/files/2011/03/guidelines-avulsao-2012.pdf#page=4",
+    "role": "society"
+   },
+   {
+    "book": "Dental Traumatology",
+    "title": "Guidelines for the management of traumatic dental injuries. II. Avulsion of permanent teeth",
+    "year": 2007,
+    "page": "135",
+    "section": "Table 2 (2c), open apex and dry time >60 min",
+    "doi": "10.1111/j.1600-9657.2007.00605.x",
+    "supplemental": true,
+    "url": "https://porrasmaxilofacial.weebly.com/uploads/2/6/3/7/26372720/dental_trauma_guidelines_ii_avulsion_-_flores_anderson_andreassen.pdf#page=6",
+    "role": "society"
+   },
+   {
+    "book": "Dental Traumatology",
+    "title": "International Association of Dental Traumatology guidelines for the management of traumatic dental injuries: 2. Avulsion of permanent teeth",
+    "year": 2012,
+    "page": "91",
+    "section": "§2c, open apex and dry time >60 min",
+    "doi": "10.1111/j.1600-9657.2012.01125.x",
+    "supplemental": true,
+    "url": "https://wp.ufpel.edu.br/ucbmf/files/2011/03/guidelines-avulsao-2012.pdf#page=4",
+    "role": "society"
+   },
+   {
+    "book": "Dental Traumatology",
+    "title": "International Association of Dental Traumatology guidelines for the management of traumatic dental injuries: 2. Avulsion of permanent teeth",
+    "year": 2020,
+    "page": "336–337",
+    "section": "§3.2.3, open apex and dry time >60 min; §10, closed-apex endodontic considerations",
+    "doi": "10.1111/edt.12573",
+    "pmid": "32460393",
+    "supplemental": true,
+    "url": "https://www.aapd.org/globalassets/media/policies_guidelines/e_iadt-avulsion.pdf#page=5",
+    "role": "society"
+   },
+   {
+    "book": "Cohen’s Pathways of the Pulp",
+    "edition": "12",
+    "chapter": "21 The Role of Endodontics After Dental Traumatic Injuries",
+    "pdfPage": 854,
+    "page": "841",
+    "section": "Follow-up After Less Than 60 Minutes of Dry Time",
+    "role": "textbook"
+   },
+   {
+    "book": "Dental Traumatology",
+    "title": "International Association of Dental Traumatology guidelines for the management of traumatic dental injuries: 2. Avulsion of permanent teeth",
+    "year": 2020,
+    "volume": "36",
+    "issue": "4",
+    "page": "331–342",
+    "section": "§3.1、§3.2.3、§10、§11.1 · Replantation, endodontic considerations and follow-up",
+    "doi": "10.1111/edt.12573",
+    "url": "https://www.aapd.org/globalassets/media/policies_guidelines/e_iadt-avulsion.pdf",
+    "role": "society",
     "supplemental": true
+   },
+   {
+    "book": "Cohen’s Pathways of the Pulp",
+    "edition": "12",
+    "chapter": "21 The Role of Endodontics After Dental Traumatic Injuries",
+    "pdfPage": 854,
+    "page": "841",
+    "section": "Follow-up, open apex vitality surveillance",
+    "role": "textbook"
+   },
+   {
+    "book": "Dental Traumatology",
+    "title": "Guidelines for the management of traumatic dental injuries. II. Avulsion of permanent teeth",
+    "year": 2007,
+    "page": "134–135",
+    "section": "Table 2 (2b), open apex and dry time <60 min; follow-up and clinical control",
+    "doi": "10.1111/j.1600-9657.2007.00605.x",
+    "supplemental": true,
+    "url": "https://porrasmaxilofacial.weebly.com/uploads/2/6/3/7/26372720/dental_trauma_guidelines_ii_avulsion_-_flores_anderson_andreassen.pdf#page=5",
+    "role": "society"
+   },
+   {
+    "book": "Dental Traumatology",
+    "title": "International Association of Dental Traumatology guidelines for the management of traumatic dental injuries: 2. Avulsion of permanent teeth",
+    "year": 2012,
+    "page": "91, 93",
+    "section": "§2b, open apex and dry time <60 min; Endodontic considerations and Clinical control",
+    "doi": "10.1111/j.1600-9657.2012.01125.x",
+    "supplemental": true,
+    "url": "https://wp.ufpel.edu.br/ucbmf/files/2011/03/guidelines-avulsao-2012.pdf#page=6",
+    "role": "society"
+   },
+   {
+    "book": "Dental Traumatology",
+    "title": "International Association of Dental Traumatology guidelines for the management of traumatic dental injuries: 2. Avulsion of permanent teeth",
+    "year": 2020,
+    "page": "335–336、337–338",
+    "section": "§3.2.2, open apex and dry time <60 min; §11.1, open-apex recall",
+    "doi": "10.1111/edt.12573",
+    "pmid": "32460393",
+    "supplemental": true,
+    "url": "https://www.aapd.org/globalassets/media/policies_guidelines/e_iadt-avulsion.pdf#page=5",
+    "role": "society"
    }
   ]
  }
