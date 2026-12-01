@@ -576,21 +576,54 @@
   ]
  },
  "105-22": {
-  "status": "partial",
-  "formalStatus": "partial",
-  "explanation": "人牙組織學支持 C 的厚度範圍作為考題答案。Murray 等按殘餘牙本質厚度量測造牙本質細胞和第三級牙本質反應。2002 年課本所列反應性牙本質沉積最高的範圍為 0.25–0.5 mm。該人牙研究未直接量測牙髓細胞分泌的生長因子。",
+  "status": "verified",
+  "formalStatus": "verified",
+  "explanation": "答案 C。2012 年指定二版引述 217 顆人牙的研究，0.25–0.50 mm 時反應性牙本質形成量最高，約高四倍。剩餘厚度低於 0.25 mm 時，存活的造牙本質細胞和反應性牙本質沉積都減少。課文另說明 TGF-β1 等生長因子可由牙本質基質釋出並提高存活細胞的分泌活性；這是機轉證據，厚度研究未直接量測當下的牙髓生長因子分泌量。",
   "references": [
    {
     "book": "Seltzer and Bender’s Dental Pulp",
-    "edition": "2002",
-    "chapter": "Dentin Formation and Repair",
-    "pdfPage": 63,
-    "page": "53",
-    "section": "Remaining dentin thickness and reactionary dentin",
-    "role": "supplement",
+    "edition": "2",
+    "year": 2012,
+    "chapter": "2 Formation and Repair of Dentin in the Adult",
+    "section": "Tertiary Dentinogenesis：Factors influencing reactionary dentinogenesis",
+    "page": "37",
+    "support": "直接核實 C：引用 217 顆人牙研究，剩餘厚度 0.25–0.50 mm 的反應性牙本質沉積最高；<0.25 mm 時細胞存活與沉積下降。",
+    "url": "https://api.pageplace.de/preview/DT0400.9780867158717_A38511801/preview-9780867158717_A38511801.pdf#page=48",
+    "role": "textbook"
+   },
+   {
+    "book": "Seltzer and Bender’s Dental Pulp",
+    "edition": "2",
+    "year": 2012,
+    "chapter": "2 Formation and Repair of Dentin in the Adult",
+    "section": "Reactionary dentinogenesis：matrix-bound growth factors and TGF-β",
+    "page": "36",
+    "support": "TGF-β1 可儲存於牙本質基質，並在基質被溶解或降解時釋出；直接應用 TGF-β 的實驗支持造牙本質細胞分泌活性可提高。",
+    "url": "https://api.pageplace.de/preview/DT0400.9780867158717_A38511801/preview-9780867158717_A38511801.pdf#page=47",
+    "role": "textbook"
+   },
+   {
+    "title": "造牙本質細胞與牙髓",
+    "book": "牙髓病科學雜誌（Journal of Endodontic Science）",
+    "year": 2013,
+    "section": "2013;4(2)，印刷頁 6／單篇 PDF 第 3 頁，物理性防禦與剩餘牙本質厚度",
+    "support": "綜論引 Murray 等指出，剩餘厚度至少 0.5 mm 的造牙本質細胞損失比不到 0.5 mm 少；反應性牙本質分泌亦受厚度影響。這是細胞數證據，沒有直接測量生長因子分泌或把「傷害不多」界定在 C 的整段厚度。",
+    "url": "https://www.aeroc.org.tw/publications/magazine/2013120402/Functions%20of%20the%20Odontoblasts.pdf",
+    "role": "society",
     "supplemental": true
+   },
+   {
+    "book": "Cohen’s Pathways of the Pulp",
+    "edition": "12",
+    "chapter": "24 Vital Pulp Therapy",
+    "section": "Fig. 24.2 下方正文：Residual dentin thickness and reactionary dentin",
+    "pdfPage": 918,
+    "page": "905",
+    "support": "教材以剩餘牙本質厚度小於 0.25 mm 約有 50% odontoblast 存活、較淺窩洞有至少 85% 存活，說明厚度會影響細胞保留及反應性牙本質形成。本頁未直接量測生長因子，也未指定 0.25–0.5 mm 是沉積的最高範圍。",
+    "role": "textbook"
    }
-  ]
+  ],
+  "textbookSupport": "紙頁 37：直接核實 C：引用 217 顆人牙研究，剩餘厚度 0.25–0.50 mm 的反應性牙本質沉積最高；<0.25 mm 時細胞存活與沉積下降。 紙頁 36：TGF-β1 可儲存於牙本質基質，並在基質被溶解或降解時釋出；直接應用 TGF-β 的實驗支持造牙本質細胞分泌活性可提高。"
  },
  "105-23": {
   "status": "partial",
@@ -683,7 +716,7 @@
  "105-26": {
   "status": "partial",
   "formalStatus": "partial",
-  "explanation": "下顎第一大臼齒近心根通常有近心頰側與近心舌側根管，有時可在兩者之間出現中近心根管，形成三根管。",
+  "explanation": "官方選 D。下顎第一 molar 近心根可有中近心根管。臺灣同一 CBCT 研究裡，只有該根在這四組出現三條自入口至出口皆獨立的根管（3/1,001）。這支持 D 的方向。若把途中匯合的第三管也算入，研究表格便不能直接比較全部第三管的發生率。",
   "references": [
    {
     "book": "Cohen’s Pathways of the Pulp",
@@ -700,6 +733,43 @@
     "page": "223",
     "role": "textbook",
     "chapter": "7 Tooth Morphology and Pulpal Access Cavities"
+   },
+   {
+    "title": "A comprehensive analysis and sex-related differences in root and root canal anatomy in the Taiwanese population",
+    "book": "Journal of Dental Sciences",
+    "year": 2026,
+    "section": "表 2–4",
+    "support": "同一台灣 CBCT 資料中，下顎第一 molar 近心根有 3/1,001 屬 Vertucci VIII（兩根牙中 2/792、三根牙中 1/209）。下顎犬齒 0/1,579、有獨立牙根可分類的上顎第一 molar 腭根 0/1,096、下顎第一 molar 獨立遠舌根 0/209。僅以 3–3 型比較時 D 最高；三根管途中匯合者不能由 VIII 數量代替。",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13536316/",
+    "volume": "21",
+    "issue": "3",
+    "page": "1520–1530",
+    "role": "supplement",
+    "supplemental": true
+   },
+   {
+    "title": "Investigation of the root canal configuration of mandibular first molars in a Taiwan Chinese population",
+    "book": "International Endodontic Journal",
+    "year": 2009,
+    "section": "摘要結果與結論",
+    "support": "離體透明染色研究在下顎第一 molar 近心根發現 6% 有三根管及三個各自根尖出口，補充 D 的早年獨立研究；勿把獨立出口比例當成全部第三管比例。",
+    "url": "https://doi.org/10.1111/j.1365-2591.2009.01619.x",
+    "doi": "10.1111/j.1365-2591.2009.01619.x",
+    "volume": "42",
+    "issue": "11",
+    "page": "1044–1049",
+    "role": "supplement",
+    "supplemental": true
+   },
+   {
+    "title": "下顎第一大臼齒正中近心根管-病例系列報告",
+    "book": "牙髓病科學雜誌（Journal of Endodontic Science）",
+    "year": 2018,
+    "section": "2018;9(2)，印刷頁 55、58／單篇 PDF 第 1、4 頁，病例摘要與近心中間根管的盛行率",
+    "support": "本地病例證實 D 所述近心根有三根管；同篇引一組 122 顆下顎 molar 的 CBCT 研究，其中第一 molar 的正中近心根管比例為 26%，第二 molar 為 8%。研究終點是有無正中近心根管，並無四選項同方法、同族群的比例比較。",
+    "url": "https://www.aeroc.org.tw/publications/magazine/2018120902/07.pdf",
+    "role": "society",
+    "supplemental": true
    },
    {
     "title": "以錐狀射束電腦斷層分析國人下顎第一大臼齒之遠心舌側牙根及根管",
@@ -766,8 +836,19 @@
     "page": "186",
     "role": "textbook",
     "chapter": "Chapter 6: Periradicular Disease"
+   },
+   {
+    "title": "牙根內吸收之非手術性根管治療-學術綜論",
+    "book": "牙髓病科學雜誌（Journal of Endodontic Science）",
+    "year": 2017,
+    "section": "2017;8(2)，印刷頁 24／單篇 PDF 第 5 頁，牙根內吸收病理機制",
+    "support": "綜論記載未礦化前期牙本質和細胞層失去保護後，礦化牙本質暴露，吸收細胞才可作用。這與官答 B 所隱含的「造牙本質細胞層不能阻止內吸收」衝突；仍未確立 A 的根鞘殘餘是否有保護作用。",
+    "url": "https://www.aeroc.org.tw/publications/magazine/2017120802/02.Non%20-%20surgical%20root%20canal%20therapy%20for%20root%20resorption%20-%20A%20review%20of%20the%20academic.pdf",
+    "role": "society",
+    "supplemental": true
    }
-  ]
+  ],
+  "textbookSupport": "Cohen 12e p.727 將造牙本質細胞層及前期牙本質受傷列入牙根內吸收機轉。"
  },
  "105-29": {
   "status": "verified",
@@ -920,6 +1001,16 @@
     "role": "review"
    },
    {
+    "book": "Ingle’s Endodontics",
+    "edition": "7",
+    "chapter": "Chapter 34: Achieving Long-Term Success with Endodontic Therapy",
+    "section": "Root Integrity；Fig. 34-13，正文引文 52",
+    "pdfPage": 1097,
+    "page": "1072",
+    "support": "教材直接引用 Mente 等 2014 年研究，說明 MTA 用於穿孔封閉及穿孔位置、大小、成因與修補時機對預後的重要性。Fig. 34-13 是既有牙釘導致的穿孔、經 MTA 修補後追蹤癒合的病例。D 考的是修補後放置牙釘的統計關聯，應讀 Mente 原研究的單變項結果。",
+    "role": "textbook"
+   },
+   {
     "title": "Treatment outcome of mineral trioxide aggregate: repair of root perforations—long-term results",
     "book": "Journal of Endodontics",
     "year": 2014,
@@ -930,7 +1021,8 @@
     "role": "named",
     "supplemental": true
    }
-  ]
+  ],
+  "textbookSupport": "教材直接引用 Mente 等 2014 年研究，說明 MTA 用於穿孔封閉及穿孔位置、大小、成因與修補時機對預後的重要性。Fig. 34-13 是既有牙釘導致的穿孔、經 MTA 修補後追蹤癒合的病例。D 考的是修補後放置牙釘的統計關聯，應讀 Mente 原研究的單變項結果。"
  },
  "105-35": {
   "status": "verified",
@@ -1076,7 +1168,7 @@
  "105-40": {
   "status": "verified",
   "formalStatus": "verified",
-  "explanation": "矯正移動時，牙髓中的 IL-1α 與 TNF-α 可略為增加，因此 D 所說的「減少」方向錯誤。矯正力也可能改變牙髓血流及代謝；力量過大時，循環中斷可導致牙髓壞死。",
+  "explanation": "選 D。Cohen 第 576 頁與 Ingle 第 75 頁記載，矯正移動時牙髓的 IL‑1α 與 TNF‑α 可增加，D 把方向寫反。Cohen 也列出短期施力可降低牙髓呼吸速率，並可增加凋亡與壞死。2026 學會綜論補充牙髓血流可先短暫下降，過強受力可造成缺血；該綜論列的是 IL‑1β 與 TNF‑α，題目的 IL‑1α 仍以指定教材為依據。",
   "references": [
    {
     "book": "Cohen’s Pathways of the Pulp",
@@ -1484,9 +1576,9 @@
   "textbookSupport": "Cohen 12e 書頁 199、308（PDF 212、321）提供根尖狹窄常在主根尖孔冠方的解剖定位，書頁 308 的範圍為 0.5–1.5 mm。"
  },
  "106-07": {
-  "status": "partial",
+  "status": "verified",
   "formalStatus": "partial",
-  "explanation": "上顎側門齒通常只有一條根管，方向上支持選 B；但「通常」無法證明它在四種牙齒中出現兩條根管的機率最低。其餘選項缺少可比較的發生率，先前所述 2.6% 也無來源支持。考點是比較「兩條根管的機率」，不能用單根牙的比例代替。",
+  "explanation": "選 B。臺灣 CBCT 研究的 1,522 顆上顎側門齒均為單根管。其餘三個牙位即使只計兩條從入口至出口全程獨立的根管，也各有觀察到的病例。因此同一族群中，四組以 B 最少見。研究中的零例不代表上顎側門齒絕不會有兩管。",
   "references": [
    {
     "book": "Ingle’s Endodontics",
@@ -1495,13 +1587,27 @@
     "page": "8",
     "role": "textbook",
     "chapter": "Chapter 1: Anatomy and Morphology of Teeth and Their Root Canal Systems"
+   },
+   {
+    "title": "A comprehensive analysis and sex-related differences in root and root canal anatomy in the Taiwanese population",
+    "book": "Journal of Dental Sciences",
+    "year": 2026,
+    "section": "表 1、3",
+    "support": "同一 CBCT 族群，上顎側門齒 1,522 顆均為 Vertucci I。只以從入口到出口全程分離的 Type IV 保守計數，上顎第二小臼齒至少 87/1,193、下顎正中門齒 7/1,483、下顎側門齒 27/1,540，三個比較牙群均超過 B 的 0/1,522。計入中段暫時分岔仍不改變本樣本排序。",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13536316/",
+    "volume": "21",
+    "issue": "3",
+    "page": "1520–1530",
+    "role": "supplement",
+    "supplemental": true
    }
-  ]
+  ],
+  "textbookSupport": "Ingle 7e PDF 33／印刷 p.8 描述上顎側門齒以單根管為常態。2026 年同族群原研究補上四牙位的可比列，樣本內零例不等於解剖上永不會發生。"
  },
  "106-08": {
   "status": "partial",
   "formalStatus": "partial",
-  "explanation": "根管數與根尖出口數不能直接畫上等號；所引頁面記載上顎第二小臼齒可有多個根尖出口。",
+  "explanation": "官方選 A。Morfis 等以直徑大於 100 μm 界定主要根尖孔。在樣本裡，約 5.3% 的上顎門齒有多個主要孔，足以反駁「只有一個」。上顎第二小臼齒與上顎第一 molar 近頰根有多個主要孔的比例分別為 48.3% 與 41.7%。各組平均孔徑不等於每顆牙的孔徑都在同一範圍，解剖觀察本身也不能證明根管治療常失敗。",
   "references": [
    {
     "book": "Ingle’s Endodontics",
@@ -1511,8 +1617,23 @@
     "page": "16",
     "section": "Root Canal Variations and Multiple Foramina",
     "role": "textbook"
+   },
+   {
+    "title": "Study of the apices of human permanent teeth with the use of a scanning electron microscope",
+    "book": "Oral Surgery, Oral Medicine, Oral Pathology",
+    "year": 1994,
+    "section": "p.173 表 I–II，p.175 討論",
+    "support": "以 >100 μm 為主要根尖孔時，上顎門齒約 5.3% 有多於一個主要孔，直接反駁 A 把上顎門齒概括成單孔；同一樣本上顎第一 molar 腭根、下顎第一 molar 遠根各是 100% 一個主要孔。上顎第二小臼齒與上顎 molar 近頰根的多主要孔分別約 48.3% 及 41.7%，補強 B。各組主要孔平均徑介於 210–392 μm，標準差不小，因此 C 的 200–400 若表示個體絕對範圍仍不成立。作者僅推測小臼齒複雜根尖可解釋部分失敗，未追蹤 D 所稱的失敗頻率。",
+    "url": "https://doi.org/10.1016/0030-4220(94)90281-X",
+    "doi": "10.1016/0030-4220(94)90281-X",
+    "volume": "77",
+    "issue": "2",
+    "page": "172–176",
+    "role": "supplement",
+    "supplemental": true
    }
-  ]
+  ],
+  "textbookSupport": "Ingle 7e PDF 41／印刷 p.16 說明上顎第二小臼齒可有多個根尖出口，須區分主要孔與較細的副孔。"
  },
  "106-09": {
   "status": "verified",
@@ -1845,8 +1966,37 @@
     "section": "Table 1: methods and prevalence across studies",
     "pdfPage": 2,
     "role": "review"
+   },
+   {
+    "title": "Frequency, location, and direction of the lateral, secondary, and accessory canals",
+    "book": "Journal of Endodontics",
+    "year": 1975,
+    "section": "pp.361–364 定義及分布表",
+    "support": "1,140 顆透明牙的分支以根尖最多。De Deus 把齒頸根基與分叉合在一個部位欄，不能由該欄拆出題目所需的兩個排行。",
+    "url": "https://doi.org/10.1016/S0099-2399(75)80211-1",
+    "doi": "10.1016/S0099-2399(75)80211-1",
+    "volume": "1",
+    "issue": "11",
+    "page": "361–366",
+    "role": "supplement",
+    "supplemental": true
+   },
+   {
+    "title": "Prevalence, location, and patency of accessory canals in the furcation region of permanent molars",
+    "book": "Journal of Periodontology",
+    "year": 1978,
+    "section": "方法與結果",
+    "support": "102 顆 molar 封住根尖後染色，分叉區可通分支 28.4%，僅分叉 25.5%，側方根面 10.2%。因為根尖被封住且僅納入 molar，不能將這組分叉百分比插入 De Deus 的三根段順位來證明 B。",
+    "url": "https://doi.org/10.1902/jop.1978.49.1.21",
+    "doi": "10.1902/jop.1978.49.1.21",
+    "volume": "49",
+    "issue": "1",
+    "page": "21–26",
+    "role": "supplement",
+    "supplemental": true
    }
-  ]
+  ],
+  "textbookSupport": "Cohen 12e PDF 207／印刷 p.194 的根尖／根中／齒頸比例為 74%／11%／15%，未列根叉，且中段與齒頸的順序與 B 不同。Principles and Practice 6e PDF 245／印刷 p.234 另引 De Deus，使用不同分類。"
  },
  "106-25": {
   "status": "verified",
@@ -2185,13 +2335,24 @@
     "page": "1020–1058",
     "section": "Incision and flap design",
     "role": "review"
+   },
+   {
+    "title": "根尖手術翻瓣設計對術後病患生活品質的影響",
+    "book": "牙髓病科學雜誌（Journal of Endodontic Science）",
+    "year": 2011,
+    "section": "2011;2(1)，印刷頁 21、23／單篇 PDF 第 3、5 頁，半月瓣與三角／矩形瓣",
+    "support": "第 21 頁說根尖手術需要全厚瓣，半月瓣會切斷齒槽黏膜垂直走向的血管，且視野小、易留疤。第 23 頁稱矩形瓣常用，三角瓣通常用於部分後牙以避開縫合不便；與 A 宣稱三角瓣「最廣為運用」不一致。",
+    "url": "https://www.aeroc.org.tw/publications/magazine/2011080201/The%20Effect%20of%20Flap%20Design%20on%20Quality%20of%20Life%20in%20Periapical%20Surgery.pdf",
+    "role": "society",
+    "supplemental": true
    }
-  ]
+  ],
+  "textbookSupport": "Cohen 12e p.434 描述包含骨膜的全厚瓣，切線要提供足夠視野和操作空間。"
  },
  "106-37": {
   "status": "partial",
   "formalStatus": "partial",
-  "explanation": "官方選 A，犬模型原研究支持 A 錯。RRM 在切除根端有較多類牙骨質、牙周韌帶及骨覆蓋，CBCT 與 micro-CT 的癒合評估有利於 RRM。傳統根尖片的完全癒合率為 RRM 92.6%、MTA 75%，差異未達顯著（p = .073），支持 C。D 另有疑義：文中比較粒徑的是同款 RRM 的注射與膏狀配方，不能據此推論 RRM 與 MTA 化學組成相同、只差粒徑。",
+  "explanation": "官方選 A。Chen 等在犬模型發現，RRM 組的切除根面有較多類牙骨質、類牙周韌帶及骨覆蓋，足以排除 A 的「一樣好」。炎症浸潤與皮質骨癒合兩項則無顯著差異。CBCT 和 micro-CT 的根端及根尖區結果有利 RRM，皮質骨結果未達顯著。根尖片完全癒合率為 92.6% 對 75%（p = .073）。D 也有問題：原文所說粒徑差異是 RRM 注射型與膏型之間；材料表顯示 RRM 膏型的顯影成分為氧化鋯與五氧化二鉭，灰色 ProRoot MTA 則有氧化鉍。",
   "references": [
    {
     "book": "Endodontics: Principles and Practice",
@@ -2213,15 +2374,33 @@
     "title": "Healing after root-end microsurgery by using mineral trioxide aggregate and a new calcium silicate-based bioceramic material as root-end filling materials in dogs",
     "book": "Journal of Endodontics",
     "year": 2015,
-    "section": "Introduction: formulations; Results: histology and radiographic outcomes，刊頁 389–399",
-    "support": "A 錯：犬模型 RRM 組切除端有較多類牙骨質、牙周韌帶與骨覆蓋。CBCT／micro-CT 顯著而根尖片 p = .073，支持 B、C；D 也有疑義，文中只說不同粒徑的是同一 RRM 的注射與膏狀配方。",
-    "url": "https://doi.org/10.1016/j.joen.2014.11.005",
+    "section": "Introduction: formulations; Results: histology and radiographic outcomes，刊頁 389–399 ／ Introduction、Table 4、Figs. 3、5、6",
+    "support": "A 錯：犬模型 RRM 組切除端有較多類牙骨質、牙周韌帶與骨覆蓋。CBCT／micro-CT 顯著而根尖片 p = .073，支持 B、C；D 也有疑義，文中只說不同粒徑的是同一 RRM 的注射與膏狀配方。 ／ Fig. 3 分開顯示根面覆蓋、發炎與皮質骨結果；Fig. 6C 皮質骨的 CBCT／micro-CT p 分別為 .401／.365。Table 4 的根尖片為 92.6% 對 75%，p = .073。",
     "doi": "10.1016/j.joen.2014.11.005",
+    "pmid": "25596728",
+    "volume": 41,
+    "issue": 3,
+    "page": "389–399",
+    "url": "https://doi.org/10.1016/j.joen.2014.11.005",
     "role": "named",
+    "supplemental": true
+   },
+   {
+    "title": "Effects of calcium silicate cements on neuronal conductivity",
+    "book": "Restorative Dentistry & Endodontics",
+    "year": 2022,
+    "section": "47(2):e18；Table 1，EndoSequence RRM-Putty 與灰色 ProRoot MTA",
+    "support": "同一張材料表列 RRM-Putty 含氧化鋯和五氧化二鉭，灰色 ProRoot MTA 則含氧化鉍。型號與 Chen 原文的兩個品牌相符，D 不能理解為只有粒徑不同。",
+    "doi": "10.5395/rde.2022.47.e18",
+    "volume": 47,
+    "issue": 2,
+    "page": "e18",
+    "url": "https://www.rde.ac/journal/view.php?number=1014",
+    "role": "supplement",
     "supplemental": true
    }
   ],
-  "textbookSupport": "Principles 6e 書頁 182（PDF 193）和 Cohen 12e 書頁 399（PDF 412）支持共同的矽酸鈣材料背景，未以同一實驗比較切片與三種影像。"
+  "textbookSupport": "Principles 6e 書頁 182（PDF 193）及 Cohen 12e 書頁 399（PDF 412）可查兩者同屬矽酸鈣材料；具體配方與犬模型的終點應回原研究。"
  },
  "106-38": {
   "status": "verified",
@@ -2411,8 +2590,19 @@
     "page": "872",
     "role": "textbook",
     "chapter": "23 Restoration of the Endodontically Treated Tooth"
+   },
+   {
+    "title": "牙根經過根管治療化學性處理後機械性質之變化",
+    "book": "牙髓病科學雜誌（Journal of Endodontic Science）",
+    "year": 2019,
+    "section": "2019;10(1)，印刷頁 6／單篇 PDF 第 1 頁，前言、Reeh 等研究",
+    "support": "綜論明載 Reeh 實驗是髓腔開擴加根管器械操作後，牙齒剛性（stiffness）下降 5%；可解釋 A 的數字，不能用來回答斷裂強度。",
+    "url": "https://www.aeroc.org.tw/publications/magazine/2019061001/01.%E7%89%99%E6%A0%B9%E7%B6%93%E9%81%8E%E6%A0%B9%E7%AE%A1%E6%B2%BB%E7%99%82%E5%8C%96%E5%AD%B8%E6%80%A7%E8%99%95%E7%90%86%E5%BE%8C%E6%A9%9F%E6%A2%B0%E6%80%A7%E8%B3%AA%E4%B9%8B%E8%AE%8A%E5%8C%96.pdf",
+    "role": "society",
+    "supplemental": true
    }
-  ]
+  ],
+  "textbookSupport": "Cohen 12e p.872 所引 5% 為剛性變化。"
  },
  "106-46": {
   "status": "partial",
@@ -2749,7 +2939,7 @@
  "107-07": {
   "status": "verified",
   "formalStatus": "verified",
-  "explanation": "垂直牙根斷裂起源於牙根，可向牙冠側或根尖側延伸；由牙冠起始並向根尖延伸的是其他類型的縱向裂紋。因此 B 的描述錯誤。",
+  "explanation": "選 B。垂直牙根斷裂可以從牙根任一高度起始，再向冠方或根尖方延伸；B 把它限定成從牙根冠側一路裂至根尖。指定教材也說明常見走向為頰（唇）舌向，裂線可局限在一側，或到達對側外表面。學會回溯研究實際收錄可由根尖手術完整切除的局限型斷裂，與 B 的絕對敘述不符。",
   "references": [
    {
     "book": "Ingle’s Endodontics",
@@ -2851,7 +3041,7 @@
  "107-11": {
   "status": "partial",
   "formalStatus": "partial",
-  "explanation": "官方答案 B 的主要機轉有據：根管治療造成的穿孔可傷害牙周組織，影響長期預後。側根管可讓壞死牙髓的病變通往分叉區，因此 C、D 的絕對說法不成立；牙髓來源的竇道也可能模仿牙周囊袋，須與由牙周致病菌引起的邊緣性牙周炎區分。不過，資料沒有證實 B 所稱穿孔是「常見」的人為因素，故只能部分支持官方答案。本題沒有可引用的方向或數值界限。",
+  "explanation": "官方答案 B 的主要機轉有據：根管治療造成的穿孔可傷害牙周組織，影響長期預後。側根管可讓壞死牙髓的病變通往分叉區，因此 C、D 的絕對說法不成立；牙髓來源的竇道也可能模仿牙周囊袋，須與由牙周致病菌引起的邊緣性牙周炎區分。不過，資料沒有證實 B 所稱穿孔是「常見」的人為因素，故只能部分支持官方答案。",
   "references": [
    {
     "book": "Endodontics: Principles and Practice",
@@ -3130,9 +3320,9 @@
   ]
  },
  "107-22": {
-  "status": "partial",
+  "status": "verified",
   "formalStatus": "partial",
-  "explanation": "答案 A。Ng 等的再治療系統性回顧直接比較術前有無根尖病變，發現術前根尖狀態是研究最充分的顯著預後因子。合併資料中，術前有病變組的成功率為 65.7%。該回顧使用臨床及影像的成功定義，牙齒存留是另一個研究終點。",
+  "explanation": "選 A。術前有無根尖周病灶，是所列選項中最有直接證據的非手術根管再治療預後因子。Ng、Mann 與 Gulabivala 的系統性回顧 Table 5 依嚴格標準估計，術前有病灶組成功率 65.7%，無病灶組 93.5%，差約 28 個百分點。2022 年學會綜論也將術前根尖病灶列為重要預後因子。這裡的成功率以臨床與影像癒合判定，和保留牙齒的存留率是不同結局。",
   "references": [
    {
     "book": "Ingle’s Endodontics",
@@ -3142,8 +3332,32 @@
     "page": "360",
     "section": "Retreatment outcomes",
     "role": "textbook"
+   },
+   {
+    "title": "非手術性根管再治療之預後及影響因子",
+    "book": "牙髓病科學雜誌（Journal of Endodontic Science）",
+    "year": 2022,
+    "section": "2022;13(2)，印刷頁 11–12／單篇 PDF 第 2–3 頁，術前顯著影響因子及表二",
+    "support": "綜論明列根尖病灶為影響非手術性再治療預後最重要的因子，直接支持 A；轉述統合資料中無病灶者的成功率比有病灶者高約 28%。",
+    "url": "https://www.aeroc.org.tw/publications/magazine/2022081302/01.%E9%9D%9E%E6%89%8B%E8%A1%93%E6%80%A7%E6%A0%B9%E7%AE%A1%E5%86%8D%E6%B2%BB%E7%99%82%E4%B9%8B%E9%A0%90%E5%BE%8C%E5%8F%8A%E5%BD%B1%E9%9F%BF%E5%9B%A0%E5%AD%90.pdf",
+    "role": "society",
+    "supplemental": true
+   },
+   {
+    "book": "International Endodontic Journal",
+    "title": "Outcome of secondary root canal treatment: a systematic review of the literature",
+    "year": 2008,
+    "volume": 41,
+    "issue": 12,
+    "page": "1026–1046",
+    "section": "Table 5 — Presence of periapical lesion",
+    "doi": "10.1111/j.1365-2591.2008.01484.x",
+    "support": "嚴格判準下，有病灶組的加權成功率為 65.7%，無病灶組為 93.5%，差 27.8 個百分點。",
+    "role": "supplement",
+    "supplemental": true
    }
-  ]
+  ],
+  "textbookSupport": "Ingle 7e p.360 的段落討論再治療預後與術前根尖狀態。"
  },
  "107-23": {
   "status": "verified",
@@ -3422,7 +3636,7 @@
  "107-36": {
   "status": "partial",
   "formalStatus": "partial",
-  "explanation": "官方答案 A（2 根、2 根管）。資料指出上顎第一小臼齒以雙根型較常見，支持「2 roots」；但牙根數與根管數須分開判斷，所列內容未證實雙根型有 2 根管，也未比較四個組合的頻率，因此尚不能確立 A 是最常見的組合。",
+  "explanation": "官方選 A（雙根雙管）。2017 年學會期刊的病例報告引述一組解剖資料，雙根雙管占 56.6%，補足教材只分開敘述牙根與根管的缺口。2019 年另篇病例回顧指出，華人研究也曾報告單根雙管居多。因此雙根雙管可作為題目的一般解剖答案，但最常見組合可能隨研究族群而變，原卷未指定族群。",
   "references": [
    {
     "book": "Ingle’s Endodontics",
@@ -3431,8 +3645,29 @@
     "page": "12",
     "role": "textbook",
     "chapter": "Chapter 1: Anatomy and Morphology of Teeth and Their Root Canal Systems"
+   },
+   {
+    "title": "具三牙根三根管之上顎第一小臼齒牙髓病治療-病例報告",
+    "book": "牙髓病科學雜誌（Journal of Endodontic Science）",
+    "year": 2017,
+    "section": "2017;8(1)，印刷頁 58／單篇 PDF 第 5 頁，結論",
+    "support": "回顧明確列出 56.6% 為雙根雙管，直接補上 A 的牙根與根管組合比例。",
+    "url": "https://www.aeroc.org.tw/publications/magazine/2017060801/07.Treatment%20of%20Three-Rooted%20Maxillary%20Premolar.pdf",
+    "role": "society",
+    "supplemental": true
+   },
+   {
+    "title": "三牙根上顎第一小臼齒外傷性水平牙根斷裂之臨床治療-病例報告",
+    "book": "牙髓病科學雜誌（Journal of Endodontic Science）",
+    "year": 2019,
+    "section": "2019;10(1)，印刷頁 35／單篇 PDF 第 6 頁，討論、上顎第一小臼齒根管型態",
+    "support": "回顧列雙牙根 56.6%、雙根管 86.6%，判定一般教材語境下較常見的是雙根雙管；同頁指出 Walker 與 Tian 的華人研究以單根雙管為首，原卷未交代族群。",
+    "url": "https://www.aeroc.org.tw/publications/magazine/2019061001/04.%E4%B8%89%E7%89%99%E6%A0%B9%E4%B8%8A%E9%A1%8E%E7%AC%AC%E4%B8%80%E5%B0%8F%E8%87%BC%E9%BD%92%E5%A4%96%E5%82%B7%E6%80%A7%E6%B0%B4%E5%B9%B3%E7%89%99%E6%A0%B9%E6%96%B7%E8%A3%82%E4%B9%8B%E8%87%A8%E5%BA%8A%E6%B2%BB%E7%99%82-%E7%97%85%E4%BE%8B%E5%A0%B1%E5%91%8A.pdf",
+    "role": "society",
+    "supplemental": true
    }
-  ]
+  ],
+  "textbookSupport": "Ingle 7e p.12 支持雙根型常見。"
  },
  "107-37": {
   "status": "verified",
@@ -3681,6 +3916,26 @@
     "role": "textbook"
    },
    {
+    "title": "以非手術性根管治療處理大型類囊腫狀根尖周圍病變",
+    "book": "牙髓病科學雜誌（Journal of Endodontic Science）",
+    "year": 2014,
+    "section": "2014;5(2)，印刷頁 54–57、60／單篇 PDF 第 1–4、7 頁，兩病例與追蹤影像",
+    "support": "兩個大型類囊腫狀病灶在非手術性根管治療後縮小，原影像分別約 25×30 與 26×15 mm。支持 A 所用大小本身不足以排除非手術處置的思路；病例未建立治療與再治療共同的 10×10 mm 閾值。",
+    "url": "https://www.aeroc.org.tw/publications/magazine/2014120502/Nonsurgical%20Root%20Canal%20Therapy%20of%20Large%20Cyst-like%20Inflammatory%20Periapical%20Lesions%20Two%20Cases%20Report.pdf",
+    "role": "society",
+    "supplemental": true
+   },
+   {
+    "title": "使用非手術根管再治療合併減壓術處理大型根尖囊腫",
+    "book": "牙髓病科學雜誌（Journal of Endodontic Science）",
+    "year": 2020,
+    "section": "2020;11(1)，印刷頁 87、90／單篇 PDF 第 1、4 頁，摘要與討論",
+    "support": "本地案例以非手術再治療合併減壓處理大型根尖囊腫，顯示是否需要直接剜除也取決於鄰近組織及反應；該病例不是單純再治療。",
+    "url": "https://www.aeroc.org.tw/publications/magazine/2020061101/10.%E4%BD%BF%E7%94%A8%E9%9D%9E%E6%89%8B%E8%A1%93%E6%A0%B9%E7%AE%A1%E5%86%8D%E6%B2%BB%E7%99%82%E5%90%88%E4%BD%B5%E6%B8%9B%E5%A3%93%E8%A1%93%E8%99%95%E7%90%86%E5%A4%A7%E5%9E%8B%E6%A0%B9%E5%B0%96%E5%9B%8A%E8%85%AB.pdf",
+    "role": "society",
+    "supplemental": true
+   },
+   {
     "title": "從三根管上顎第一小臼齒之根尖病灶探討二維放射影像的侷限性-病例報告",
     "book": "牙髓病科學雜誌（Journal of Endodontic Science）",
     "year": 2026,
@@ -3791,7 +4046,7 @@
  "108-02": {
   "status": "partial",
   "formalStatus": "partial",
-  "explanation": "公布 D，但選項沒有指定華人次族群或根管計數方法。外部 CBCT 研究可見中國樣本下顎第一 molar 有四管約 34%，另一研究下顎第二 molar 的 C 形管約 39%，這組比較反而讓 C 較低。舊詳解以遠舌管盛行率代替全部四管，兩種分母不同。上顎第一 molar 四管與上顎第一小臼齒雙管均為常見形態。",
+  "explanation": "官方選 D。在同一中國 CBCT 研究中，下顎第一 molar 有四根管的比例為 43%，下顎第二 molar 有 C 形根的比例為 29%。另兩個牙位的研究也支持 D 的方向。這些結果來自不同牙群，且 C 形根與 C 形根管的判讀條件有別，不能當成四者在所有族群的固定排序。",
   "references": [
    {
     "book": "Endodontics: Principles and Practice",
@@ -3819,8 +4074,50 @@
     "page": "873",
     "section": "C-shaped Canals",
     "role": "textbook"
+   },
+   {
+    "title": "Use of cone-beam computed tomography to evaluate root and canal morphology of mandibular molars in Chinese individuals",
+    "book": "International Endodontic Journal",
+    "year": 2011,
+    "section": "p.990 摘要結果",
+    "support": "同一中國 CBCT 研究共 389 顆下顎 molar，第一 molar 四根管為 43%，第二 molar 的 C 形根為 29%，同一來源的 C 與 D 比較支持 D 較低；摘要結果術語明寫 C-shaped roots。",
+    "url": "https://doi.org/10.1111/j.1365-2591.2011.01904.x",
+    "doi": "10.1111/j.1365-2591.2011.01904.x",
+    "volume": "44",
+    "issue": "11",
+    "page": "990–999",
+    "role": "supplement",
+    "supplemental": true
+   },
+   {
+    "title": "Evaluation of the root and canal systems of maxillary molars in Taiwanese patients: A cone beam computed tomography study",
+    "book": "Biomedical Journal",
+    "year": 2017,
+    "section": "Results：Variations in the morphology of root canal systems",
+    "support": "上顎第一 molar 中 107/196（54.6%）為三根四管型，A 在此台灣研究也高於 29%。",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6136279/",
+    "volume": "40",
+    "issue": "4",
+    "page": "232–238",
+    "role": "supplement",
+    "supplemental": true
+   },
+   {
+    "title": "Root and canal morphology of maxillary first premolars in a Chinese subpopulation evaluated using cone-beam computed tomography",
+    "book": "International Endodontic Journal",
+    "year": 2012,
+    "section": "p.996 摘要結果",
+    "support": "上顎第一小臼齒即使只算全長有兩條獨立管的 Vertucci IV，也達 51%；另有先分後合的 Type II 23%。B 高於張氏研究的 29%，但四選項並非都來自同一隊列。",
+    "url": "https://doi.org/10.1111/j.1365-2591.2012.02059.x",
+    "doi": "10.1111/j.1365-2591.2012.02059.x",
+    "volume": "45",
+    "issue": "11",
+    "page": "996–1003",
+    "role": "supplement",
+    "supplemental": true
    }
-  ]
+  ],
+  "textbookSupport": "Principles and Practice 6e PDF 260–261／印刷 pp.249–250 與 Ingle 7e PDF 898／印刷 p.873 提供牙位一般型態；各研究的族群、C 形根與 C 形根管判讀標準須保留，因此公布 D 可由特定資料組支持。"
  },
  "108-03": {
   "status": "verified",
@@ -3894,8 +4191,19 @@
     "page": "282",
     "section": "Calcium Hydroxide and Persistent Microorganisms",
     "role": "textbook"
+   },
+   {
+    "title": "根管沖洗系統",
+    "book": "牙髓病科學雜誌（Journal of Endodontic Science）",
+    "year": 2014,
+    "section": "2014;5(1)，印刷頁 13／單篇 PDF 第 1 頁，根管沖洗液與殺菌比較",
+    "support": "引 Gomes 等體外試驗，2% 氯己定對 E. faecalis 的殺菌效力優於同研究的 5.25% 次氯酸鈉，補充 C 的直接比較背景。考題 D 是 1%，同頁也沒有和 B 的抗生素組一起比較，不能把這段當成完整四組排序。",
+    "url": "https://www.aeroc.org.tw/publications/magazine/2014070501/Endodontic%20Irrigation%20Systems.pdf",
+    "role": "society",
+    "supplemental": true
    }
-  ]
+  ],
+  "textbookSupport": "Ingle 7e p.650 有不同沖洗液對 E. faecalis 的殺菌比較；Cohen 12e pp.276、282 討論氯己定與氫氧化鈣。"
  },
  "108-06": {
   "status": "verified",
@@ -4478,8 +4786,33 @@
     "page": "294",
     "section": "Horizontal Angulation and Canal Separation",
     "role": "textbook"
+   },
+   {
+    "title": "Evaluation of the root and canal systems of maxillary molars in Taiwanese patients: A cone beam computed tomography study",
+    "book": "Biomedical Journal",
+    "year": 2017,
+    "section": "圖 2、表 1 及結果",
+    "support": "同一台灣研究中，三根四管型由上顎第一 molar 107/196（54.6%）降到第二 molar 11/212（5.2%）。第二 molar 另有 23 顆常見頰／腭分根各一管形態，並不直接證實 D 所說的遠心投照方向。",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6136279/",
+    "volume": "40",
+    "issue": "4",
+    "page": "232–238",
+    "role": "supplement",
+    "supplemental": true
+   },
+   {
+    "title": "Position of Orifice of Distobuccal Canal of Maxillary Second Molars Using Cone-Beam Computed Tomography",
+    "book": "Clinical, Cosmetic and Investigational Dentistry",
+    "year": 2020,
+    "section": "Results，表 1–2、討論",
+    "support": "第二 molar 的 DB 開口以 MB 為基準可呈不同方向，23.6% 為偏遠心，55.8% 為遠腭側；研究沒有第一 molar 共同基準，不可把 DB 相對 MB 的位置寫成整組開口相對第一 molar 向遠心移。",
+    "url": "https://doi.org/10.2147/CCIDE.S247652",
+    "doi": "10.2147/CCIDE.S247652",
+    "role": "supplement",
+    "supplemental": true
    }
-  ]
+  ],
+  "textbookSupport": "Cohen 12e PDF 231／印刷 p.218 與 Ingle 7e PDF 46／印刷 p.21 指第二 molar 牙根較接近且可融合。Principles and Practice 6e PDF 305／印刷 p.294 圖 13.44 的近心偏照用於分離上顎近頰根的兩條管，非 D 的頰腭兩根。"
  },
  "108-28": {
   "status": "verified",
@@ -5308,7 +5641,7 @@
  "109-18": {
   "status": "partial",
   "formalStatus": "partial",
-  "explanation": "Mantle dentin 是初生牙本質的外層，在萌發前已形成。次級牙本質在萌發後逐步沉積，通常不需要外來異常刺激；只有第三級牙本質與其中的修復性牙本質屬刺激反應。因此題幹同時限制「萌發後」與「接受外界刺激」時，A、C 都有理由被排除。",
+  "explanation": "官答 A。指定二版確實將 mantle dentin 定為最早形成的初級牙本質，萌發前已有；但課文也把次級牙本質定為生理性的終身沉積，與遇到傷害刺激才形成的第三級牙本質不同。修復性牙本質屬第三級牙本質。若題幹要求「萌發後、因外來刺激」兩個條件，A、C 都符合排除理由。",
   "references": [
    {
     "book": "Cohen’s Pathways of the Pulp",
@@ -5318,8 +5651,41 @@
     "page": "542",
     "section": "Primary, Secondary and Tertiary Dentin",
     "role": "textbook"
+   },
+   {
+    "title": "造牙本質細胞與牙髓",
+    "book": "牙髓病科學雜誌（Journal of Endodontic Science）",
+    "year": 2013,
+    "section": "2013;4(2)，印刷頁 5–6、8／單篇 PDF 第 2–3、5 頁，牙本質生成、物理性防禦及結論",
+    "support": "被覆牙本質是發育時形成的第一層；萌發後造牙本質細胞持續分泌次級牙本質，刺激或微生物侵擾時則形成第三級牙本質。支持 A，在題幹也要求「外界刺激」時，C 同樣可排除。",
+    "url": "https://www.aeroc.org.tw/publications/magazine/2013120402/Functions%20of%20the%20Odontoblasts.pdf",
+    "role": "society",
+    "supplemental": true
+   },
+   {
+    "book": "Seltzer and Bender’s Dental Pulp",
+    "edition": "2",
+    "year": 2012,
+    "chapter": "2 Formation and Repair of Dentin in the Adult",
+    "section": "Chapter introduction：classification of primary, secondary, and tertiary dentin",
+    "page": "27",
+    "support": "初級牙本質包含最早的 mantle dentin；次級為逐步形成的規則牙本質；第三級才是對齲齒、磨耗、備洞等傷害刺激的局部反應。",
+    "url": "https://api.pageplace.de/preview/DT0400.9780867158717_A38511801/preview-9780867158717_A38511801.pdf#page=38",
+    "role": "textbook"
+   },
+   {
+    "book": "Seltzer and Bender’s Dental Pulp",
+    "edition": "2",
+    "year": 2012,
+    "chapter": "2 Formation and Repair of Dentin in the Adult",
+    "section": "Tertiary Dentinogenesis；Fig. 2-13",
+    "page": "34",
+    "support": "本節明確區分生理性次級牙本質與外在刺激引發的第三級牙本質，並把 reparative dentin 列為後者的一類。",
+    "url": "https://api.pageplace.de/preview/DT0400.9780867158717_A38511801/preview-9780867158717_A38511801.pdf#page=45",
+    "role": "textbook"
    }
-  ]
+  ],
+  "textbookSupport": "紙頁 27：初級牙本質包含最早的 mantle dentin；次級為逐步形成的規則牙本質；第三級才是對齲齒、磨耗、備洞等傷害刺激的局部反應。 紙頁 34：本節明確區分生理性次級牙本質與外在刺激引發的第三級牙本質，並把 reparative dentin 列為後者的一類。"
  },
  "109-19": {
   "status": "verified",
@@ -5576,7 +5942,7 @@
  "109-30": {
   "status": "partial",
   "formalStatus": "partial",
-  "explanation": "這張片與 111 年第 4 題使用同一張放射線影像。圖中已充填的臼齒顯出一個向根尖收束的不透光輪廓，與官方答案 A 的 merging type 相容。Cohen Fig. 7.84A 是 Gao、Fan 等人 2006 年的 micro-CT 三維分類圖，顯示匯合型，B、C 則分別為對稱型與不對稱型。原卷單一投影中的充填影像有重疊，無法沿根追出兩條管道的實際匯流，亦未確認題片出自該研究。",
+  "explanation": "官方選 A（merging type）。Gao、Fan 等用離體牙的序列 micro-CT 建立三維分類。Fig. 3A1–A3 的匯合型在根尖孔前是一條主要根管，冠方或中段仍可見不同程度的分隔；Fig. 2 是橫切面量測示意。原卷單張根尖片只顯示根充影像向根尖收攏，與 A 相容。影像重疊無法顯示根管在各深度的實際匯流，也未能確認這張片是該研究原圖。",
   "references": [
    {
     "book": "Cohen’s Pathways of the Pulp",
@@ -5591,15 +5957,19 @@
     "title": "C-shaped canal system in mandibular second molars part IV: 3-D morphological analysis and transverse measurement",
     "book": "Journal of Endodontics",
     "year": 2006,
-    "section": "Abstract: reconstructed 3-D configuration types and results，刊頁 1062–1065",
-    "support": "文中方法為 micro-CT 三維重建。98 顆有 C 形根管的樣本中，32 顆（32.65%）為 merging；支持 A 的分類定義，無法由題片單一投影核實全根構造。",
-    "url": "https://doi.org/10.1016/j.joen.2006.05.014",
+    "section": "Abstract: reconstructed 3-D configuration types and results，刊頁 1062–1065 ／ 書頁 1063–1064，Figs. 1–3、3-D Classification",
+    "support": "文中方法為 micro-CT 三維重建。98 顆有 C 形根管的樣本中，32 顆（32.65%）為 merging；支持 A 的分類定義，無法由題片單一投影核實全根構造。 ／ Fig. 3A1–A3 是整組管路合成一條主要根管；文中 12 例 Type II 的近心管也有局部根尖合流（Fig. 3B2），遠心管仍獨立。Fig. 2 是橫切壁厚量測。研究使用離體牙 micro-CT，原題是已根充的根尖片。",
     "doi": "10.1016/j.joen.2006.05.014",
+    "pmid": "17055907",
+    "volume": 32,
+    "issue": 11,
+    "page": "1062–1065",
+    "url": "https://doi.org/10.1016/j.joen.2006.05.014",
     "role": "named",
     "supplemental": true
    }
   ],
-  "textbookSupport": "Cohen 12e 書頁 233（PDF 246），Fig. 7.84A–C 分別顯示 merging、symmetrical、asymmetrical；原題二維根尖片外觀與 A 相容，但照片重疊看不到兩條管路全程。"
+  "textbookSupport": "Cohen 12e 書頁 233（PDF 246），Fig. 7.84A–C 重製 Gao、Fan 等的 3D 分型；原題單幅根尖片能看出根充影像收攏，但看不出整條根管在不同深度是否分離。"
  },
  "109-31": {
   "status": "verified",
@@ -5869,39 +6239,34 @@
   ]
  },
  "109-41": {
-  "status": "partial",
-  "formalStatus": "partial",
-  "explanation": "Odontoblast 來自牙乳頭周邊間葉，是高度分化、具明顯分泌極性的牙髓結締組織細胞。細胞體偏髓側，主要的 odontoblastic process 伸入牙本質。這一型態支持官方排除「雙極細胞」的用詞，但原段主要描述極性及分泌功能，未直接以單極／雙極命名。",
+  "status": "verified",
+  "formalStatus": "verified",
+  "explanation": "答案 B。指定二版將活躍形成牙本質的典型 odontoblast 描述為高柱狀分泌細胞，細胞核偏基底側，具一條胞質突起；分泌具極性，與「雙極細胞」所描述的兩極突起形態不同。牙乳頭最外層細胞經誘導、取得分化能力與終末分化形成 odontoblast。",
   "references": [
    {
-    "book": "Ingle’s Endodontics",
-    "edition": "7",
-    "chapter": "Chapter 2: Structure and Function of the Pulp–Dentin Complex",
-    "pdfPage": 101,
-    "page": "76",
-    "section": "Connective Tissue Cells",
-    "role": "textbook"
-   },
-   {
-    "book": "Ingle’s Endodontics",
-    "edition": "7",
-    "chapter": "Chapter 2: Structure and Function of the Pulp–Dentin Complex",
-    "pdfPage": 102,
-    "page": "77",
-    "section": "Polarized Odontoblast and Its Process",
+    "book": "Seltzer and Bender’s Dental Pulp",
+    "edition": "2",
+    "year": 2012,
+    "chapter": "2 Formation and Repair of Dentin in the Adult",
+    "section": "Odontoblasts and Dentinogenesis；Odontoblasts and their relationship to the pulp；Fig. 2-2",
+    "page": "28",
+    "support": "典型活躍分泌期的人類 odontoblast 有偏基底的細胞核與一條胞質突起，圖並顯示外形隨生命階段而改變。",
+    "url": "https://api.pageplace.de/preview/DT0400.9780867158717_A38511801/preview-9780867158717_A38511801.pdf#page=39",
     "role": "textbook"
    },
    {
     "book": "Seltzer and Bender’s Dental Pulp",
-    "edition": "2002",
-    "chapter": "Ch. 2 Development of the Pulpodentin Complex",
-    "pdfPage": 41,
-    "page": "31",
+    "edition": "2",
+    "year": 2012,
+    "chapter": "1 Development of the Pulpodentin Complex",
     "section": "Odontoblast Differentiation",
-    "role": "supplement",
-    "supplemental": true
+    "page": "15",
+    "support": "細胞起源為牙乳頭最外側的間葉細胞，經終末分化成為 odontoblast。",
+    "url": "https://api.pageplace.de/preview/DT0400.9780867158717_A38511801/preview-9780867158717_A38511801.pdf#page=26",
+    "role": "textbook"
    }
-  ]
+  ],
+  "textbookSupport": "紙頁 28：典型活躍分泌期的人類 odontoblast 有偏基底的細胞核與一條胞質突起，圖並顯示外形隨生命階段而改變。 紙頁 15：細胞起源為牙乳頭最外側的間葉細胞，經終末分化成為 odontoblast。"
  },
  "109-42": {
   "status": "verified",
@@ -6068,6 +6433,16 @@
     "page": "823",
     "section": "Regenerative Endodontic Treatment Outcome Hierarchy",
     "role": "textbook"
+   },
+   {
+    "title": "使用牙髓血管再生術治療根尖未發育完全之上顎側門齒合併齒顎矯正治療-病例報告",
+    "book": "牙髓病科學雜誌（Journal of Endodontic Science）",
+    "year": 2018,
+    "section": "2018;9(2)，印刷頁 50–51／單篇 PDF 第 3–4 頁，一年追蹤、討論三層目標",
+    "support": "一年後病灶癒合、管壁略增厚及根尖閉合，冷測和電髓測試仍陰性，是 C 不必要的實例。同篇明寫管壁增厚或牙根變長亦僅為可期望的次要目標；官答 C 不能消除 B 在「一定要」條件下的歧義。",
+    "url": "https://www.aeroc.org.tw/publications/magazine/2018120902/06.pdf",
+    "role": "society",
+    "supplemental": true
    },
    {
     "title": "齒外齒合併根尖周圍炎與開放型根尖之治療策略-兩例病例報告",
@@ -6360,8 +6735,19 @@
     "pdfPage": 742,
     "page": "729",
     "role": "textbook"
+   },
+   {
+    "title": "牙根內吸收之非手術性根管治療-學術綜論",
+    "book": "牙髓病科學雜誌（Journal of Endodontic Science）",
+    "year": 2017,
+    "section": "2017;8(2)，印刷頁 20–23／單篇 PDF 第 1–4 頁，摘要、鑑別診斷與病理機制",
+    "support": "早期仍有活髓時敏感性測試可陽性，後續壞死可轉陰。吸收區須有活組織，冠側壞死可提供微生物刺激，治療通常為非手術根管治療，支持 C 的活髓治療概括錯誤。不過本文未證明每逢穿孔就「幾乎」必然全髓壞死。",
+    "url": "https://www.aeroc.org.tw/publications/magazine/2017120802/02.Non%20-%20surgical%20root%20canal%20therapy%20for%20root%20resorption%20-%20A%20review%20of%20the%20academic.pdf",
+    "role": "society",
+    "supplemental": true
    }
-  ]
+  ],
+  "textbookSupport": "Cohen 12e pp.727–729 分述內吸收病理、臨床表徵與管理。"
  },
  "111-11": {
   "status": "verified",
@@ -6536,7 +6922,7 @@
  "111-18": {
   "status": "verified",
   "formalStatus": "verified",
-  "explanation": "B。根管治療後即使仍見無症狀的根尖透光區，也可能是瘢痕組織癒合，不能僅憑透光區仍存在就認定治療失敗。",
+  "explanation": "選 B。根管治療後仍有無症狀根尖透光影，可能是瘢痕癒合，應結合症狀和追蹤影像，單憑病灶超過一年不能判失敗。Friedman 與 Mor 的功能性保留是患牙無臨床症狀且能維持功能，即使影像仍可見病灶也可能符合，C 加上的「仍有症狀」錯誤。根尖病灶的影像評估也不需要常規使用 CBCT。",
   "references": [
    {
     "book": "Ingle’s Endodontics",
@@ -6740,8 +7126,29 @@
     "pmid": "17055907",
     "supplemental": true,
     "role": "supplement"
+   },
+   {
+    "title": "下顎第二大臼齒C型根管",
+    "book": "牙髓病科學雜誌（Journal of Endodontic Science）",
+    "year": 2011,
+    "section": "2011;2(1)，印刷頁 64–66／單篇 PDF 第 3–5 頁，C 形根管形成、Fan 分類及穿孔",
+    "support": "綜論將 μCT 的 C1–C5 橫切面分類與根尖片的 I–III 分類分開，並提到近心根管頰舌管壁薄、容易穿孔。可補形態辨讀，但沒有核驗 D 所列各分型、各根段的厚度排序。",
+    "url": "https://www.aeroc.org.tw/publications/magazine/2011080201/The%20C-shaped%20Root%20Canal%20Systems%20in%20Mandibular%20Second%20Molar.pdf",
+    "role": "society",
+    "supplemental": true
+   },
+   {
+    "title": "牙根融合之上顎大臼齒及其根管系統",
+    "book": "牙髓病科學雜誌（Journal of Endodontic Science）",
+    "year": 2020,
+    "section": "2020;11(1)，印刷頁 17–18／單篇 PDF 第 4–5 頁，上顎 molar C 形根管定義與圖一",
+    "support": "上顎 molar 也需按解剖軸向切面判斷，回顧引用的定義要求三個連續切面呈 C 形。可作為判讀原則的補充，文中的上顎定義不宜直接代替下顎原研究。",
+    "url": "https://www.aeroc.org.tw/publications/magazine/2020061101/02.%E7%89%99%E6%A0%B9%E8%9E%8D%E5%90%88%E4%B9%8B%E4%B8%8A%E9%A1%8E%E5%A4%A7%E8%87%BC%E9%BD%92%E5%8F%8A%E5%85%B6%E6%A0%B9%E7%AE%A1%E7%B3%BB%E7%B5%B1.pdf",
+    "role": "society",
+    "supplemental": true
    }
-  ]
+  ],
+  "textbookSupport": "Cohen 12e p.233 圖 7.84 與 Principles and Practice 6e p.240 說明下顎第二 molar 的 C 形分類。"
  },
  "111-25": {
   "status": "partial",
@@ -6977,7 +7384,7 @@
  "111-36": {
   "status": "verified",
   "formalStatus": "verified",
-  "explanation": "對已接受根管治療的牙齒，測試窩洞的判斷價值比溫度測試更低，因此 C 所述的比較方向錯誤。",
+  "explanation": "選 C。Cohen 第 350 頁指出，評估已根管治療的牙齒時，試驗窩洞的判斷價值比冷熱測試低。仍有冷熱反應時可考慮遺漏根管、殘餘牙髓或其他牙的轉移痛。學會綜論提供裂齒疼痛被定位到另一牙甚至對顎的病例，支持 D 的鑑別方向；比較兩種測試的依據是 Cohen。",
   "references": [
    {
     "book": "Cohen’s Pathways of the Pulp",
@@ -7368,8 +7775,19 @@
     "pmid": "32475015",
     "supplemental": true,
     "role": "supplement"
+   },
+   {
+    "title": "水平牙根斷裂之治療處置-病例系列報告",
+    "book": "牙髓病科學雜誌（Journal of Endodontic Science）",
+    "year": 2023,
+    "section": "2023;14(1)，印刷頁 56–57、60／單篇 PDF 第 1–2、5 頁，半剛性固定與發育階段預後",
+    "support": "通常採半剛性固定四週，齒頸 1/3 斷裂才可延長至四個月，直接反駁 B。未成熟牙較寬的根尖孔及血液供應有利預後，支持 A 的預後子句，未量化不同成熟度的發生率。",
+    "url": "https://www.aeroc.org.tw/publications/magazine/2023021401/05.%E6%B0%B4%E5%B9%B3%E7%89%99%E6%A0%B9%E6%96%B7%E8%A3%82%E4%B9%8B%E6%B2%BB%E7%99%82%E8%99%95%E7%BD%AE-%E7%97%85%E4%BE%8B%E7%B3%BB%E5%88%97%E5%A0%B1%E5%91%8A.pdf",
+    "role": "society",
+    "supplemental": true
    }
-  ]
+  ],
+  "textbookSupport": "Ingle 7e pp.377–378 分述牙根斷裂預後、冠側牙髓壞死、固定及影像。"
  },
  "111-48": {
   "status": "verified",
@@ -7566,8 +7984,19 @@
     "page": "34",
     "section": "三氯醋酸與吸收組織去除",
     "role": "review"
+   },
+   {
+    "book": "Cohen’s Pathways of the Pulp",
+    "edition": "12",
+    "chapter": "18 Root Resorption",
+    "section": "Management：External Cervical Resorption",
+    "pdfPage": 736,
+    "page": "723",
+    "support": "教材明寫 Heithersay 第 1、2 類病灶通常未侵犯牙髓，可由外部翻瓣取得治療通路並修復。因此 B 把預先根管治療說成通常必要，超出了教材建議。",
+    "role": "textbook"
    }
-  ]
+  ],
+  "textbookSupport": "教材明寫 Heithersay 第 1、2 類病灶通常未侵犯牙髓，可由外部翻瓣取得治療通路並修復。因此 B 把預先根管治療說成通常必要，超出了教材建議。"
  },
  "112-04": {
   "status": "verified",
@@ -7789,7 +8218,7 @@
  "112-13": {
   "status": "partial",
   "formalStatus": "partial",
-  "explanation": "官方選 B。Ingle 正文在 cap stage 段落描述 enamel knot 位於 enamel organ 上皮，是形態發育的訊號中心。但同書 Fig. 2-1B 的圖說已在 bud stage 指出 primary enamel knot 位於上皮芽尖，Fig. 2-1D 則把 secondary enamel knots 放在 early bell stage 的未來牙尖處。若題目問最早可辨識的 primary enamel knot，圖說支持 A；若按正文的 cap-stage 結構特徵答題，則對應 B。",
+  "explanation": "官答 B 符合初級牙釉結在帽蓋期發育明顯的組織學特徵，但指定二版明載初級牙釉結在蕾期晚期已出現，至帽蓋期變大，鐘形期初期已看不到。若題目中的「出現」問首次形成，A 更符合該版正文。次級牙釉結則是另一批出現在未來牙尖位置的訊號中心。",
   "references": [
    {
     "book": "Ingle’s Endodontics",
@@ -7808,8 +8237,31 @@
     "pdfPage": 85,
     "page": "60",
     "role": "textbook"
+   },
+   {
+    "book": "Seltzer and Bender’s Dental Pulp",
+    "edition": "2",
+    "year": 2012,
+    "chapter": "1 Development of the Pulpodentin Complex",
+    "section": "Enamel knots as signaling centers for cuspal morphogenesis",
+    "page": "14",
+    "support": "初級 enamel knot 首次出現於 late bud stage，cap stage 變大，early bell stage 已看不到；直接區別 A、B 的時間意義。",
+    "url": "https://api.pageplace.de/preview/DT0400.9780867158717_A38511801/preview-9780867158717_A38511801.pdf#page=25",
+    "role": "textbook"
+   },
+   {
+    "book": "Seltzer and Bender’s Dental Pulp",
+    "edition": "2",
+    "year": 2012,
+    "chapter": "1 Development of the Pulpodentin Complex",
+    "section": "Fig. 1-16：Role of the enamel knot as a signaling center for morphogenesis of the tooth cusp",
+    "page": "15",
+    "support": "圖呈現初級牙釉結的訊號分子與位置隨發育變化；初次出現的精確時點在前一頁正文。",
+    "url": "https://api.pageplace.de/preview/DT0400.9780867158717_A38511801/preview-9780867158717_A38511801.pdf#page=26",
+    "role": "textbook"
    }
-  ]
+  ],
+  "textbookSupport": "紙頁 14：初級 enamel knot 首次出現於 late bud stage，cap stage 變大，early bell stage 已看不到；直接區別 A、B 的時間意義。 紙頁 15：圖呈現初級牙釉結的訊號分子與位置隨發育變化；初次出現的精確時點在前一頁正文。"
  },
  "112-14": {
   "status": "verified",
@@ -8220,7 +8672,7 @@
  "112-34": {
   "status": "partial",
   "formalStatus": "partial",
-  "explanation": "官方答案為 A，但現有證據不足以確認它錯誤。C 形根管以下顎第二大臼齒最常見，文獻所報發生率為 2%–44.5%；上顎第一、第二大臼齒、下顎第一大臼齒及下顎第一小臼齒也有病例報告。關鍵是方向不能顛倒：有下顎第二小臼齒的 C 形根管病例書目，不能據此證明 A 所寫的「上顎第二小臼齒」；但未見上顎第二小臼齒的記載，也不能直接證明它不可能出現。A 的這個子句仍未獲證實或否證。",
+  "explanation": "原卷選 A。題目的關鍵是上顎第二小臼齒可否出現 C 形根管。2025 年阿聯酋 CBCT 研究的表 2 將上、下顎分列，在 321 顆上顎第二小臼齒中確實辨認出 2 顆（0.6%）。這篇研究晚於考試。依今日資料，已不能用這個牙位來判定 A 錯誤。",
   "references": [
    {
     "book": "Ingle’s Endodontics",
@@ -8237,13 +8689,38 @@
     "page": "261",
     "role": "textbook",
     "chapter": "12 - Root Canal Anatomy"
+   },
+   {
+    "title": "Evaluation of the Root and Canal Morphology of Maxillary and Mandibular Premolars in an Emirati Sub-Population",
+    "book": "International Dental Journal",
+    "year": 2025,
+    "section": "方法 Fan 分類、表 1–2 及上顎第二小臼齒討論",
+    "support": "原著 CBCT 資料在 321 顆上顎第二小臼齒確認 2 顆（0.6%）C 形根管；表 2 明列是根管分類，方法要求融合、外部縱溝及至少一個橫切面屬 Fan C1、C2 或 C3，與下顎或第一小臼齒分列。影像攝於 2017–2018 年，研究發表於 2025 年，晚於民國 112 年原卷，不能倒推命題當年已有證據，但足以反駁今日將 A 的這個牙位判成不可能。",
+    "url": "https://doi.org/10.1016/j.identj.2025.02.001",
+    "doi": "10.1016/j.identj.2025.02.001",
+    "volume": "75",
+    "issue": "3",
+    "page": "1864–1873",
+    "role": "supplement",
+    "supplemental": true
+   },
+   {
+    "title": "牙根融合之上顎大臼齒及其根管系統",
+    "book": "牙髓病科學雜誌（Journal of Endodontic Science）",
+    "year": 2020,
+    "section": "2020;11(1)，印刷頁 16–18／單篇 PDF 第 3–5 頁，上顎大臼齒牙根融合和 C 形根管",
+    "support": "補到上顎第一與第二 molar 都有 C 形根管的文獻；回顧所列範圍分別為 0–1.1% 與 1.9–4.9%。全文所談為 molar，不能證明或反駁 A 所列上顎第二小臼齒。",
+    "url": "https://www.aeroc.org.tw/publications/magazine/2020061101/02.%E7%89%99%E6%A0%B9%E8%9E%8D%E5%90%88%E4%B9%8B%E4%B8%8A%E9%A1%8E%E5%A4%A7%E8%87%BC%E9%BD%92%E5%8F%8A%E5%85%B6%E6%A0%B9%E7%AE%A1%E7%B3%BB%E7%B5%B1.pdf",
+    "role": "society",
+    "supplemental": true
    }
-  ]
+  ],
+  "textbookSupport": "Ingle 7e p.37 與 Principles and Practice 6e p.261 有其他牙位的 C 形／根管型態記載。"
  },
  "112-35": {
   "status": "verified",
   "formalStatus": "verified",
-  "explanation": "De Deus 報告的根尖三分之一比例為 17%；題目中的 73.5% 出自 Vertucci 的研究，不能歸給 De Deus，因此 B 錯誤。",
+  "explanation": "選 B。De Deus 以全部受檢牙齒為分母，根尖三分之一、中段及冠側具分支的比例分別是 17.0%、8.8%、1.6%。73.5% 出自 Vertucci 對分支位置的另一種統計，不能套給 De Deus。Gutmann 另報上顎、下顎 molar 的根叉副管比例約 28.4% 和 27.4%，支持 D 所列牙位與數值。",
   "references": [
    {
     "book": "Endodontics: Principles and Practice",
@@ -8344,7 +8821,7 @@
  "112-39": {
   "status": "verified",
   "formalStatus": "verified",
-  "explanation": "選 A。Kim 與 Kratchman 的分類中，沒有牙周相通的大型根尖病變屬 C 類，可在不加骨移植或屏障膜的情況下癒合；伴隨獨立牙周囊袋的 D 類，以及與牙周相通或頰側骨完全缺損的類別，通常需要輔助再生處置。",
+  "explanation": "選 A。Kim 與 Kratchman 的 C 類是大型根尖周圍病變，未與牙周相通，沒有深牙周囊袋，通常可在未使用再生膜或移植材的情況下癒合。D 類合併獨立深牙周囊袋，E 類有牙髓－牙周通路，F 類失去整面頰側骨板；這三類涉及牙周支持組織，原綜論將再生技術列為可考慮的手術輔助。",
   "references": [
    {
     "book": "Cohen’s Pathways of the Pulp",
@@ -8426,6 +8903,16 @@
     "role": "review"
    },
    {
+    "book": "Ingle’s Endodontics",
+    "edition": "7",
+    "chapter": "Chapter 29: Regenerative Endodontics",
+    "section": "In-vitro Models：cell sources used in regenerative endodontic research",
+    "pdfPage": 965,
+    "page": "940",
+    "support": "教材明列 DPSC、SHED、SCAP 是牙髓再生研究使用的細胞來源，直接支持 A、B、C。這段並未比較全部細胞來源的使用頻率，也不能據此排除骨髓幹細胞在其他再生研究中的用途。",
+    "role": "textbook"
+   },
+   {
     "title": "再生醫學在牙髓治療之應用",
     "book": "牙髓病科學雜誌",
     "year": "2021",
@@ -8493,6 +8980,16 @@
     "role": "review"
    },
    {
+    "book": "Cohen’s Pathways of the Pulp",
+    "edition": "12",
+    "chapter": "2 Radiographic Interpretation",
+    "section": "AAE and AAOMR Joint Position Statement：Volume Size(s)/Field of View；Dose Considerations",
+    "pdfPage": 82,
+    "page": "69",
+    "support": "教材收錄的立場聲明說明較小體素提高空間解析度，應依臨床需求選擇最小合適照野；二維低劑量影像不足時才考慮 CBCT，並循 ALARA，支持 C 的解析度與照野方向、D 的臨床原則。體內外研究的樣本、裂紋及假影限制，和 C 所寫的儲存量，仍以陳等原文為準。",
+    "role": "textbook"
+   },
+   {
     "title": "錐狀射束電腦斷層影像於垂直牙根斷裂之根管治療牙齒的診斷應用：文獻回顧",
     "book": "牙髓病科學雜誌",
     "year": "2020",
@@ -8547,8 +9044,19 @@
     "page": "7",
     "section": "組織酸化、血管舒張及鈉離子通道",
     "role": "review"
+   },
+   {
+    "book": "Endodontics: Principles and Practice",
+    "edition": "6",
+    "chapter": "8 - Local Anesthesia",
+    "section": "Anesthesia Difficulties in Endodontics：Local tissues change because of inflammation",
+    "pdfPage": 159,
+    "page": "149",
+    "support": "教材說明發炎部位 pH 降低，會減少能穿過神經膜的游離鹼型局麻藥，支持 A。它也指出下齒槽神經阻斷注射位置遠離發炎牙時，局部酸化不足以解釋失敗。本頁未證明 B 所稱的局麻藥代謝加速。",
+    "role": "textbook"
    }
-  ]
+  ],
+  "textbookSupport": "教材說明發炎部位 pH 降低，會減少能穿過神經膜的游離鹼型局麻藥，支持 A。它也指出下齒槽神經阻斷注射位置遠離發炎牙時，局部酸化不足以解釋失敗。本頁未證明 B 所稱的局麻藥代謝加速。"
  },
  "112-45": {
   "status": "verified",
@@ -8587,7 +9095,7 @@
  "112-46": {
   "status": "partial",
   "formalStatus": "partial",
-  "explanation": "官方選 B、C。Ingle 說明，完整根管治療、封閉入口且根尖周發炎已消退後，可在約 10 天至 2 週恢復矯正。另有完成初步處置、暫封後可立即恢復移動的情境。B 把不同情境簡化成一律立即，且所列 Villa 2005 研究實際在測 nabumetone 對侵入性矯正移動時牙髓炎、吸收和疼痛的影響。C 所稱術後約一個月即可施力也無法從該書推出，因它只明確記載動物實驗在根尖手術後早期施力，六週觀察時癒合仍延遲，未建立統一臨床等待期。治療中若出現根管治療失敗徵象，可進行再治療控制感染，支持 D。",
+  "explanation": "官方選 B、C。Villa 2005 的研究評估 nabumetone 與矯正侵入力對牙髓、牙本質及牙根吸收的關係，未研究根尖發炎消退後立即施力。Ingle 在完成根管治療、封閉入口且根尖周發炎消退的情境下，列出約 10 天至兩週恢復矯正。Stefopoulos 等另有術後一個月恢復矯正的病例；牙髓病團隊原先建議等六個月評估，作者也明言一個月的安排並非其建議。該牙 5 年時無症狀、可使用，影像判為瘢痕性癒合；單一病例與早期施力的犬實驗均不能確立通用的術後等候期。",
   "references": [
    {
     "book": "Ingle’s Endodontics",
@@ -8629,6 +9137,16 @@
     "role": "supplement"
    },
    {
+    "title": "根尖病灶牙齒合併根管治療與矯正治療之治療考量",
+    "book": "牙髓病科學雜誌（Journal of Endodontic Science）",
+    "year": 2015,
+    "section": "2015;6(2)，印刷頁 49／單篇 PDF 第 6 頁，矯正施力時程與 Baranowskyj 犬實驗",
+    "support": "根尖手術後第 2 週施力者在第 6 週仍未見癒合，等第 8 週才施力者在第 12 週有約 2/3 見到癒合。建議按病灶癒合跡象決定施力時機，沒有支持 C 的通用術後約一個月。這是犬模型，不能訂出人體通用等待期。",
+    "url": "https://www.aeroc.org.tw/publications/magazine/2015120602/07-Treatment%20of%20root%20canal%20lesions%20combined%20with%20root%20canal%20therapy%20and%20correction%20therapy.pdf",
+    "role": "society",
+    "supplemental": true
+   },
+   {
     "title": "Pulp-dentine complex changes and root resorption during intrusive orthodontic tooth movement in patients prescribed nabumetone",
     "book": "Journal of Endodontics",
     "year": "2005",
@@ -8651,9 +9169,36 @@
     "url": "https://www.aeroc.org.tw/publications/magazine/2026021701/1.%E6%A0%B9%E7%AE%A1%E6%B2%BB%E7%99%82%E8%88%87%E7%9F%AF%E6%AD%A3%E6%B2%BB%E7%99%82%E9%96%93%E7%9A%84%E7%9B%B8%E4%BA%92%E9%97%9C%E4%BF%82-%E6%96%87%E7%8D%BB%E5%9B%9E%E9%A1%A7.pdf",
     "role": "society",
     "supplemental": true
+   },
+   {
+    "title": "Response of periapical tissues following root-end surgery and orthodontic tooth movement: A case report",
+    "book": "ENDO (London, England)",
+    "year": 2014,
+    "section": "書頁 209–210，Case report、Discussion 和 Figs. 3–5",
+    "support": "C 把病例經過當成臨床建議：其矯正醫師於術後一個月恢復矯正，牙髓病團隊原先請患者等六個月，事後並明言沒有安排或建議一個月恢復。",
+    "url": "https://www.researchgate.net/publication/282424952_Response_of_periapical_tissues_following_root-end_surgery_and_orthodontic_tooth_movement_A_case_report",
+    "volume": "8",
+    "issue": "3",
+    "page": "207–211",
+    "role": "supplement",
+    "supplemental": true
+   },
+   {
+    "title": "A histologic investigation of tissue response to an orthodontic intrusive force on a dog maxillary incisor with endodontic treatment and root resection",
+    "book": "American Journal of Orthodontics",
+    "year": 1969,
+    "section": "原始動物研究摘要的書目",
+    "support": "核對 Ingle 手術段落所引用的是犬上顎門齒根切除與侵入力研究；Ingle 描述六週標本癒合延遲。此來源不能建立人體一個月等候期。",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/5260052/",
+    "pmid": "5260052",
+    "volume": "56",
+    "issue": "6",
+    "page": "623–624",
+    "role": "supplement",
+    "supplemental": true
    }
   ],
-  "textbookSupport": "Ingle 7e 書頁 1190、1194、1200，區分既有根管治療、根尖手術後與 Villa 等 2005 的研究。"
+  "textbookSupport": "Ingle 7e 書頁 1190、1194、1200（PDF 1215、1219、1225）：Villa 研究連於術後短期 NSAID 文字；根尖周發炎解除且完成根充封閉後的另一句時間建議為約 10 天至兩週。手術段落另引用犬實驗的六週組織學判讀。"
  },
  "112-47": {
   "status": "verified",
@@ -8717,7 +9262,7 @@
  "112-49": {
   "status": "verified",
   "formalStatus": "verified",
-  "explanation": "牙本質小管液的成分類似細胞外液。根據 Garberoglio 與 Brännström 的觀察換算，小管占牙本質面積的比例在牙釉牙本質交界處約為 1%，至髓腔側增至約 45%；牙本質膠原則以第一型為主。",
+  "explanation": "選 C、D。Garberoglio 與 Brännström 的原研究以電子顯微鏡量測不同深度的牙本質小管密度及直徑。Ingle 根據量測換算，小管截面占牙本質面積的比例由牙釉牙本質交界約 1%，增加至近髓側約 45%，這兩個百分比是教材換算。牙本質膠原主要為第一型。",
   "references": [
    {
     "book": "Ingle’s Endodontics",
@@ -8790,7 +9335,7 @@
  "113-02": {
   "status": "partial",
   "formalStatus": "partial",
-  "explanation": "官方選 D，對應的是「SIBLING 基質蛋白」與「明膠酶」的分類。DSPP 和 DMP-1 參與牙本質礦化相關的基質調控。MEPE 衍生的磷酸化 ASARM 胜肽在實驗模型抑制成牙本質細胞分化及基質礦化，補足 C 的機制。另有原始研究證明 MMP-2 能切割 DMP1，其產物可影響成牙本質細胞分化和修復性牙本質形成。因此 D 可當成不同蛋白類別來理解，但題幹的「與礦物質化無關」過於絕對。",
+  "explanation": "官答 D 對應「何者不是 SIBLING 牙本質基質蛋白」時成立：DSPP、DMP1、MEPE 都屬此類，MMP-2 是蛋白酶。但指定二版把 MMP-2 列在與成牙本質及礦化附近基質重塑有關的酶群中，另指出它在牙尖形態形成後於成牙本質細胞增加，能分解第四型膠原。原題寫「與礦物質化無關」過於絕對。",
   "references": [
    {
     "book": "Ingle’s Endodontics",
@@ -8832,8 +9377,52 @@
     "pmid": "19908197",
     "supplemental": true,
     "role": "supplement"
+   },
+   {
+    "title": "牙齒幹細胞於牙本質再生的應用",
+    "book": "牙髓病科學雜誌（Journal of Endodontic Science）",
+    "year": 2011,
+    "section": "2011;2(1)，印刷頁 15／單篇 PDF 第 3 頁，牙齒來源間質幹細胞與礦化",
+    "support": "牙齒來源幹細胞能表現與礦化有關的 DSP、MEPE 等標誌，補強 C 與礦化的聯結。本文沒有用 MMP-2 組比較，不能證明 D 的「無關」。",
+    "url": "https://www.aeroc.org.tw/publications/magazine/2011080201/Application%20of%20Dental-tissue-derived%20Mesenchymal%20Stem%20Cells%20for%20Dentin%20Regeneration.pdf",
+    "role": "society",
+    "supplemental": true
+   },
+   {
+    "book": "Seltzer and Bender’s Dental Pulp",
+    "edition": "2",
+    "year": 2012,
+    "chapter": "1 Development of the Pulpodentin Complex",
+    "section": "Dentin Matrix Proteins and the Biomineralization of Dentin：SIBLING family",
+    "page": "18",
+    "support": "直接把 DSPP、DMP1、MEPE 列為 SIBLING，並描述其參與膠原纖維礦化或晶體生長。",
+    "url": "https://api.pageplace.de/preview/DT0400.9780867158717_A38511801/preview-9780867158717_A38511801.pdf#page=29",
+    "role": "textbook"
+   },
+   {
+    "book": "Seltzer and Bender’s Dental Pulp",
+    "edition": "2",
+    "year": 2012,
+    "chapter": "1 Development of the Pulpodentin Complex",
+    "section": "Role of the extracellular matrix in tooth morphogenesis and cytodifferentiation",
+    "page": "15",
+    "support": "MMP-2 亦稱 gelatinase A，可分解第四型膠原；於牙尖形態形成後不久，在 odontoblast 的表現上升，參與基底膜降解。",
+    "url": "https://api.pageplace.de/preview/DT0400.9780867158717_A38511801/preview-9780867158717_A38511801.pdf#page=26",
+    "role": "textbook"
+   },
+   {
+    "book": "Seltzer and Bender’s Dental Pulp",
+    "edition": "2",
+    "year": 2012,
+    "chapter": "2 Formation and Repair of Dentin in the Adult",
+    "section": "Odontoblasts and Dentinogenesis：matrix remodeling near the mineralization front",
+    "page": "30",
+    "support": "本段列舉 MMP-2、MMP-9、MMP-20 與成牙本質有關，並討論此酶群在礦化啟動、mantle dentin 礦化與 DSPP 加工中的可能作用。",
+    "url": "https://api.pageplace.de/preview/DT0400.9780867158717_A38511801/preview-9780867158717_A38511801.pdf#page=41",
+    "role": "textbook"
    }
-  ]
+  ],
+  "textbookSupport": "紙頁 18：直接把 DSPP、DMP1、MEPE 列為 SIBLING，並描述其參與膠原纖維礦化或晶體生長。 紙頁 15：MMP-2 亦稱 gelatinase A，可分解第四型膠原；於牙尖形態形成後不久，在 odontoblast 的表現上升，參與基底膜降解。 紙頁 30：本段列舉 MMP-2、MMP-9、MMP-20 與成牙本質有關，並討論此酶群在礦化啟動、mantle dentin 礦化與 DSPP 加工中的可能作用。"
  },
  "113-03": {
   "status": "verified",
@@ -8965,7 +9554,7 @@
  "113-08": {
   "status": "partial",
   "formalStatus": "partial",
-  "explanation": "C 可由原始資料指出錯誤。Zhang 等在 187 顆上顎第二 molar 的 micro-CT 樣本中辨認 79 顆融合牙根，最常見的一型是近頰根與遠頰根融合（24/79，30.38%）；遠頰根與腭根融合為 8/79（10.13%）。這些是牙根融合型態的數量，與文中根管彼此匯合的數量不同。Ingle 亦顯示融合率會隨研究族群而變動。B、D 所問各牙位雙根管的型態排序仍須區分 Weine 和 Vertucci 的型別編號，尤其 D 未獲完整核實。",
+  "explanation": "原卷選 C。Zhang 等的 79 顆牙根融合樣本中，近頰根與遠頰根融合有 24 顆，遠頰根與腭根融合僅 8 顆。B 的雙根管在 Weine 早期樣本較常由二合一，後來臺灣樣本則觀察到兩管各自到達出口者較多。智利的下顎第一小臼齒研究支持 D 所述的一分為二，讀表時要依根管走向對照 Weine 和 Vertucci 兩套編號。",
   "references": [
    {
     "book": "Ingle’s Endodontics",
@@ -8987,8 +9576,75 @@
     "pmid": "24862720",
     "supplemental": true,
     "role": "supplement"
+   },
+   {
+    "title": "Dental anomaly: dens evaginatus (talon cusp)",
+    "book": "Brazilian Dental Journal",
+    "year": 2001,
+    "section": "臨床病例及圖",
+    "support": "原始病例就是上顎正中門齒的 dens evaginatus，直接支持 A。",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/11445915/",
+    "pmid": "11445915",
+    "volume": "12",
+    "issue": "2",
+    "page": "132–134",
+    "role": "supplement",
+    "supplemental": true
+   },
+   {
+    "title": "Canal configuration in the mesiobuccal root of the maxillary first molar and its endodontic significance",
+    "book": "Oral Surgery, Oral Medicine, Oral Pathology",
+    "year": 1969,
+    "section": "p.421 表 I",
+    "support": "Weine 原研究 208 根中，Type II（2→1）78 根，Type III（2→2）29 根；條件限定有兩管時，原始樣本 78/107 支持 B。",
+    "url": "https://doi.org/10.1016/0030-4220(69)90237-0",
+    "doi": "10.1016/0030-4220(69)90237-0",
+    "volume": "28",
+    "issue": "3",
+    "page": "419–425",
+    "role": "supplement",
+    "supplemental": true
+   },
+   {
+    "title": "Evaluation of the root and canal systems of maxillary molars in Taiwanese patients: A cone beam computed tomography study",
+    "book": "Biomedical Journal",
+    "year": 2017,
+    "section": "Results：Root canal configuration of MB root analyses",
+    "support": "台灣隊列上顎第一 molar 有 MB2 的 107 根中，Vertucci II 15、IV 75、V 17。Vertucci IV 是 2→2，對應 Weine III；顯示 B 並非跨族群、方法的共同排序。",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6136279/",
+    "volume": "40",
+    "issue": "4",
+    "page": "232–238",
+    "role": "supplement",
+    "supplemental": true
+   },
+   {
+    "title": "Micro-tomographic characterization of the root and canal system morphology of mandibular first premolars in a Chilean population",
+    "book": "Scientific Reports",
+    "year": 2020,
+    "section": "表 2 及 Root canal system morphology",
+    "support": "智利 micro-CT 下顎第一小臼齒，最常見的分岔為 Vertucci V（由一管分為兩管，24.19%），即 Weine IV，提供 D 的實證範圍。全牙群最常見仍為單管 Type I；不要把 Vertucci IV 編號當成 Weine IV。",
+    "url": "https://doi.org/10.1038/s41598-020-80046-1",
+    "doi": "10.1038/s41598-020-80046-1",
+    "role": "supplement",
+    "supplemental": true
+   },
+   {
+    "title": "Root and root canal morphology in maxillary second molar with fused root from a native Chinese population",
+    "book": "Journal of Endodontics",
+    "year": 2014,
+    "section": "結果、融合牙根分布",
+    "support": "融合上顎第二 molar 的 79 例中，近頰＋遠頰 24/79，遠頰＋腭 8/79，直接反駁 C 將 DB＋P 說成最常見。",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/24862720/",
+    "pmid": "24862720",
+    "volume": "40",
+    "issue": "6",
+    "page": "871–877",
+    "role": "supplement",
+    "supplemental": true
    }
-  ]
+  ],
+  "textbookSupport": "Ingle 7e PDF 46／印刷 p.21 整理上顎第二 molar 融合型態的族群差異。B 以 Weine 原始樣本成立，C 是原卷意圖，但 B 並非所有現代研究的固定結果。"
  },
  "113-09": {
   "status": "verified",
@@ -9609,6 +10265,26 @@
     "role": "review"
    },
    {
+    "title": "應用止血明膠綿在左上正中門齒根尖囊腫單側骨缺損牙周再生術：病例報告",
+    "book": "牙髓病科學雜誌（Journal of Endodontic Science）",
+    "year": 2018,
+    "section": "2018;9(1)，印刷頁 78／單篇 PDF 第 5 頁，討論、Pecora 等穿通性骨缺損研究",
+    "support": "回顧的 20 個病例均為直徑 >10 mm 且頰腭骨板穿通，使用膜的癒合較快。Pecora 原研究（DOI 10.1111/j.1365-2591.1995.tb00155.x）使用不可吸收 e-PTFE；綜論省略材質，不能以這項比較完整支持 C 的「可吸收膜＋骨癒合速度和品質」。",
+    "url": "https://www.aeroc.org.tw/publications/magazine/2018060901/09.pdf",
+    "role": "society",
+    "supplemental": true
+   },
+   {
+    "title": "應用可吸收性止血明膠棉於引導組織再生術重建根尖手術後骨缺損-病例報告",
+    "book": "牙髓病科學雜誌（Journal of Endodontic Science）",
+    "year": 2022,
+    "section": "2022;13(2)，印刷頁 75／單篇 PDF 第 2 頁，手術適應症與缺損類型",
+    "support": "大型病灶另外合併深牙周囊袋、牙周牙髓相通或頰側骨板大範圍缺損時，文獻才特別考量引導再生；不能套作一般根尖手術的常規。",
+    "url": "https://www.aeroc.org.tw/publications/magazine/2022081302/07.%E6%87%89%E7%94%A8%E5%8F%AF%E5%90%B8%E6%94%B6%E6%80%A7%E6%AD%A2%E8%A1%80%E6%98%8E%E8%86%A0%E6%A3%89%E6%96%BC%E5%BC%95%E5%B0%8E%E7%B5%84%E7%B9%94%E5%86%8D%E7%94%9F%E8%A1%93%E9%87%8D%E5%BB%BA%E6%A0%B9%E5%B0%96%E6%89%8B%E8%A1%93%E5%BE%8C%E9%AA%A8%E7%BC%BA%E6%90%8D-%E7%97%85%E4%BE%8B%E5%A0%B1%E5%91%8A.pdf",
+    "role": "society",
+    "supplemental": true
+   },
+   {
     "title": "大臼齒根尖手術之預後因子-回溯性研究",
     "book": "牙髓病科學雜誌（Journal of Endodontic Science）",
     "year": 2025,
@@ -9884,7 +10560,7 @@
  "113-40": {
   "status": "partial",
   "formalStatus": "partial",
-  "explanation": "官方選 C，資料支持深窩洞修磨產熱可能傷害造牙本質細胞；當窩洞底距牙髓小於 0.5 mm 時，也曾觀察到局部凝固性壞死。但不能據此證明「造牙本質細胞死亡是後續牙髓壞死的主因」：熱的影響與距離、冷卻及其他刺激有關。A 的「小於 0.6 mm 即直接傷害」門檻未獲證實；D 把方向寫反，強風吹乾使牙本質液向外流。B 的「14 天內停止」亦未獲證實；另一項研究所見的第 14 天基質沉積，不等於深窩洞修磨後反應性牙本質停止生成。尚缺直接支持 C 所稱「主因」的證據。",
+  "explanation": "官答 C 的「後續牙髓壞死主因」仍無直接依據。指定二版報告剩餘牙本質厚度低於 0.25 mm 時，造牙本質細胞死亡增加；作者把它解釋為備洞造成不可逆局部細胞傷害的可能結果，沒有把產熱列為導致整體牙髓壞死的主要原因。這組比較也沒有確立 A 的 0.6 mm 分界、B 的 14 天停產或 D 的液流方向。",
   "references": [
    {
     "book": "Cohen’s Pathways of the Pulp",
@@ -9909,8 +10585,31 @@
     "page": "912",
     "role": "textbook",
     "chapter": "Chapter 28: Management of Teeth with Immature Apices"
+   },
+   {
+    "book": "Seltzer and Bender’s Dental Pulp",
+    "edition": "2",
+    "year": 2012,
+    "chapter": "2 Formation and Repair of Dentin in the Adult",
+    "section": "Factors influencing reactionary dentinogenesis：remaining dentin thickness and odontoblast survival",
+    "page": "37",
+    "support": "<0.25 mm 時的分泌及造牙本質細胞存活下降是局部組織學發現；不能推出 A 的 0.6 mm 門檻或 C 所稱主要因果。",
+    "url": "https://api.pageplace.de/preview/DT0400.9780867158717_A38511801/preview-9780867158717_A38511801.pdf#page=48",
+    "role": "textbook"
+   },
+   {
+    "book": "Seltzer and Bender’s Dental Pulp",
+    "edition": "2",
+    "year": 2012,
+    "chapter": "2 Formation and Repair of Dentin in the Adult",
+    "section": "Tertiary Dentinogenesis：cell survival and cavity-treatment signals",
+    "page": "38",
+    "support": "較淺窩洞即使切到造牙本質細胞突起，約 85% 以上仍存活並分泌；課文並列材料、酸蝕與基質結合生長因子等影響因素。",
+    "url": "https://api.pageplace.de/preview/DT0400.9780867158717_A38511801/preview-9780867158717_A38511801.pdf#page=49",
+    "role": "textbook"
    }
-  ]
+  ],
+  "textbookSupport": "紙頁 37：<0.25 mm 時的分泌及造牙本質細胞存活下降是局部組織學發現；不能推出 A 的 0.6 mm 門檻或 C 所稱主要因果。 紙頁 38：較淺窩洞即使切到造牙本質細胞突起，約 85% 以上仍存活並分泌；課文並列材料、酸蝕與基質結合生長因子等影響因素。"
  },
  "113-41": {
   "status": "verified",
@@ -9929,9 +10628,9 @@
   ]
  },
  "113-42": {
-  "status": "partial",
+  "status": "verified",
   "formalStatus": "partial",
-  "explanation": "選 A、B。Goga 等人的 Table 1 明列，真性牙髓石由牙本質組成，周圍有成牙本質細胞，Cohen 也描述對應的分化細胞及牙本質小管。假性牙髓石由退化的牙髓細胞礦化形成。游離型完全在軟組織內，與髓腔壁分離；附連型接在壁上，完全被牙本質包住是包埋型的表現，因此 C、D 錯。",
+  "explanation": "選 A、B。學會期刊第 38 頁與 Goga 等的術語表都描述，真性牙髓石由牙本質組成，外有造牙本質細胞。假性牙髓石可由退化牙髓細胞礦化形成。依位置分類，游離型由軟組織包覆、與髓腔壁分離；附連型接在壁上；被牙本質完全包覆屬包埋型。所以 C 把游離型和附連型混在一起，D 把附連型和包埋型混在一起。",
   "references": [
    {
     "book": "Cohen’s Pathways of the Pulp",
@@ -9941,8 +10640,33 @@
     "pdfPage": 559,
     "page": "546",
     "role": "textbook"
+   },
+   {
+    "title": "利用錐狀射束電腦斷層掃描調查台灣人口髓石之盛行率初探",
+    "book": "牙髓病科學雜誌（Journal of Endodontic Science）",
+    "year": 2016,
+    "section": "2016;7(1)，印刷頁 38／單篇 PDF 第 2 頁，牙髓石結構分類",
+    "support": "真性由牙本質構成且外層排列牙本質母細胞；假性為退化牙髓細胞礦化。與 Cohen 的位置分類合讀，可判 A、B 正確，排除把稍微相連稱為游離型的 C，也排除把完全包埋稱為附連型的 D。",
+    "url": "https://www.aeroc.org.tw/publications/magazine/2016060701/The%20prevalence%20of%20the%20use%20of%20cone%20beam%20computed%20tomography%20survey%20of%20Taiwan's%20population%20pulp%20stone.pdf",
+    "role": "society",
+    "supplemental": true
+   },
+   {
+    "book": "International Endodontic Journal",
+    "title": "Pulp stones: a review",
+    "year": 2008,
+    "volume": 41,
+    "issue": 6,
+    "page": "457–468",
+    "section": "Types and formation of pulp stones；Table 1",
+    "doi": "10.1111/j.1365-2591.2008.01374.x",
+    "pmid": "18422587",
+    "support": "Table 1 同時定義 true、false、free、adherent 與 embedded，逐項對照 A–D。",
+    "role": "supplement",
+    "supplemental": true
    }
-  ]
+  ],
+  "textbookSupport": "Cohen 12e p.546 討論牙髓鈣化分類；游離型與髓腔壁分開，附連型接到牙本質壁，完全被牙本質包住屬包埋型。"
  },
  "113-43": {
   "status": "verified",
@@ -9972,7 +10696,7 @@
  "113-44": {
   "status": "partial",
   "formalStatus": "partial",
-  "explanation": "官方答案 B、C、D 有題目情境下的直接文字依據：牙本質受外在刺激後，牙髓神經釋放 VIP、CGRP、SP；CGRP 促進血管擴張，SP 促進蛋白質滲出，血管通透性與組織壓力可上升。A 的 NKX 不在所列名單中，不能與 NKA 或 NKY 混同。但另一本教材將 VIP 歸為抑制發炎反應的神經胜肽，因此 B 是否可稱為「促炎性」有來源衝突，官方複選答案只能部分確認。本題沒有數值界限。",
+  "explanation": "官方答案 B、C、D 有題目情境下的直接文字依據：牙本質受外在刺激後，牙髓神經釋放 VIP、CGRP、SP；CGRP 促進血管擴張，SP 促進蛋白質滲出，血管通透性與組織壓力可上升。A 的 NKX 不在所列名單中，不能與 NKA 或 NKY 混同。但另一本教材將 VIP 歸為抑制發炎反應的神經胜肽，因此 B 是否可稱為「促炎性」有來源衝突，官方複選答案只能部分確認。",
   "references": [
    {
     "book": "Cohen’s Pathways of the Pulp",
@@ -10442,8 +11166,19 @@
     "pdfPage": 94,
     "supplemental": true,
     "role": "supplement"
+   },
+   {
+    "title": "造牙本質細胞與牙髓",
+    "book": "牙髓病科學雜誌（Journal of Endodontic Science）",
+    "year": 2013,
+    "section": "2013;4(2)，印刷頁 8／單篇 PDF 第 5 頁，流體動力理論",
+    "support": "冷熱、風吹或探針刺激會令小管內液體快速移動，使造牙本質細胞下方神經末梢變形而引起神經衝動。可反駁 A、B，支持 D 的神經端機轉；文中未明示三種構造都直接承受剪力。",
+    "url": "https://www.aeroc.org.tw/publications/magazine/2013120402/Functions%20of%20the%20Odontoblasts.pdf",
+    "role": "society",
+    "supplemental": true
    }
-  ]
+  ],
+  "textbookSupport": "Ingle 7e pp.203、207 支持流體移動刺激牙髓神經與相關發炎機轉。"
  },
  "114-11": {
   "status": "verified",
@@ -11045,7 +11780,7 @@
  "114-34": {
   "status": "partial",
   "formalStatus": "partial",
-  "explanation": "依指定的 Cohen 第十二版，官方答案 A 確實錯誤：術後完全癒合的合併估計在 24 個月為 76%，48 個月是 74%。B 的 1.5（放大設備）與 1.6（冠部填補品質）都能在本章找到，但教材同時另列牙周狀態的風險比為 2.1，無法把前兩項一概稱為最高。C 和 D 的 92.1、39.1 個月各對應首次手術和再次手術，原文稱為中位存活時間（median），原卷兩項都寫成平均值。因此這道單選題的其餘措辭也有問題。",
+  "explanation": "官方選 A。題目指定的 Cohen 第十二版第 694 頁列出術後完全癒合的合併估計為 24 個月 76%（95% CI 67–84%）、48 個月 74%（52–95%）。Ng 與 Gulabivala 後續納入截至 2021 年的研究後，點估計為 24 個月 75%、48 個月 76%，兩個信賴區間重疊。A 的數字可出現在更新研究，與指定版本不同。B 所列 1.5、1.6 有出處，但教材另列牙周狀態 2.1，「最高」不確切。C、D 的 92.1、39.1 個月是中位存活時間，原卷寫為平均值。",
   "references": [
    {
     "book": "Cohen’s Pathways of the Pulp",
@@ -11104,9 +11839,20 @@
     "url": "https://www.aeroc.org.tw/publications/magazine/2025081602/2.%E5%A4%A7%E8%87%BC%E9%BD%92%E6%A0%B9%E5%B0%96%E6%89%8B%E8%A1%93%E4%B9%8B%E9%A0%90%E5%BE%8C%E5%9B%A0%E5%AD%90-%E5%9B%9E%E6%BA%AF%E6%80%A7%E7%A0%94%E7%A9%B6.pdf",
     "role": "supplement",
     "supplemental": true
+   },
+   {
+    "title": "Factors that influence the outcomes of surgical endodontic treatment",
+    "book": "International Endodontic Journal",
+    "year": 2023,
+    "section": "56(Suppl 2):116–139；Outcomes related to duration of follow-up、Fig. 1",
+    "support": "後續更新分析至 2021 年：24 月 75%（95% CI 65–83%），48 月 76%（55–93%）。說明 A 的數字在後續分析中確實出現，但非指定第 12 版的點估計。",
+    "url": "https://doi.org/10.1111/iej.13896",
+    "doi": "10.1111/iej.13896",
+    "role": "supplement",
+    "supplemental": true
    }
   ],
-  "textbookSupport": "Cohen 12e 書頁 694–695、699：須區分完全癒合時點、治療成功、時間到拔除和不同因素的估計值。"
+  "textbookSupport": "Cohen 12e 書頁 694（PDF 707）列 24 月 76%（95% CI 67–84%）、48 月 74%（52–95%）。書頁 695、699 列放大設備 1.5、冠部復形品質 1.6 與牙周狀態 2.1；書頁 699 的 92.1、39.1 個月為中位數。"
  },
  "114-35": {
   "status": "verified",
@@ -11350,37 +12096,19 @@
   ]
  },
  "114-43": {
-  "status": "partial",
-  "formalStatus": "partial",
-  "explanation": "牙齒發育時，上皮與間質之間的訊號會影響牙胚形態。所給文字明確涉及轉錄因子 Lef1、Pax9 與 Cbfa1。",
+  "status": "verified",
+  "formalStatus": "verified",
+  "explanation": "A、B、C、D 都應選。第 2 版圖 1-11 將牙胚的上皮與間質分列。圖中藍色的凝聚牙間質與牙乳頭都列出 Lef1、Pax9、Cbfa1、Barx1，四者都是參與牙齒發育訊號交互作用的轉錄因子。",
   "references": [
    {
     "book": "Seltzer and Bender’s Dental Pulp",
-    "edition": "2002",
-    "chapter": "Ch. 2 Development of the Pulpodentin Complex",
-    "pdfPage": 35,
-    "page": "25",
-    "section": "Fig. 2-11 Epithelial–Mesenchymal Signaling Interactions",
-    "role": "supplement",
-    "supplemental": true
-   },
-   {
-    "book": "Seltzer and Bender’s Dental Pulp",
-    "edition": "2002",
-    "chapter": "Ch. 2 Development of the Pulpodentin Complex",
-    "pdfPage": 36,
-    "page": "26",
-    "section": "Lef-1, Pax9 and Cbfa1",
-    "role": "supplement",
-    "supplemental": true
-   },
-   {
-    "book": "Ingle’s Endodontics",
-    "edition": "7",
-    "chapter": "Chapter 2: Structure and Function of the Pulp–Dentin Complex",
-    "pdfPage": 85,
-    "page": "60",
-    "section": "Fig. 2-1 Tooth Development",
+    "edition": "2",
+    "year": 2012,
+    "chapter": "1 Development of the Pulpodentin Complex",
+    "section": "Fig. 1-11 · Epithelial–mesenchymal signaling interactions",
+    "page": "10",
+    "support": "圖中凝聚牙間質與牙乳頭的藍色方框均列出四個選項。",
+    "url": "https://api.pageplace.de/preview/DT0400.9780867158717_A38511801/preview-9780867158717_A38511801.pdf#page=21",
     "role": "textbook"
    }
   ]
@@ -11659,33 +12387,29 @@
  "115-03": {
   "status": "partial",
   "formalStatus": "partial",
-  "explanation": "官方答案 D 有分類上的理由：Msx1 是細胞內的轉錄因子；FGF、BMP 是生長因子，負責訊號傳遞。然而，「參與上皮－間葉訊號交互作用」若照字面理解，也包含調控訊號反應的轉錄因子，不能據此排除 Msx1。FGF-4 由琺瑯結表現，影響下方牙乳頭間葉的 Msx1 表現；現有資料未確認 FGF-2 在此交互作用中的角色。因此尚不足以確立 D 是唯一正解。",
+  "explanation": "官方選 D。FGF-2、FGF-4 和 BMP 是牙胚上皮與間葉之間傳遞訊息的生長因子。Msx1 是細胞內的轉錄因子，會回應 FGF 或 BMP 訊號，參與牙胚發育。若題意問的是「哪個不是分泌型訊號蛋白」，可選 D。但原題問哪個蛋白「不參與」交互作用，依指定教材，這個條件無法排除 Msx1。",
   "references": [
    {
-    "book": "Cohen’s Pathways of the Pulp",
-    "edition": "12",
-    "pdfPage": 495,
-    "page": "482",
-    "role": "textbook",
-    "chapter": "12 Regenerative Endodontics"
+    "book": "Seltzer and Bender’s Dental Pulp",
+    "edition": "2",
+    "year": 2012,
+    "chapter": "1 Development of the Pulpodentin Complex",
+    "section": "Fig. 1-11 · Signaling Interactions",
+    "page": "10",
+    "support": "正文區分生長因子與轉錄因子，也把 Msx1 列入上皮與間質的相互調控。",
+    "url": "https://api.pageplace.de/preview/DT0400.9780867158717_A38511801/preview-9780867158717_A38511801.pdf#page=21",
+    "role": "textbook"
    },
    {
     "book": "Seltzer and Bender’s Dental Pulp",
-    "edition": "2002",
-    "chapter": "Development of the Pulpodentin Complex",
-    "page": "25",
-    "pdfPage": 35,
-    "supplemental": true,
-    "role": "supplement"
-   },
-   {
-    "book": "Seltzer and Bender’s Dental Pulp",
-    "edition": "2002",
-    "chapter": "Development of the Pulpodentin Complex",
-    "page": "30",
-    "pdfPage": 40,
-    "supplemental": true,
-    "role": "supplement"
+    "edition": "2",
+    "year": 2012,
+    "chapter": "1 Development of the Pulpodentin Complex",
+    "section": "Growth factors and transcription factors",
+    "page": "11",
+    "support": "本頁明列牙上皮的 FGF-2、FGF-4 可誘導下方間葉表現 Msx1，並列出 BMP-2、BMP-4 的相關作用。",
+    "url": "https://api.pageplace.de/preview/DT0400.9780867158717_A38511801/preview-9780867158717_A38511801.pdf#page=22",
+    "role": "textbook"
    }
   ]
  },
@@ -11856,9 +12580,9 @@
   "textbookSupport": "Ingle 7e 書頁 32–33 引 Slowey 區隔兩條近心根管在髓室底的走向；Cohen 12e 書頁 940 提供根叉副根管比例。"
  },
  "115-08": {
-  "status": "partial",
+  "status": "verified",
   "formalStatus": "partial",
-  "explanation": "Morfis 等 1994 年原研究表 I 比較的是多於一個主根尖孔：下顎小臼齒約 23%，低於上顎小臼齒（48.3%）、上顎第一大臼齒近心根（41.7%）及下顎第一大臼齒近心根（50%），所以選 B。主根尖孔與副根尖孔是原研究分開統計的兩個項目；下顎小臼齒的副根尖孔反而常見，不可把兩欄混用。",
+  "explanation": "選 B。Morfis 等原文第 173 頁 Table I 的「超過一個主根尖孔」欄，對應 A–D 分別為 48.3%（上顎第二小臼齒）、22.6%（下顎第一與第二小臼齒合組）、41.7%（上顎第一 molar 近頰根）及 50%（下顎第一 molar 近心根）。作者把直徑大於 100 μm 的開口歸為主孔，較小的副孔另計。答題應比較同一欄的四組。",
   "references": [
    {
     "book": "Endodontics: Principles and Practice",
@@ -11873,18 +12597,19 @@
     "title": "Study of the apices of human permanent teeth with the use of a scanning electron microscope",
     "book": "Oral Surgery, Oral Medicine, Oral Pathology",
     "year": "1994",
-    "section": "SEM results",
-    "support": "Morfis 等以 SEM 檢查各牙位主根尖孔數量和大小。摘要說上顎 molar 腭根和下顎 molar 遠心根未見多個主孔，但這兩組都不在題目的四選項；不能只靠摘要排定最低為下顎小臼齒。",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/8139836/",
+    "section": "刊頁 173，Methods、Fig. 1、Table I",
+    "support": "Table I 的 A–D 依序為 48.3%、22.6%、41.7%、50%。直徑 >100 μm 計為主根尖孔，較小副孔分開統計。",
+    "doi": "10.1016/0030-4220(94)90281-X",
     "pmid": "8139836",
-    "volume": "77",
-    "issue": "2",
+    "volume": 77,
+    "issue": 2,
     "page": "172–176",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/8139836/",
     "role": "named",
     "supplemental": true
    }
   ],
-  "textbookSupport": "Principles 6e p.234 轉述 Morfis 等：上顎 molar MB 根最高。摘要沒有逐列四個選項的多主根尖孔比例；牙位「上顎小臼齒」須按原研究實際樣本為第二小臼齒解讀。"
+  "textbookSupport": "Principles 6e 書頁 234（PDF 245），Apical Anatomy，提及 Morfis 的 SEM 研究；此題四組的比較應以原文 Table I 為準。"
  },
  "115-09": {
   "status": "partial",
@@ -12156,8 +12881,19 @@
     "page": "91",
     "role": "textbook",
     "chapter": "Chapter 3: Microbial and Nonmicrobial Etiologies of Endodontic Diseases"
+   },
+   {
+    "title": "牙根尖周圍放線菌病：二個病例報告",
+    "book": "牙髓病科學雜誌（Journal of Endodontic Science）",
+    "year": 2019,
+    "section": "2019;10(2)，印刷頁 41–44／單篇 PDF 第 1–4 頁，摘要、病例二與討論",
+    "support": "兩個經組織病理診斷的根尖放線菌病病例中，一例經手術改善；另一例接受非手術性處置後五年影像改善且無症狀。討論亦列 A. israelii 與 P. propionicum 為相關菌種。這可校正 B 的絕對手術措辭；從竇管取樣確診的病例無法單獨證實兩菌皆形成能獨立維持的生物膜。",
+    "url": "https://www.aeroc.org.tw/publications/magazine/2019121002/04.%E7%89%99%E6%A0%B9%E5%B0%96%E5%91%A8%E5%9C%8D%E6%94%BE%E7%B7%9A%E8%8F%8C%E7%97%85-%E4%BA%8C%E5%80%8B%E7%97%85%E4%BE%8B%E5%A0%B1%E5%91%8A.pdf",
+    "role": "society",
+    "supplemental": true
    }
-  ]
+  ],
+  "textbookSupport": "Principles and Practice 6e p.16 與 Cohen 12e pp.608–609 支持頑固根尖外感染有時需外科移除。"
  },
  "115-19": {
   "status": "verified",
@@ -12201,9 +12937,9 @@
   ]
  },
  "115-20": {
-  "status": "partial",
+  "status": "verified",
   "formalStatus": "partial",
-  "explanation": "官方選 A（術前 30 分鐘）。Cohen 第十二版第 182 頁的 Pretreatment 小節明列，可於處置前 30 分鐘給予 NSAID 以降低術後疼痛。題幹點名的 Jackson、Moore 與 Hargreaves 1989 年綜論也討論預防性術前用藥，但其公開摘要未列給藥間隔。因此 30 分鐘可直接從指定教材核實，仍無法確認為該篇原文的確切措辭。",
+  "explanation": "選 A（術前 30 分鐘）。Cohen 第十二版第 182 頁明列處置前 30 分鐘可給予 NSAID。Bernhardt 等 2001 年研究第 21 頁也明確把小型牙科手術前 30 分鐘服用 ibuprofen 的建議歸給 Jackson 等人的 1989 年綜論。Jackson 的公開摘要未列時間細節；Bernhardt 自己的矯正分牙試驗採術前 60 分鐘，與他轉引的牙科手術建議是不同情境。",
   "references": [
    {
     "book": "Ingle’s Endodontics",
@@ -12225,15 +12961,30 @@
     "title": "Preoperative nonsteroidal anti-inflammatory medication for the prevention of postoperative dental pain",
     "book": "Journal of the American Dental Association",
     "year": "1989",
-    "section": "119:641–647，Prophylactic analgesia",
-    "support": "Jackson、Moore 與 Hargreaves 綜述術前預防性 NSAID 止痛，而非單一臨床隨機試驗；公開摘要未列精確時間。30 分鐘另由指定教材直接核對。",
+    "section": "119:641–647，Prophylactic analgesia ／ 書目及公開摘要",
+    "support": "Jackson、Moore 與 Hargreaves 綜述術前預防性 NSAID 止痛，而非單一臨床隨機試驗；公開摘要未列精確時間。30 分鐘另由指定教材直接核對。 ／ 作者所屬大學典藏確認作者、篇名、卷期、頁與 DOI 10.1016/S0002-8177(89)95018-6；摘要確認該文提供口服預防性止痛的臨床建議，沒有列出 30 分鐘。",
     "doi": "10.1016/S0002-8177(89)95018-6",
+    "pmid": "2691542",
     "volume": 119,
     "issue": 5,
     "page": "641–647",
     "url": "https://pubmed.ncbi.nlm.nih.gov/2691542/",
-    "pmid": "2691542",
     "role": "named",
+    "supplemental": true
+   },
+   {
+    "title": "The effect of preemptive and/or postoperative ibuprofen therapy for orthodontic pain",
+    "book": "American Journal of Orthodontics and Dentofacial Orthopedics",
+    "year": 2001,
+    "section": "第 21 頁前言及參考文獻 16",
+    "support": "第 21 頁明確將小型牙科手術前 30 分鐘的 ibuprofen 建議歸於 Jackson 1989。Bernhardt 自己的分牙橡圈試驗採用 60 分鐘，不能將其試驗時間回填到 Jackson。",
+    "doi": "10.1067/mod.2001.115616",
+    "pmid": "11455373",
+    "volume": 120,
+    "issue": 1,
+    "page": "20–27",
+    "url": "https://bbo.org.br/bbo/files/bibliografia/artigos/28_Bernhardt_The_effect_of_preemptive_ibuprofen.pdf#page=2",
+    "role": "supplement",
     "supplemental": true
    },
    {
@@ -12247,7 +12998,7 @@
     "role": "textbook"
    }
   ],
-  "textbookSupport": "Cohen’s Pathways 12e p.182 明載可在處置前 30 分鐘口服 NSAID；Ingle 有其他用藥情境及其時程。30 分鐘是本題所引防痛方案，不代表普遍唯一時間。"
+  "textbookSupport": "Cohen 12e 書頁 182（PDF 195），術前止痛段落明載處置前 30 分鐘可口服 NSAID，並舉 ibuprofen、flurbiprofen 為例。"
  },
  "115-21": {
   "status": "verified",
@@ -12401,7 +13152,7 @@
  "115-26": {
   "status": "partial",
   "formalStatus": "partial",
-  "explanation": "Cohen 將 ledge、根管偏移（transportation）及其可能造成的 apical zip 視為根管修形時改變原管道的錯誤。第 20 章則獨立討論充填材料擠出（radicular extrusion of root canal filling materials），因此若原卷 D 的 over extrusion 是指充填材料，選 D 合理。此術語未指明擠出的物質，教材也記載部分材料可在填充步驟之前被推出根尖，不能把所有『擠出』都歸為單一步驟。",
+  "explanation": "官方選 D。Cohen 將 ledge、根管偏移與 apical zip 列為修形時改變原管道的錯誤，充填材料擠出則另列為封填併發狀況。臺灣再治療研究也把充填物超出根尖分類為過度充填，與根管偏移分開。如果 D 的 radicular extrusion 指充填材料，官方作法有依據；原卷省略擠出物，仍可能被讀成修形時推出根尖的碎屑。",
   "references": [
    {
     "book": "Cohen’s Pathways of the Pulp",
@@ -12420,8 +13171,19 @@
     "pdfPage": 793,
     "page": "780",
     "role": "textbook"
+   },
+   {
+    "title": "分析下顎第二大臼齒C形根管再治療的原因",
+    "book": "牙髓病科學雜誌（Journal of Endodontic Science）",
+    "year": 2024,
+    "section": "2024;15(1)，印刷頁 21–22、26／單篇 PDF 第 2–3、7 頁，失敗因素分類與討論",
+    "support": "台灣回溯研究操作定義把根管填充物超出根尖列為「過度充填」，並與根管偏移等操作錯誤分開分析。直接補上專業語境下 D 可指封填錯誤；若未指明擠出的是封填材料，不能排除器械修形時也可推出碎屑。",
+    "url": "https://www.aeroc.org.tw/publications/magazine/2024021501/2.%E5%88%86%E6%9E%90%E4%B8%8B%E9%A1%8E%E7%AC%AC%E4%BA%8C%E5%A4%A7%E8%87%BC%E9%BD%92C%E5%BD%A2%E6%A0%B9%E7%AE%A1%E5%86%8D%E6%B2%BB%E7%99%82%E7%9A%84%E5%8E%9F%E5%9B%A0.pdf",
+    "role": "society",
+    "supplemental": true
    }
-  ]
+  ],
+  "textbookSupport": "Cohen 12e 將 ledge、transportation 及 apical zip 放在根管修形；第 20 章另述充填材料擠出。"
  },
  "115-27": {
   "status": "verified",
@@ -12486,9 +13248,9 @@
   ]
  },
  "115-29": {
-  "status": "partial",
+  "status": "verified",
   "formalStatus": "partial",
-  "explanation": "Nesari 等 2020 年原始病例系列明確寫到，在大型病灶侵犯鼻腔、上顎竇、下顎管或其他鄰近結構時，選擇性刮除約 50%–70% 的肉芽組織可避免傷及鄰近構造。所報病例追蹤顯示完全或不完全的瘢痕性癒合，所以 C 符合這份病例證據。這些結果限於選定病例；比例不是通用的成功門檻。Ingle 引 Hjorting-Hansen 的是約 5 mm 大小且保留一側皮質骨的犬隻實驗，不能把它改寫成小於 20 mm 的一般性結論。Cohen 另記載硫酸鐵殘留可損害癒合。",
+  "explanation": "選 C。Nesari 等在大型根尖病灶鄰近鼻腔、上顎竇或下顎管的病例中，刮除約 50–70% 的肉芽組織以避免損傷，追蹤可見完全或不完全的瘢痕癒合。比例適用於該系列的選定病例。A 把根尖直徑 >1.5 mm 說成一律禁忌；Setzer 與 Kratchman 將其列為可能需要考慮手術再治療的解剖挑戰。B 的原犬實驗約為 5 mm 且保留一側皮質骨，不能放寬成小於 20 mm。D 也錯，Cohen 說明殘留硫酸鐵會阻礙骨癒合。",
   "references": [
    {
     "book": "Ingle’s Endodontics",
@@ -12532,6 +13294,15 @@
     "doi": "10.1016/j.joen.2020.07.023",
     "role": "supplement",
     "supplemental": true
+   },
+   {
+    "book": "International Endodontic Journal",
+    "title": "Present status and future directions: Surgical endodontics",
+    "year": 2022,
+    "doi": "10.1111/iej.13783",
+    "section": "Indications for surgical endodontic treatment",
+    "support": "未成熟根尖開口 >1.5 mm 被列為影響手術再治療考量的解剖挑戰，並非一律禁忌。",
+    "role": "review"
    }
   ],
   "textbookSupport": "Ingle 7e p.817 引用犬下顎骨缺損，約 5 mm 且保留一側皮質板才能完整癒合，不支持 B 的小於 20 mm。Cohen’s Pathways 12e 手術章另對照未成熟根及硫酸鐵限制。"
