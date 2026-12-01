@@ -807,6 +807,17 @@
     "page": "96",
     "role": "textbook",
     "chapter": "Chapter 3: Microbial and Nonmicrobial Etiologies of Endodontic Diseases"
+   },
+   {
+    "book": "Textbook of Endodontology",
+    "edition": "2",
+    "year": 2010,
+    "page": "103",
+    "pdfPage": 119,
+    "chapter": "The microbiology of the necrotic pulp",
+    "section": "Antimicrobial resistance",
+    "role": "supplement",
+    "supplemental": true
    }
   ]
  },
@@ -887,6 +898,28 @@
     "url": "https://www.ahajournals.org/doi/pdf/10.1161/circulationaha.106.183095#page=11",
     "role": "supplement",
     "supplemental": true
+   },
+   {
+    "book": "Ingle’s Endodontics",
+    "edition": "6",
+    "year": 2008,
+    "page": "753",
+    "pdfPage": 5,
+    "chapter": "Chapter 24: The Medically Complex Endodontic Patient",
+    "section": "Figures 2–3，MD-RAM 計分與風險分組",
+    "supplemental": true,
+    "role": "supplement"
+   },
+   {
+    "book": "Ingle’s Endodontics",
+    "edition": "6",
+    "year": 2008,
+    "page": "752",
+    "pdfPage": 4,
+    "chapter": "Chapter 24: The Medically Complex Endodontic Patient",
+    "section": "Assessing the Need for Treatment Modifications",
+    "supplemental": true,
+    "role": "supplement"
    },
    {
     "book": "Ingle’s Endodontics",
@@ -2426,7 +2459,7 @@
  "105-44": {
   "status": "partial",
   "formalStatus": "partial",
-  "explanation": "官答 A。Evanov 等的牛牙本質研究觀察到，加熱也能增強氯己定與氫氧化鈣的抑菌效果。B 的溫度可在 Cohen 第 274 頁圖 8.48 找到，但圖說與它引用的 Sirtes 原文使用的濃度不同：圖說寫 0.5%，原始牙髓溶解試驗用 1%。C 的特定溫區與 D 浸泡一小時的腐蝕結果，仍需各自的實驗證據。",
+  "explanation": "官答 A。Evanov 等的牛牙本質研究觀察到，加熱也能增強氯己定與氫氧化鈣的抑菌效果。B 的溫度可在 Cohen 第 274 頁圖 8.48 找到，但圖說與它引用的 Sirtes 原文使用的濃度不同：圖說寫 0.5%，原始牙髓溶解試驗用 1%。第 10 版第 336 頁則明述在 50°C 或 60°C 膠原溶解增加，支持 C。D 的表面損傷取決於器械、暴露條件與實驗如何測量腐蝕。",
   "references": [
    {
     "book": "Cohen’s Pathways of the Pulp",
@@ -2537,6 +2570,16 @@
     "section": "Tissue Dissolution Assay and Results; Figure 1",
     "url": "https://www.yoursmile.ch/fileadmin/Media/80_Downloads/Publikationen/2005_Sirtes_et_al_JOE.pdf",
     "doi": "10.1097/01.don.0000153846.62144.d2",
+    "role": "supplement",
+    "supplemental": true
+   },
+   {
+    "book": "Cohen’s Pathways of the Pulp",
+    "edition": "10",
+    "page": "336",
+    "pdfPage": 353,
+    "chapter": "Chapter 9",
+    "section": "Cleaning and Shaping／加熱沖洗液、Figures 9-74–9-75 附近正文",
     "role": "supplement",
     "supplemental": true
    },
@@ -2810,7 +2853,7 @@
  "105-48": {
   "status": "verified",
   "formalStatus": "verified",
-  "explanation": "答案 B。局部麻醉藥分為酯類與醯胺類；Lidocaine 屬於醯胺類，因此 B 將它列為酯類是錯誤的。",
+  "explanation": "105 年選 B，題目所指 Ravocaine 屬酯類。Ingle 第 6 版第 1237 頁同時列出局部麻醉藥的分類、肝代謝與嚴重腎功能異常時調低劑量上限的建議。閱讀這段考前教材時要注意，現行 articaine 仿單記載其主要由血漿酯酶水解；腎功能異常時也要區分藥物、給藥途徑與透析情況。",
   "references": [
    {
     "book": "Ingle’s Endodontics",
@@ -2931,6 +2974,27 @@
     "chapter": "Chapter 37: Endodontic Therapy in the Elderly Patient"
    },
    {
+    "book": "Ingle’s Endodontics",
+    "edition": "6",
+    "year": 2008,
+    "page": "1237",
+    "pdfPage": 5,
+    "chapter": "Chapter 33: Endodontic Surgery",
+    "section": "Preoperative phase／Local anesthetics",
+    "supplemental": true,
+    "role": "supplement"
+   },
+   {
+    "book": "DailyMed / U.S. National Library of Medicine",
+    "title": "SEPTOCAINE—articaine hydrochloride and epinephrine bitartrate injection, solution",
+    "year": 2024,
+    "page": "§12.3",
+    "section": "Clinical Pharmacology, Pharmacokinetics—Metabolism",
+    "url": "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=0eba0bd2-ccb6-4f7e-8d0c-e4b4e6cdce03",
+    "role": "supplement",
+    "supplemental": true
+   },
+   {
     "book": "British Dental Journal",
     "title": "A survey of local anaesthetic use among general dental practitioners in the UK attending postgraduate courses on pain control",
     "year": 2005,
@@ -2950,6 +3014,18 @@
     "doi": "10.2344/anpr-67-03-12",
     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8033583/",
     "role": "supplement",
+    "supplemental": true
+   },
+   {
+    "book": "Clinical Pharmacology & Therapeutics",
+    "title": "Differential effect of chronic renal failure on the pharmacokinetics of lidocaine in patients receiving and not receiving hemodialysis",
+    "year": 2006,
+    "page": "597–606",
+    "section": "Abstract, severe chronic renal failure, with and without hemodialysis",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/17178261/",
+    "role": "supplement",
+    "doi": "10.1016/j.clpt.2006.08.020",
+    "pmid": "17178261",
     "supplemental": true
    }
   ]
@@ -3343,7 +3419,7 @@
  "106-05": {
   "status": "partial",
   "formalStatus": "verified",
-  "explanation": "官答 B。MB2 開口多在 MB1 的近心、腭側，B 寫作遠心、腭側。A 的 84% 還有研究分母的限制。該研究合併第一及第二大臼齒，在先看到疑似第二開口的 43 顆中有 36 顆可探通。",
+  "explanation": "官答 B。MB2 開口多在 MB1 的近心、腭側，B 寫作遠心、腭側。A 的 84% 還有研究分母的限制。該研究合併第一及第二大臼齒，在先看到疑似第二開口的 43 顆中有 36 顆可探通。 C 的 Wasti 原文支持一個開口在根內分支。第 6 版 Ingle 表 3 另把同一百分比列在兩冠端根管欄，需以原研究的型態解讀。",
   "references": [
    {
     "book": "Cohen’s Pathways of the Pulp",
@@ -3441,14 +3517,65 @@
     "role": "supplement",
     "doi": "10.1097/00004770-200111000-00008",
     "supplemental": true
+   },
+   {
+    "book": "Ingle’s Endodontics",
+    "edition": "6",
+    "year": 2008,
+    "page": "897",
+    "pdfPage": 21,
+    "chapter": "Chapter 27: Preparation of Coronal and Radicular Spaces",
+    "section": "Table 3，Wasti et al. 的遠頰根資料",
+    "role": "supplement",
+    "supplemental": true
+   },
+   {
+    "book": "International Endodontic Journal",
+    "title": "Root canal systems of the mandibular and maxillary first permanent molar teeth of South Asian Pakistanis",
+    "year": 2001,
+    "page": "263–266",
+    "section": "Original abstract, Results, distobuccal and palatal roots",
+    "url": "https://onlinelibrary.wiley.com/doi/abs/10.1046/j.1365-2591.2001.00377.x",
+    "role": "supplement",
+    "doi": "10.1046/j.1365-2591.2001.00377.x",
+    "pmid": "11482136",
+    "supplemental": true
+   },
+   {
+    "book": "Journal of Dental Research, Dental Clinics, Dental Prospects",
+    "title": "Root Canal Configuration of Maxillary First Permanent Molars in an Iranian Population",
+    "year": 2007,
+    "page": "2–3",
+    "section": "Type V definition, Discussion, Wasti's distobuccal cohort",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3522903/",
+    "role": "supplement",
+    "doi": "10.5681/joddd.2007.001",
+    "pmid": "23277826",
+    "supplemental": true
+   },
+   {
+    "book": "Ingle’s Endodontics",
+    "edition": "6",
+    "year": 2008,
+    "page": "897",
+    "pdfPage": 21,
+    "chapter": "Chapter 27: Preparation of Coronal and Radicular Spaces",
+    "section": "Table 4，Sert and Bayırlı／上顎第一 molar 腭根",
+    "role": "supplement",
+    "supplemental": true
    }
   ],
   "textbookSupport": "Cohen 12e 書頁 218（PDF 231）指出 MB2 在 MB1 的近心、腭側，因此 B 所稱遠心錯誤。",
   "dispute": {
    "type": "condition",
-   "note": "官答 B。A 的 84% 來自第一、第二大臼齒合併樣本中先找到疑似第二開口的 43 顆。改以全部 45 顆作分母是 80%，無法直接當作所有上顎第一大臼齒的比例。",
+   "note": "官答 B。A 的 84% 來自先找到疑似 MB2 開口的 43 顆，包含第一、第二 molar。C 的 16.7% 可對應 Wasti 的遠頰根由一管分成兩支；Ingle 第 6 版表 3 把同一數值也列在兩個冠端開口欄，與原研究描述有出入。",
    "refs": [
-    8
+    8,
+    9,
+    10,
+    11,
+    5,
+    6
    ]
   }
  },
@@ -4125,34 +4252,48 @@
     "supplemental": true
    },
    {
+    "book": "IOSR Journal of Dental and Medical Sciences",
+    "title": "Effect of Pretreatment Paracetamol & Aceclofenac on Postendodontic Pain: An In Vivo Study",
+    "year": 2018,
+    "page": "2–3",
+    "section": "Materials and Methods; Table No. 1, postoperative pain ratings",
+    "url": "https://www.iosrjournals.org/iosr-jdms/papers/Vol17-issue3/Version-18/A1703180106.pdf#page=3",
+    "role": "supplement",
+    "doi": "10.9790/0853-1703180106",
+    "supplemental": true
+   },
+   {
     "book": "Clinical Therapeutics",
-    "title": "A randomized, double-blind, placebo-controlled study of acetaminophen 1000 mg versus acetaminophen 650 mg for the treatment of postsurgical dental pain",
-    "year": 2012,
-    "page": "2247–2258.e3",
-    "section": "Abstract, Methods and primary SPRID6 endpoint",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/23200183/",
-    "doi": "10.1016/j.clinthera.2012.11.003",
+    "title": "Efficacy and Speed of Onset of Pain Relief of Fast-Dissolving Paracetamol on Postsurgical Dental Pain: Two Randomized, Single-Dose, Double-Blind, Placebo-Controlled Clinical Studies",
+    "year": 2013,
+    "page": "1306–1320",
+    "section": "Abstract, Study I, Methods and Results",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/23972577/",
     "role": "supplement",
-    "pmid": "23200183",
+    "doi": "10.1016/j.clinthera.2013.07.422",
+    "pmid": "23972577",
     "supplemental": true
    },
    {
-    "book": "Journal of Endodontics",
-    "title": "Double-blind Randomized Placebo-controlled Clinical Trial of Efficiency of Nonsteroidal Anti-inflammatory Drugs in the Control of Post-endodontic Pain",
-    "year": 2016,
-    "page": "840–841",
-    "section": "Original Table 4 (PDF6) and Discussion (PDF7)",
-    "url": "https://doi.org/10.1016/j.joen.2016.02.014",
+    "book": "GSK Study Register",
+    "title": "A Study to Compare the Analgesic Efficacy of Two Different Paracetamol Doses as Measured by Post-operative Dental Pain Relief (A4000684)",
+    "year": 2010,
+    "page": "2–3",
+    "section": "Primary Efficacy Results, SPRID₆ₕ; Secondary Outcome Results, SPRID₂ₕ and SPRID₄ₕ",
+    "url": "https://s3.amazonaws.com/ctr-gsk-7381/A4000684/27a4f23e-66c3-418f-a793-cf727a05349a/d6131830-7409-428a-91ec-ee4b5d264fe7/870da7be-4d3e-4f6c-8a85-f80880a3517b-v1.pdf#page=2",
     "role": "supplement",
     "supplemental": true
    },
    {
-    "book": "ClinicalTrials.gov",
-    "title": "Efficacy of Different Drugs to Control Post Root Canal Treatment Pain (NCT02417337)",
-    "year": 2015,
-    "section": "Arms and Interventions；Groups I–V",
-    "url": "https://clinicaltrials.gov/study/NCT02417337#arms-and-interventions",
+    "book": "European Journal of Clinical Pharmacology",
+    "title": "Analgesic effect of oral ibuprofen 400, 600, and 800 mg; paracetamol 500 and 1000 mg; and paracetamol 1000 mg plus 60 mg codeine in acute postoperative pain: a single-dose, randomized, placebo-controlled, and double-blind study",
+    "year": 2021,
+    "page": "1846–1847",
+    "section": "Primary endpoint and Table 1, six-hour sum pain intensity",
+    "url": "https://link.springer.com/content/pdf/10.1007/s00228-021-03231-9.pdf#page=5",
     "role": "supplement",
+    "doi": "10.1007/s00228-021-03231-9",
+    "pmid": "34655316",
     "supplemental": true
    }
   ]
@@ -7256,6 +7397,30 @@
     "supplemental": true,
     "url": "https://www.ncbi.nlm.nih.gov/books/NBK601951/table/ch4.tab2/",
     "role": "supplement"
+   },
+   {
+    "book": "Journal of Endodontics",
+    "title": "Alternative solvents to chloroform for gutta-percha removal",
+    "year": 1990,
+    "page": "224–226",
+    "section": "Indexed original abstract, halothane, cineole and trichloroethylene results",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/2074416/",
+    "role": "supplement",
+    "doi": "10.1016/S0099-2399(06)81675-4",
+    "pmid": "2074416",
+    "supplemental": true
+   },
+   {
+    "book": "Journal of Endodontics",
+    "title": "Evaluation of Gutta-percha solvents",
+    "year": 1990,
+    "page": "539–540",
+    "section": "Indexed original abstract, six compared solvents",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/2084211/",
+    "role": "supplement",
+    "doi": "10.1016/S0099-2399(07)80217-2",
+    "pmid": "2084211",
+    "supplemental": true
    }
   ]
  },
@@ -7475,13 +7640,26 @@
    },
    {
     "book": "Journal of Endodontics",
-    "title": "Treatment Outcome in Endodontics: The Toronto Study—Phases 3 and 4: Orthograde Retreatment",
-    "year": 2008,
-    "page": "132–135",
-    "section": "Intervention, Table 1 variables, Table 2 and Table 4 predictive results",
-    "url": "https://hodsollhousedental.co.uk/wp-content/uploads/2014/01/de-chevigny-phase-3-and-4-retreatment.pdf",
-    "doi": "10.1016/j.joen.2007.11.003",
+    "title": "The Outcome of Endodontic Treatment: A Retrospective Study of 2000 Cases Performed by a Specialist",
+    "year": 2007,
+    "page": "1281",
+    "section": "Tables 6–7, nonsurgical retreatment sample",
+    "url": "https://www.academia.edu/11119072/The_Outcome_of_Endodontic_Treatment_A_Retrospective_Study_of_2000_Cases_Performed_by_a_Specialist",
     "role": "supplement",
+    "doi": "10.1016/j.joen.2007.07.018",
+    "pmid": "17963946",
+    "supplemental": true
+   },
+   {
+    "book": "Clinical Oral Investigations",
+    "title": "A clinical study on single-visit root canal retreatments on consecutive 173 patients: frequency of periapical complications and clinical success rate",
+    "year": 2017,
+    "page": "1766",
+    "section": "Tables 3–4, radiolucency size, preoperative pain and adjusted odds",
+    "url": "https://acikerisim.medipol.edu.tr/bitstreams/63feb7e2-01da-4327-a028-168b8d5e3887/download#page=6",
+    "role": "supplement",
+    "doi": "10.1007/s00784-016-1957-2",
+    "pmid": "27660159",
     "supplemental": true
    },
    {
@@ -7502,6 +7680,17 @@
     "page": "132–135",
     "section": "Intervention and Tables 1 (continued) and 4",
     "url": "https://hodsollhousedental.co.uk/wp-content/uploads/2014/01/de-chevigny-phase-3-and-4-retreatment.pdf#page=4",
+    "role": "supplement",
+    "supplemental": true
+   },
+   {
+    "book": "Journal of Endodontics",
+    "title": "Treatment Outcome in Endodontics: The Toronto Study—Phases 3 and 4: Orthograde Retreatment",
+    "year": 2008,
+    "page": "132–135",
+    "section": "Intervention, Table 1 variables, Table 2 and Table 4 predictive results",
+    "url": "https://hodsollhousedental.co.uk/wp-content/uploads/2014/01/de-chevigny-phase-3-and-4-retreatment.pdf",
+    "doi": "10.1016/j.joen.2007.11.003",
     "role": "supplement",
     "supplemental": true
    }
@@ -7543,7 +7732,7 @@
  "107-24": {
   "status": "verified",
   "formalStatus": "verified",
-  "explanation": "Lidocaine 屬於醯胺類局部麻醉藥，選項 D 將它列為酯類，因此錯誤。",
+  "explanation": "107 年選 D，lidocaine 屬醯胺類。Ingle 第 6 版第 1237 頁同時列出局部麻醉藥的分類、肝代謝與嚴重腎功能異常時調低劑量上限的建議。閱讀這段考前教材時要注意，現行 articaine 仿單記載其主要由血漿酯酶水解；腎功能異常時也要區分藥物、給藥途徑與透析情況。",
   "references": [
    {
     "book": "Ingle’s Endodontics",
@@ -7661,6 +7850,17 @@
     "role": "supplement"
    },
    {
+    "book": "Ingle’s Endodontics",
+    "edition": "6",
+    "year": 2008,
+    "page": "1237",
+    "pdfPage": 5,
+    "chapter": "Chapter 33: Endodontic Surgery",
+    "section": "Esters and amides／Relative allergic potential",
+    "supplemental": true,
+    "role": "supplement"
+   },
+   {
     "book": "Journal of Allergy and Clinical Immunology",
     "title": "Adverse reactions to local anesthetics: Analysis of 197 cases",
     "year": 1996,
@@ -7682,6 +7882,39 @@
     "role": "supplement",
     "doi": "10.1111/aas.12833",
     "pmid": "27878813",
+    "supplemental": true
+   },
+   {
+    "book": "Ingle’s Endodontics",
+    "edition": "6",
+    "year": 2008,
+    "page": "1237",
+    "pdfPage": 5,
+    "chapter": "Chapter 33: Endodontic Surgery",
+    "section": "Preoperative phase／Local anesthetics",
+    "supplemental": true,
+    "role": "supplement"
+   },
+   {
+    "book": "Clinical Pharmacology & Therapeutics",
+    "title": "Differential effect of chronic renal failure on the pharmacokinetics of lidocaine in patients receiving and not receiving hemodialysis",
+    "year": 2006,
+    "page": "597–606",
+    "section": "Abstract, severe chronic renal failure, with and without hemodialysis",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/17178261/",
+    "role": "supplement",
+    "doi": "10.1016/j.clpt.2006.08.020",
+    "pmid": "17178261",
+    "supplemental": true
+   },
+   {
+    "book": "DailyMed / U.S. National Library of Medicine",
+    "title": "SEPTOCAINE—articaine hydrochloride and epinephrine bitartrate injection, solution",
+    "year": 2024,
+    "page": "§12.3",
+    "section": "Clinical Pharmacology, Pharmacokinetics—Metabolism",
+    "url": "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=0eba0bd2-ccb6-4f7e-8d0c-e4b4e6cdce03",
+    "role": "supplement",
     "supplemental": true
    },
    {
@@ -8584,9 +8817,9 @@
   }
  },
  "107-39": {
-  "status": "verified",
+  "status": "partial",
   "formalStatus": "verified",
-  "explanation": "C 為軟骨。教材將皮膚、骨與牙本質列為第一型膠原的分布組織，軟骨則列於第二型膠原；依此分類可選出軟骨。",
+  "explanation": "官答 C。一般組織學以第二型膠原為透明軟骨的主要膠原。題目只寫 cartilage 且問「不存在」，範圍便包含纖維軟骨。Sun 等圖 4 在正常人類半月板直接標出第一型膠原，因此不能說所有軟骨都缺乏第一型。",
   "references": [
    {
     "book": "Cohen’s Pathways of the Pulp",
@@ -8595,8 +8828,27 @@
     "page": "521",
     "role": "textbook",
     "chapter": "13 Structure and Functions of the Dentin-Pulp Complex"
+   },
+   {
+    "book": "Open Rheumatology Journal",
+    "title": "Histological Examination of Collagen and Proteoglycan Changes in Osteoarthritic Menisci",
+    "doi": "10.2174/1874312901206010024",
+    "year": 2012,
+    "page": "6:24–32",
+    "section": "Figure 4／正常及退化半月板第一型膠原的免疫染色",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3339434/",
+    "role": "supplement",
+    "supplemental": true
    }
-  ]
+  ],
+  "dispute": {
+   "type": "condition",
+   "note": "官答 C。一般組織學以第二型膠原為透明軟骨的主要膠原。題目只寫 cartilage 且問「不存在」，範圍便包含纖維軟骨。Sun 等圖 4 在正常人類半月板直接標出第一型膠原，因此不能說所有軟骨都缺乏第一型。",
+   "refs": [
+    1,
+    0
+   ]
+  }
  },
  "107-40": {
   "status": "verified",
@@ -9253,22 +9505,26 @@
    },
    {
     "book": "Journal of Endodontics",
-    "title": "Treatment Outcome in Endodontics: The Toronto Study. Phase 1: Initial Treatment",
-    "year": 2003,
-    "page": "790",
-    "section": "Table 3 and outcome definitions",
-    "url": "https://hodsollhousedental.co.uk/wp-content/uploads/2014/01/friedman-phase-1-initial-treatment.pdf#page=4",
+    "title": "Impact of Three Radiographic Methods in the Outcome of Nonsurgical Endodontic Treatment: A Five-Year Follow-up",
+    "year": 2013,
+    "page": "1097–1103",
+    "section": "Indexed original abstract, Methods and Results by modality",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/23953279/",
     "role": "supplement",
+    "doi": "10.1016/j.joen.2013.04.002",
+    "pmid": "23953279",
     "supplemental": true
    },
    {
-    "book": "Journal of Endodontics",
-    "title": "Treatment Outcome in Endodontics: The Toronto Study—Phase 4: Initial Treatment",
-    "year": 2008,
-    "page": "262",
-    "section": "Discussion",
-    "url": "https://hodsollhousedental.co.uk/wp-content/uploads/2014/01/de-chevigny-phase-4-initial-treatment.pdf#page=5",
+    "book": "International Endodontic Journal",
+    "title": "Factors associated with the outcome of root canal treatment—A cohort study conducted in a private practice",
+    "year": 2024,
+    "page": "382–383",
+    "section": "Table 1, strict and loose assessment by tooth or root; Discussion, treatment subgroup",
+    "url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1111/iej.14022#page=6",
     "role": "supplement",
+    "doi": "10.1111/iej.14022",
+    "pmid": "38243912",
     "supplemental": true
    },
    {
@@ -11962,22 +12218,43 @@
     "role": "supplement"
    },
    {
-    "book": "Cohen’s Pathways of the Pulp",
-    "edition": "12",
-    "pdfPage": 496,
-    "page": "483",
-    "chapter": "12 Regenerative Endodontics",
-    "role": "textbook"
+    "book": "Medical News of North Caucasus",
+    "title": "Drug induced patomorphosis in parodont and environmental bone tissue in experimental use of corticosteroids",
+    "year": 2018,
+    "page": "531–532",
+    "section": "Figs. 1a and 3a, histology during exposure and after withdrawal",
+    "url": "https://medvestnik.stgmu.ru/files/articles/754.pdf#page=3",
+    "role": "supplement",
+    "supplemental": true
    },
    {
-    "book": "Scandinavian Journal of Dental Research",
-    "title": "Effect on human teeth of renal transplantation: a postmortem study",
-    "year": 1993,
-    "page": "202–209",
-    "section": "101(4)，Abstract，histology and radiography",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/8362197/",
+    "book": "Swedish Dental Journal Supplement",
+    "title": "Dentin formation after corticosteroid treatment. A clinical study and an experimental study on rats",
+    "year": 1996,
+    "page": "1–45",
+    "section": "No. 115, original abstract, human transplantation versus rat study",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/8804151/",
     "role": "supplement",
-    "doi": "10.1111/j.1600-0722.1993.tb01105.x",
+    "supplemental": true
+   },
+   {
+    "book": "Oral Health and Dental Management",
+    "title": "The relationship between systemic statins and calcification of the pulp chamber of molar teeth",
+    "year": 2017,
+    "page": "64",
+    "section": "Vol. 16(1 suppl.), conference abstract, Methods and Results",
+    "url": "https://www.walshmedicalmedia.com/conference-abstracts-files/2247-2452-C1-049-009.pdf#page=1",
+    "role": "supplement",
+    "supplemental": true
+   },
+   {
+    "book": "Journal of Endodontics",
+    "title": "Potential correlation between statins and pulp chamber calcification",
+    "year": 2013,
+    "page": "1119–1123",
+    "section": "Vol. 39(9), Abstract, Results",
+    "url": "https://doi.org/10.1016/j.joen.2013.06.005",
+    "role": "supplement",
     "supplemental": true
    },
    {
@@ -11985,10 +12262,9 @@
     "title": "Simvastatin induces the odontogenic differentiation of human dental pulp stem cells in vitro and in vivo",
     "year": 2009,
     "page": "369–370",
-    "section": "35(3):367–372，Figs. 3–4",
-    "url": "https://mhlw-grants.niph.go.jp/system/files/2011/112011/201106002B/201106002B0020.pdf#page=17",
+    "section": "Figures 3–4, government repository copy PDF 16–17",
+    "url": "https://mhlw-grants.niph.go.jp/system/files/2011/112011/201106002B/201106002B0020.pdf#page=16",
     "role": "supplement",
-    "doi": "10.1016/j.joen.2008.11.024",
     "supplemental": true
    }
   ]
@@ -12452,6 +12728,26 @@
     "role": "textbook",
     "page": "940",
     "chapter": "25 Endo-Perio"
+   },
+   {
+    "book": "Oral Surgery, Oral Medicine, Oral Pathology",
+    "title": "Root canal anatomy of the human permanent teeth",
+    "year": 1984,
+    "page": "590–593",
+    "section": "Tables I–II (lateral canals), III–IV (main canal configurations)",
+    "url": "https://doi.org/10.1016/0030-4220(84)90085-9",
+    "role": "supplement",
+    "supplemental": true
+   },
+   {
+    "book": "Journal of Dental Sciences",
+    "title": "A comprehensive analysis and sex-related differences in root and root canal anatomy in the Taiwanese population",
+    "year": 2026,
+    "page": "1523, 1526",
+    "section": "Tables 1 and 3, anterior teeth, Type I vs non–Type I",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13536316/pdf/#page=4",
+    "role": "supplement",
+    "supplemental": true
    }
   ],
   "textbookSupport": "Ingle 7e 書頁 866：齒內陷好發上顎側門齒，範圍可由牙冠向根方延伸。"
@@ -12531,7 +12827,7 @@
  "108-46": {
   "status": "verified",
   "formalStatus": "verified",
-  "explanation": "A 類是未與牙周交通的大型根尖病灶，通常可不使用骨移植材料或屏障而癒合；D、E、F 類通常需要合併使用兩者。",
+  "explanation": "選 A。選項 A 指的是 Kim 與 Kratchman 的 Class C，即病灶雖大，根尖與牙周之間仍無交通。原作者將此類歸為通常可在未加骨移植材或屏障下癒合。其餘選項分別是 Class D、E、F，牙周與骨缺損條件不同。",
   "references": [
    {
     "book": "Cohen’s Pathways of the Pulp",
@@ -12541,6 +12837,17 @@
     "page": "452",
     "section": "Kim–Kratchman Lesion Classification and Guided Tissue Regeneration",
     "role": "textbook"
+   },
+   {
+    "book": "Journal of Endodontics",
+    "title": "Modern endodontic surgery concepts and practice: a review",
+    "doi": "10.1016/j.joen.2005.12.010",
+    "year": 2006,
+    "page": "617–618",
+    "section": "Figures 26–27／病灶分級與手術病例",
+    "url": "https://doi.org/10.1016/j.joen.2005.12.010",
+    "role": "supplement",
+    "supplemental": true
    }
   ]
  },
@@ -12727,9 +13034,9 @@
   ]
  },
  "109-01": {
-  "status": "verified",
+  "status": "partial",
   "formalStatus": "verified",
-  "explanation": "TLR2 是先天免疫辨識革蘭氏陽性菌的重要受體，可辨識其細胞壁成分脂磷壁酸；革蘭氏陰性菌的脂多醣則主要由 TLR4／CD14 辨識。",
+  "explanation": "官答 B。TLR2 位在宿主免疫細胞，辨識細菌的脂蛋白等成分。Jin 等解析了 TLR1／TLR2 與脂肽形成的複合體。原卷寫「革蘭氏陽性菌上的受體」，把宿主受體與細菌提供的配體位置寫反。",
   "references": [
    {
     "book": "Cohen’s Pathways of the Pulp",
@@ -12756,8 +13063,27 @@
     "role": "textbook",
     "page": "624",
     "chapter": "16 Pathobiology of Apical Periodontitis"
+   },
+   {
+    "book": "Cell",
+    "title": "Crystal structure of the TLR1-TLR2 heterodimer induced by binding of a tri-acylated lipopeptide",
+    "doi": "10.1016/j.cell.2007.09.008",
+    "year": 2007,
+    "page": "130:1071–1082",
+    "section": "受體與細菌脂蛋白配體的複合體結構",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/17889651/",
+    "role": "supplement",
+    "supplemental": true
    }
-  ]
+  ],
+  "dispute": {
+   "type": "condition",
+   "note": "官答 B。TLR2 是宿主免疫細胞的辨識受體。原卷將受體寫在革蘭氏陽性菌上，菌體提供的是可被辨識的成分。",
+   "refs": [
+    3,
+    1
+   ]
+  }
  },
  "109-02": {
   "status": "verified",
@@ -14515,6 +14841,26 @@
     "url": "https://doi.org/10.1111/j.1365-2591.1985.tb00415.x",
     "role": "supplement",
     "doi": "10.1111/j.1365-2591.1985.tb00415.x",
+    "supplemental": true
+   },
+   {
+    "book": "International Endodontic Journal",
+    "title": "Posterior endodontic surgery: anatomical considerations and clinical techniques",
+    "year": 1985,
+    "page": "16–17",
+    "section": "Fig. 10e, Plate 1E and Luebke–Ochsenbein flap",
+    "url": "https://doi.org/10.1111/j.1365-2591.1985.tb00415.x",
+    "role": "supplement",
+    "supplemental": true
+   },
+   {
+    "book": "Journal of Endodontic Microsurgery",
+    "title": "A Rational Proposal in Planning and Performing the Ochsenbein-Luebke Flap in Endodontic Microsurgery",
+    "year": 2026,
+    "page": "2",
+    "section": "Indications and tissue conditions, article 100020",
+    "url": "https://jendodmicrosurg.org/articles/27",
+    "role": "supplement",
     "supplemental": true
    }
   ],
@@ -16739,6 +17085,26 @@
     "url": "https://doi.org/10.1002/dvdy.20118",
     "role": "supplement",
     "supplemental": true
+   },
+   {
+    "book": "Developmental Biology",
+    "title": "The Whereabouts of a Morphogen: Direct Evidence for Short- and Graded Long-Range Activity of Hedgehog Signaling Peptides",
+    "year": 2001,
+    "page": "367–368",
+    "section": "Fig. 1A–B, SHH distribution in the cap stage",
+    "url": "https://www.sciencedirect.com/science/article/pii/S0012160601903367/pdf#page=5",
+    "role": "supplement",
+    "supplemental": true
+   },
+   {
+    "book": "Journal of Histochemistry & Cytochemistry",
+    "title": "Immunolocalization of BMP-2/-4, FGF-4, and WNT10b in the Developing Mouse First Lower Molar",
+    "year": 2004,
+    "page": "105–107",
+    "section": "Figs. 1D–E and 2F, Results: BMP-2 and BMP-4",
+    "url": "https://journals.sagepub.com/doi/pdf/10.1177/002215540405200110#page=3",
+    "role": "supplement",
+    "supplemental": true
    }
   ],
   "dispute": {
@@ -17870,7 +18236,7 @@
  "111-43": {
   "status": "partial",
   "formalStatus": "partial",
-  "explanation": "官方選 B、D。Vertucci 原始研究 Table III 中，下顎中切齒 I 型 70%、III 型 22%，側切齒 I 型 75%、III 型 18%，直接支持 B。III 型是 1–2–1，只剩一個根尖出口，A 錯。副根管多見於根尖，但不能保證足夠的側支血流，C 錯。D 採用較廣義的根叉區通路時，可對應 Cohen Fig. 7.8B 的數據：自主根管冠方三分之一通往根叉的側管，80% 從遠心根管出發。同圖 A 和 C 另外辨識由髓腔底出發的真正 furcation canal，因此原卷術語有歧義。",
+  "explanation": "官方選 B、D。Vertucci 原始研究 Table III 中，下顎中切齒 I 型 70%、III 型 22%，側切齒 I 型 75%、III 型 18%，直接支持 B。III 型是 1–2–1，只剩一個根尖出口，A 錯。副根管多見於根尖，但不能保證足夠的側支血流，C 錯。D 的百分比分母是「有側管由主根管冠方三分之一通往根叉」的下顎第一 molar。Cohen 圖 7.8B 顯示，這些通道中約 80% 起於遠心根管。同圖 A、C 把由髓腔底通向根叉者另外分類，80% 不能推給所有根叉區通道。",
   "references": [
    {
     "book": "Cohen’s Pathways of the Pulp",
@@ -18696,22 +19062,12 @@
     "chapter": "Chapter 2: Structure and Function of the Pulp–Dentin Complex"
    },
    {
-    "book": "International Endodontic Journal",
-    "title": "Neural changes in ulcerative and hyperplastic pulpitis: a transmission electron microscopic study",
-    "year": 1993,
-    "page": "234–240",
-    "section": "Abstract；human apical pulps",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/8225642/",
-    "role": "supplement",
-    "supplemental": true
-   },
-   {
-    "book": "Romanian Journal of Morphology and Embryology",
-    "title": "Immunohistochemical and electron microscopy aspects of the nerve structures from the dental pulp",
-    "year": 2014,
-    "page": "149–151",
-    "section": "Results, Discussion and Figs. 7–10",
-    "url": "https://rjme.ro/RJME/resources/files/550114147152.pdf#page=3",
+    "book": "Brazilian Oral Research",
+    "title": "Evaluation of the expression of nerve fiber markers in healthy and inflamed dental pulp",
+    "year": 2023,
+    "page": "4–6",
+    "section": "Article e020, Results and Figs. 2–3",
+    "url": "https://www.scielo.br/j/bor/a/Lgt4k5ZhnM4jNgJTgjNYcRv/?format=pdf&lang=en#page=6",
     "role": "supplement",
     "supplemental": true
    }
@@ -19429,12 +19785,22 @@
     "chapter": "16 Pathobiology of Apical Periodontitis"
    },
    {
-    "book": "Journal of Applied Oral Science",
-    "title": "Simultaneous analysis of T helper subsets (Th1, Th2, Th9, Th17, Th22, Tfh, Tr1 and Tregs) markers expression in periapical lesions reveals multiple cytokine clusters accountable for lesions activity and inactivity status",
-    "year": 2014,
-    "page": "Fig. 1",
-    "section": "Results；40 active and 70 inactive granulomas",
-    "url": "https://rcastoragev2.blob.core.windows.net/8b1d314c1d4648472eebd6fd3b17b278/PMC4126831.pdf#page=3",
+    "book": "Immunology",
+    "title": "Mechanistic insight of interleukin-9 induced osteoclastogenesis",
+    "year": 2023,
+    "page": "309–322",
+    "section": "Figs. 1–2, 4, Results",
+    "url": "https://doi.org/10.1111/imm.13630",
+    "role": "supplement",
+    "supplemental": true
+   },
+   {
+    "book": "International Journal of Molecular Sciences",
+    "title": "Interleukin-9 Facilitates Osteoclastogenesis in Rheumatoid Arthritis",
+    "year": 2021,
+    "page": "4–5",
+    "section": "§ 2.2, Fig. 1A–C, article 10397",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8508938/#ijms-22-10397-f001",
     "role": "supplement",
     "supplemental": true
    }
@@ -19610,6 +19976,16 @@
     "role": "textbook",
     "page": "692",
     "chapter": "17 Evaluation of Outcomes"
+   },
+   {
+    "book": "Journal of Dental Research",
+    "title": "A Randomized Controlled Trial of Endodontically Treated and Restored Premolars",
+    "year": 2012,
+    "page": "74S, 77S",
+    "section": "Results and Table 3, Group 1 versus Groups 2–6",
+    "url": "https://doi.org/10.1177/0022034512447949",
+    "role": "supplement",
+    "supplemental": true
    }
   ]
  },
@@ -20715,7 +21091,7 @@
  "112-44": {
   "status": "verified",
   "formalStatus": "verified",
-  "explanation": "急性牙髓發炎使組織酸化，麻醉藥較易呈離子態而難以穿過神經細胞膜；發炎區域的血管擴張也可能加快藥物移除。這兩項機轉支持選 A、B，但文獻指出它們主要解釋浸潤麻醉較易失敗，不能單獨解釋較上游的神經阻斷麻醉失敗。",
+  "explanation": "原卷複選 A、B。局部酸化使麻醉藥較多呈離子態，較難穿過神經細胞膜，支持 A。組織血流增加可使藥物較快從注射處吸收入血；B 卻寫成「加速代謝」，兩者是不同過程。這些局部機轉也無法單獨解釋在較上游施打神經阻斷仍可能失敗。",
   "references": [
    {
     "book": "針對症狀型不可逆性牙髓炎進行下齒槽神經阻斷麻醉之策略",
@@ -21690,9 +22066,45 @@
     "url": "https://doi.org/10.1111/iej.12685",
     "role": "supplement",
     "supplemental": true
+   },
+   {
+    "book": "European Journal of Dentistry",
+    "title": "Cone beam computed tomographic survey of the mesiobuccal root canal anatomy in the maxillary first and second molar teeth of an Iranian population",
+    "year": 2018,
+    "page": "423, 425",
+    "section": "Methods／Weine 型態定義；Table 1：Maxillary first molar",
+    "url": "https://www.thieme-connect.de/products/ejournals/pdf/10.4103/ejd.ejd_60_18.pdf#page=4",
+    "role": "supplement",
+    "doi": "10.4103/ejd.ejd_60_18",
+    "pdfPage": 4,
+    "pmid": "30147410",
+    "supplemental": true
+   },
+   {
+    "book": "BMC Oral Health",
+    "title": "Morphology and classification of the second mesiobuccal canal in maxillary first molars: a cone-beam computed tomography analysis in a Chinese population",
+    "year": 2024,
+    "page": "24:568（p.3）",
+    "section": "Table 1：Vertucci classification／Total",
+    "url": "https://bmcoralhealth.biomedcentral.com/counter/pdf/10.1186/s12903-024-04363-x#page=3",
+    "role": "supplement",
+    "doi": "10.1186/s12903-024-04363-x",
+    "pdfPage": 3,
+    "pmid": "38745216",
+    "supplemental": true
    }
   ],
-  "textbookSupport": "Ingle 7e PDF 46／印刷 p.21 整理上顎第二 molar 融合型態的族群差異。B 以 Weine 原始樣本成立，C 是原卷意圖，但 B 並非所有現代研究的固定結果。"
+  "textbookSupport": "Ingle 7e PDF 46／印刷 p.21 整理上顎第二 molar 融合型態的族群差異。B 以 Weine 原始樣本成立，C 是原卷意圖，但 B 並非所有現代研究的固定結果。",
+  "dispute": {
+   "type": "alternative",
+   "note": "官答 C。B 所述「雙管以 Weine II 較多」出現在 Weine 的早期樣本。臺灣考前 CBCT 資料在有 MB2 的上顎第一 molar 中，兩管各自到達出口（Weine III）反而較多。B 的排序也會隨樣本與判讀方法改變。",
+   "refs": [
+    7,
+    8,
+    9,
+    10
+   ]
+  }
  },
  "113-09": {
   "status": "verified",
@@ -22651,6 +23063,41 @@
     "chapter": "11 Periradicular Surgery",
     "section": "Cone-beam Computed Tomography，scan time 與 exposure time",
     "role": "textbook"
+   },
+   {
+    "book": "Radiation Protection Dosimetry",
+    "title": "Dosimetric study of mandible examinations performed with three cone-beam computed tomography scanners",
+    "year": 2015,
+    "page": "163–164（Advance Access PDF 2–3）",
+    "section": "Table 1、Fig. 2；Discussion — standard PreXion vs. high-resolution i-CAT",
+    "url": "https://doi.org/10.1093/rpd/ncv058",
+    "role": "supplement",
+    "doi": "10.1093/rpd/ncv058",
+    "pdfPage": 3,
+    "pmid": "25897144",
+    "supplemental": true
+   },
+   {
+    "book": "SEDENTEXCT consortium",
+    "title": "Safety and Efficacy of a New and Emerging Dental X-ray Modality — Deliverable D2.2",
+    "year": 2010,
+    "page": "18–19",
+    "section": "§4.2 Exposure time, pulsed x-rays",
+    "url": "https://sedentexct.eu/system/files/SEDENTEXCT%20D2.2%20v1%20FINAL_0.pdf#page=18",
+    "role": "supplement",
+    "pdfPage": 18,
+    "supplemental": true
+   },
+   {
+    "book": "FDA 510(k) public manufacturer submission",
+    "title": "medXion NEXUS 510(k) Summary K253935",
+    "year": 2026,
+    "page": "manufacturer pp.5, 8",
+    "section": "Table 6A / Scan Time and Dose Level；§3 Exposure Function",
+    "url": "https://www.accessdata.fda.gov/cdrh_docs/pdf25/K253935.pdf#page=9",
+    "role": "supplement",
+    "pdfPage": 9,
+    "supplemental": true
    }
   ],
   "dispute": {
@@ -25485,6 +25932,31 @@
     "role": "supplement",
     "doi": "10.3390/genes16070775",
     "supplemental": true
+   },
+   {
+    "book": "Journal of Clinical Microbiology",
+    "title": "Uncultivated phylotypes and newly named species associated with primary and persistent endodontic infections",
+    "year": 2005,
+    "page": "3317",
+    "section": "Table 2 — Primary vs Persistent endodontic infections",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC1169097/#t2",
+    "role": "supplement",
+    "doi": "10.1128/JCM.43.7.3314-3319.2005",
+    "pdfPage": 4,
+    "pmid": "16000454",
+    "supplemental": true
+   },
+   {
+    "book": "Journal of Endodontics",
+    "title": "Microbiota Association and Profiling of Gingival Sulci and Root Canals of Teeth with Primary or Secondary/Persistent Endodontic Infections",
+    "year": 2024,
+    "page": "1124–1133",
+    "section": "Publisher abstract / Results（患牙牙齦溝，種層級）",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/38768706/",
+    "role": "supplement",
+    "doi": "10.1016/j.joen.2024.04.016",
+    "pmid": "38768706",
+    "supplemental": true
    }
   ],
   "dispute": {
@@ -25655,13 +26127,26 @@
     "chapter": "4 Diagnosis of the Nonodontogenic Toothache"
    },
    {
-    "book": "Journal of Oral Rehabilitation",
-    "title": "Sleep disturbances are associated with pain intensity and pain-related functional interference in patients experiencing orofacial pain",
-    "year": 2023,
-    "page": "Author PDF 4",
-    "section": "Table 1, primary International Classification of Orofacial Pain diagnoses",
-    "url": "https://openaccess.sgul.ac.uk/115448/6/J%20of%20Oral%20Rehabilitation%20-%202023%20-%20Thimma%20Ravindranath%20-%20Sleep%20disturbances%20are%20associated%20with%20pain%20intensity%20and.pdf#page=4",
+    "book": "Journal of the American Dental Association",
+    "title": "Prevalence of pain in the orofacial regions in patients visiting general dentists in the Northwest Practice-based REsearch Collaborative in Evidence-based DENTistry research network",
+    "year": 2015,
+    "page": "724",
+    "section": "Results — Prevalence of orofacial pain",
+    "url": "https://thestewartcenter.com/wp-content/uploads/2019/02/Prevalence-of-pain-in-the-orofacial-regions.pdf#page=4",
     "role": "supplement",
+    "doi": "10.1016/j.adaj.2015.04.001",
+    "pdfPage": 4,
+    "supplemental": true
+   },
+   {
+    "book": "U.S. Department of Health and Human Services",
+    "title": "Oral Health in America: A Report of the Surgeon General",
+    "year": 2000,
+    "page": "73",
+    "section": "Figure 4.23 and paragraph — 1989 U.S. household survey estimates from Lipton et al.",
+    "url": "https://www.nidcr.nih.gov/sites/default/files/2017-10/hck1ocv.%40www.surgeon.fullrpt.pdf#page=97",
+    "role": "supplement",
+    "pdfPage": 97,
     "supplemental": true
    },
    {
@@ -25882,7 +26367,7 @@
  "114-30": {
   "status": "partial",
   "formalStatus": "partial",
-  "explanation": "官答 B。Ingle 第 7 版第 807 頁及 Kim 等的圖譜第 65 頁描述門診局麻注射後短暫的心跳變化，約四分鐘內恢復。原卷寫的是「手術後」，起算點與教材的「注射後」不同。Ingle 該句引文所列研究是將藥物用於骨腔，不能據此驗證注射後的精確時間。",
+  "explanation": "原卷選 B。指定教材第 807 頁描述局部麻醉注射後短暫的心率變化，原卷寫成「手術後」。考前 Replogle 的骨內注射試驗可確認一部分人在注射結束後 4 分鐘內接近基準心率，但該試驗的濃度、部位與起算點均和題目不完全相符。",
   "references": [
    {
     "book": "Ingle’s Endodontics",
@@ -25964,6 +26449,28 @@
     "supplemental": true
    },
    {
+    "book": "Ingle’s Endodontics",
+    "edition": "6",
+    "year": 2008,
+    "page": "756",
+    "pdfPage": 8,
+    "chapter": "Chapter 24: The Medically Complex Endodontic Patient",
+    "section": "Medical consultation／Replogle 等骨內局麻試驗",
+    "role": "supplement",
+    "supplemental": true
+   },
+   {
+    "book": "Journal of the American Dental Association",
+    "title": "Cardiovascular effects of intraosseous injections of 2 percent lidocaine with 1:100,000 epinephrine and 3 percent mepivacaine",
+    "year": 1999,
+    "page": "649–657",
+    "section": "Study abstract；results，1:100,000 intraosseous",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/10332129/",
+    "role": "supplement",
+    "doi": "10.14219/jada.archive.1999.0274",
+    "supplemental": true
+   },
+   {
     "book": "Color Atlas of Microsurgery in Endodontics",
     "title": "Chapter 7: Anesthesia and Hemostasis",
     "year": 2001,
@@ -25981,25 +26488,18 @@
     "section": "Surgical Endodontics；Systemic Effects of Vasoconstrictors",
     "chapter": "Chapter 24: Surgical Endodontics",
     "role": "textbook"
-   },
-   {
-    "book": "Journal of the American Dental Association",
-    "title": "Cardiovascular effects of intraosseous injections of 2 percent lidocaine with 1:100,000 epinephrine and 3 percent mepivacaine",
-    "year": 1999,
-    "page": "649–657",
-    "section": "Study abstract；results，1:100,000 intraosseous",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/10332129/",
-    "role": "supplement",
-    "doi": "10.14219/jada.archive.1999.0274",
-    "supplemental": true
    }
   ],
   "dispute": {
    "type": "condition",
-   "note": "官答 B。Ingle 第 7 版第 807 頁寫的是注射局部麻醉藥後，暫時性心搏過速在 4 分鐘內恢復。題目把起算點寫成「手術後」。",
+   "note": "官答 B。題文把 4 分鐘從「手術後」起算。Replogle 的 1:100,000 骨內注射研究由「注射結束」起算，術中施打 1:50,000 是另一條件。",
    "refs": [
     6,
-    7
+    7,
+    8,
+    9,
+    10,
+    11
    ]
   }
  },
@@ -28114,7 +28614,7 @@
   "textbookSupport": "Principles and Practice 6e p.16 與 Cohen 12e pp.608–609 支持頑固根尖外感染有時需外科移除。",
   "dispute": {
    "type": "condition",
-   "note": "官答 B。手術病例證實兩種放線菌可見於持續的根尖外病灶。原研究沒有證明每種菌都能在徹底清創後獨立維持生物膜，或每一例都只能用手術消除。",
+   "note": "官答 B。早期手術病例分別檢出 A. israelii 或 P. propionicum。另有病例在囊腔見生物膜、根尖根管內未檢出細菌，但未鑑定菌種。這些報告合起來仍無法證實兩種菌的每一例感染都必須手術。",
    "refs": [
     11,
     12,
@@ -28499,23 +28999,14 @@
    },
    {
     "book": "The Journal of the American Dental Association",
-    "title": "Baseline characteristics as 3-year predictors of tooth fracture and crack progression: Findings from The National Dental Practice-Based Research Network",
-    "year": 2021,
-    "page": "146–156",
-    "section": "Table 1 patient sex; Table 4, fracture / progression models",
-    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8767416/",
+    "title": "Risk indicators for posterior tooth fracture",
+    "year": 2004,
+    "page": "886–887, 889",
+    "section": "Table 1（p.886, Sex）；Results（p.887）；Table 5（p.889）",
+    "url": "https://doi.org/10.14219/jada.archive.2004.0334",
     "role": "supplement",
-    "doi": "10.1016/j.adaj.2020.09.023",
-    "supplemental": true
-   },
-   {
-    "book": "International Journal of Prosthodontics",
-    "title": "A Survey of Cusp Fractures in a Population of General Dental Practices",
-    "year": 2002,
-    "page": "560–561",
-    "section": "Results, complete cusp fracture case proportions; Discussion",
-    "url": "https://www.researchgate.net/publication/10997271_A_Survey_of_Cusp_Fractures_in_a_Population_of_General_Dental_Practices",
-    "role": "supplement",
+    "doi": "10.14219/jada.archive.2004.0334",
+    "pmid": "15354899",
     "supplemental": true
    }
   ],
@@ -29202,6 +29693,19 @@
     "role": "supplement",
     "doi": "10.1111/j.1365-2591.2011.01872.x",
     "pdfPage": 23,
+    "supplemental": true
+   },
+   {
+    "book": "Research Square（2023 預印本；2024 正式發表於 Quintessence International）",
+    "title": "Comparative evaluation of unintentional extrusion of gutta-percha versus sealer on teeth presenting periapical radiolucency: a retrospective radiographic study on treatment outcome",
+    "year": 2023,
+    "page": "預印本 6, 8",
+    "section": "Table 1 — Treatment outcome by extruded material；Table 3 — type, time, location",
+    "url": "https://assets-eu.researchsquare.com/files/rs-2691577/v1/8c074f9d-9f7a-4a48-a8d1-63e9377e7ec3.pdf#page=6",
+    "role": "supplement",
+    "doi": "10.21203/rs.3.rs-2691577/v1",
+    "pdfPage": 6,
+    "pmid": "38874210",
     "supplemental": true
    }
   ]

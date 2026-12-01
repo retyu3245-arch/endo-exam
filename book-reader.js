@@ -2,7 +2,7 @@
   "use strict";
   const editions = new Map([
     ["cohen's pathways of the pulp", { 10: "pathways10", 11: "pathways11", 12: "pathways" }],
-    ["ingle's endodontics", { 6: "ingle6ch6", 7: "ingle" }],
+    ["ingle's endodontics", { 7: "ingle" }],
     ["endodontics: principles and practice", { 4: "principles4", 5: "principles5", 6: "principles" }],
     ["textbook and color atlas of traumatic injuries to the teeth", { 5: "trauma" }],
     ["seltzer and bender's dental pulp", { 2002: "dentalpulp2002" }],
@@ -15,10 +15,12 @@
     const name = String(ref.book || "").trim().toLowerCase().replace(/[‘’]/g, "'");
     const versions = editions.get(name);
     const edition = String(ref.edition || "");
+    if (name === "ingle's endodontics" && edition === "6") {
+      const chapter = /^Chapter (6|24|27|33):/i.exec(ref.chapter || "");
+      return chapter ? "ingle6ch" + chapter[1] : "";
+    }
     if (!versions || !Object.hasOwn(versions, edition)) return "";
-    const key = versions[edition];
-    if (key === "ingle6ch6" && !/^Chapter 6:/i.test(ref.chapter || "")) return "";
-    return key;
+    return versions[edition];
   }
 
   function pageLink(ref) {
