@@ -222,6 +222,12 @@ main:focus, .stem:focus, .explanation:focus { outline: none; }
 .source-number { display: inline-block; margin-inline-end: .65em; color: var(--primary-dark); font-size: .82rem; white-space: nowrap; }
 .references a { text-decoration: underline; }
 .references .button { margin-top: 6px; }
+.references a.button { text-decoration: none; }
+.book-page { width: min(32rem, calc(100% - 2rem)); margin: 12vh auto; padding: 1.5rem; border: 1px solid var(--border); border-radius: var(--radius); background: var(--paper); }
+.book-page h1 { font-size: 1.45rem; }
+.book-page #book-picker { display: grid; gap: .55rem; margin-top: 1.25rem; }
+.book-page input[type="file"] { max-width: 100%; }
+.remember-book { display: flex; align-items: center; gap: .4rem; }
 .source-group { margin-top: 16px; }
 .source-support { margin: 6px 0 0; color: var(--ink); line-height: 1.55; }
 .source-note { font-size: .83rem; color: var(--muted); }

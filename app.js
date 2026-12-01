@@ -509,8 +509,9 @@ function referenceCard(reference, questionId, index) {
     ? `<a href="${attr(url)}" target="_blank" rel="noopener noreferrer">${escape(title || (preview ? "開啟出版社預覽" : "開啟原文"))}</a>`
     : escape(title);
   if (!book && !publication) return "";
-  const openBook = reference.pdfPage && window.EndoBooks?.supports(reference)
-    ? button("開啟我的課本", "book", "secondary small", `data-id="${questionId}" data-index="${index}"`) : "";
+  const bookPage = window.EndoBooks?.pageLink(reference);
+  const openBook = bookPage
+    ? `<a class="button secondary small" href="${attr(bookPage)}" target="_blank" rel="noopener">開啟 PDF 第 ${escape(String(reference.pdfPage))} 頁 ↗</a>` : "";
   return `<li id="${sourceAnchor(questionId, index)}" tabindex="-1">
     <span class="source-number">來源 ${index + 1}</span>${book ? `<strong>${escape(book)}</strong>` : ""}${fragments.length ? `<div>${escape(fragments.join(" · "))}</div>` : ""}
     ${publication ? `<div>${publication}</div>` : ""}
@@ -1037,10 +1038,6 @@ const actions = {
   "favorite": element => toggleFavorite(element.dataset.id),
   "note": element => openNote(element.dataset.id),
   "figure": element => openFigure(element.dataset.id, Number(element.dataset.index)),
-  "book": element => {
-    const reference = evidence[element.dataset.id]?.references?.[Number(element.dataset.index)];
-    if (reference && window.EndoBooks?.supports(reference)) window.EndoBooks.open(reference);
-  },
   "option-source": element => {
     const source = document.getElementById(element.dataset.target);
     if (source) {

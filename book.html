@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>課本原頁｜Endo 筆試題庫</title>
+  <link rel="stylesheet" href="./style.css?v=3">
+  <script defer src="./book-reader.js?v=4"></script>
+</head>
+<body>
+  <main class="book-page" id="book-reader">
+    <h1 id="book-title">開啟引用頁</h1>
+    <p id="book-location"></p>
+    <p role="status" id="book-status">正在開啟課本…</p>
+    <div id="book-picker" hidden>
+      <label class="remember-book"><input type="checkbox" id="remember-book" checked>在這個瀏覽器記住課本</label>
+      <label for="book-file">選擇自己的課本 PDF</label>
+      <input id="book-file" type="file" accept="application/pdf,.pdf">
+    </div>
+    <a class="button primary" id="book-jump" hidden>開啟本次選取的 PDF</a>
+  </main>
+</body>
+</html>
