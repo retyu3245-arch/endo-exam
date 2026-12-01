@@ -364,21 +364,51 @@ function optionRows(question, choice, locked) {
   </fieldset>`;
 }
 
+const sourceLabels = {
+  textbook: "教材依據",
+  review: "指定綜論",
+  named: "題幹原始論文",
+  society: "學會／期刊補充",
+  supplement: "補充研究",
+};
+const evidenceLabels = { partial: "部分查證", unresolved: "待核對", verified: "已查證" };
+
+function formalStatusLabel(entry) {
+  return entry?.formalStatus === entry?.status ? "" : (evidenceLabels[entry?.formalStatus] || "");
+}
+
+function referenceRole(reference) {
+  return Object.hasOwn(sourceLabels, reference.role) ? reference.role
+    : (reference.supplemental ? "supplement" : (reference.title && !reference.chapter ? "review" : "textbook"));
+}
+
 function referenceFragments(reference) {
   const edition = String(reference.edition ?? "").trim();
   const ordinal = /^([0-9]+)(?:st|nd|rd|th)?$/i.exec(edition);
   const chapter = String(reference.chapter ?? "").trim();
   return [
-    reference.supplemental && !edition.includes("補充") ? "補充來源" : "",
     ordinal ? `第 ${ordinal[1]} 版` : edition,
     /^\d+$/.test(chapter) ? `第 ${chapter} 章` : chapter,
     reference.section,
     reference.year,
     reference.volume ? `卷 ${reference.volume}` : "",
     reference.issue ? `期 ${reference.issue}` : "",
-    reference.page ? `書頁 ${reference.page}` : "",
+    reference.page ? `${reference.chapter ? "書頁" : "頁"} ${reference.page}` : "",
     reference.pdfPage ? `PDF ${reference.pdfPage}` : "",
   ].filter(Boolean);
+}
+
+function referenceURL(reference) {
+  try {
+    const url = new URL(reference.url);
+    if (url.protocol === "https:" && !url.username && !url.password) return url.href;
+  } catch {
+    // DOI and PubMed remain available when a source has no separate link.
+  }
+  const doi = String(reference.doi ?? "").replace(/^https?:\/\/doi\.org\//i, "").trim();
+  if (/^10\.\d{4,9}\/[^\s<>"\\]+$/i.test(doi)) return `https://doi.org/${doi}`;
+  const pmid = String(reference.pmid ?? "");
+  return /^\d{1,9}$/.test(pmid) ? `https://pubmed.ncbi.nlm.nih.gov/${pmid}/` : "";
 }
 
 function referenceEntries(id) {
@@ -388,7 +418,10 @@ function referenceEntries(id) {
   const unique = [];
   refs.forEach((reference, index) => {
     if (!record(reference)) return;
-    const key = JSON.stringify([reference.book, reference.title, reference.doi, ...referenceFragments(reference)]);
+    const key = JSON.stringify([
+      referenceRole(reference), reference.book, reference.title, referenceURL(reference),
+      reference.support, ...referenceFragments(reference),
+    ]);
     if (seen.has(key)) return;
     seen.add(key);
     unique.push({ reference, index });
@@ -396,29 +429,49 @@ function referenceEntries(id) {
   return unique;
 }
 
+function referenceGroups(id) {
+  const groups = new Map(Object.keys(sourceLabels).map(role => [role, []]));
+  for (const entry of referenceEntries(id)) {
+    groups.get(referenceRole(entry.reference)).push(entry);
+  }
+  return [...groups].filter(([role, entries]) => entries.length || (role === "textbook" && evidence[id]?.textbookSupport));
+}
+
 function referenceCard(reference, questionId, index) {
   if (!record(reference)) return "";
   const fragments = referenceFragments(reference);
   const book = reference.book || reference.title || (fragments.length ? "參考資料" : "");
-  const doi = typeof reference.doi === "string" ? reference.doi.replace(/^https?:\/\/doi\.org\//i, "").trim() : "";
-  const publication = /^10\.\d{4,9}\/[^\s<>]+$/i.test(doi)
-    ? `<a href="https://doi.org/${attr(doi)}" target="_blank" rel="noopener noreferrer">${escape(reference.title && reference.title !== book ? reference.title : "DOI")}</a>`
-    : (/^\d{1,9}$/.test(String(reference.pmid || ""))
-      ? `<a href="https://pubmed.ncbi.nlm.nih.gov/${reference.pmid}/" target="_blank" rel="noopener noreferrer">${escape(reference.title || "PubMed")}</a>`
-      : (reference.book && reference.title && reference.title !== reference.book ? escape(reference.title) : ""));
+  const url = referenceURL(reference);
+  const title = reference.title && reference.title !== book ? reference.title : "";
+  const preview = reference.edition === "2" && /seltzer/i.test(book);
+  const publication = url
+    ? `<a href="${attr(url)}" target="_blank" rel="noopener noreferrer">${escape(title || (preview ? "開啟出版社預覽" : "開啟原文"))}</a>`
+    : escape(title);
   if (!book && !publication) return "";
   const openBook = reference.pdfPage && window.EndoBooks?.supports(reference)
     ? button("開啟我的課本", "book", "secondary small", `data-id="${questionId}" data-index="${index}"`) : "";
   return `<li>${book ? `<strong>${escape(book)}</strong>` : ""}${fragments.length ? `<div>${escape(fragments.join(" · "))}</div>` : ""}
-    ${publication ? `<div>${publication}</div>` : ""}${openBook}</li>`;
+    ${publication ? `<div>${publication}</div>` : ""}
+    ${reference.support ? `<p class="source-support">${escape(reference.support)}</p>` : ""}${openBook}</li>`;
+}
+
+function questionSources(id) {
+  return referenceGroups(id).map(([role, entries]) => {
+    const support = role === "textbook" && evidence[id]?.textbookSupport;
+    return `<div class="source-group">
+      <h3>${sourceLabels[role]}</h3>
+      ${support ? `<p class="source-support">${escape(support)}</p>` : ""}
+      ${entries.length ? `<ul class="references">${entries.map(({reference, index}) => referenceCard(reference, id, index)).join("")}</ul>` : ""}
+    </div>`;
+  }).join("");
 }
 
 function explanation(question, session) {
   const entry = evidence[question.id] || {};
   const outcome = session ? assess(question, selected(session, question.id)) : "";
   const labels = { correct: "答對", wrong: "答錯", blank: "未作答" };
-  const status = { partial: "部分查證", unresolved: "待核對", verified: "已查證" }[entry.status];
-  const references = referenceEntries(question.id).map(({reference, index}) => referenceCard(reference, question.id, index)).filter(Boolean);
+  const status = evidenceLabels[entry.status];
+  const formalStatus = formalStatusLabel(entry);
   let source = "";
   if (entry.explanation) source = `<p class="explanation-copy">${escape(entry.explanation)}</p>`;
   if (!source) {
@@ -429,9 +482,10 @@ function explanation(question, session) {
     <p class="answer-line"><strong>${question.creditAll ? offered(question) : `正解 ${escape(offered(question))}`}</strong>
       ${outcome ? `<span class="outcome ${outcome}">${labels[outcome]}</span>` : ""}</p>
     ${question.sourceNote ? `<p class="source-note">${escape(question.sourceNote)}</p>` : ""}
-    <div data-live-explanation><h3>詳解 ${status ? `<span class="evidence-status">${status}</span>` : ""}</h3>
+    <div data-live-explanation><h3>詳解 ${status ? `<span class="evidence-status">${formalStatus ? "綜合查證 · " : ""}${status}</span>` : ""}</h3>
+      ${formalStatus ? `<p class="source-note formal-status">指定書目查證 · ${formalStatus}</p>` : ""}
       ${source}
-      ${references.length ? `<h3>參考資料</h3><ul class="references">${references.join("")}</ul>` : ""}
+      ${questionSources(question.id)}
     </div>
     <p class="source-note">原卷第 ${question.printedPage || question.pdfPage} 頁</p>
   </section>`;
@@ -630,7 +684,7 @@ function renderAbout() {
       <h2>試題來源</h2>
       <p>題目與官方答案整理自牙髓病科專科醫師甄審筆試原卷。113 年採修正版。本站練習計分依題庫所列的可接受答案，未作答記 0 分。</p>
       <h2>詳解與引用</h2>
-      <p>計分採當年公布答案。若教材和答案有出入，差異列在該題詳解。書頁為印刷頁碼，PDF 為電子檔頁序。</p>
+      <p>詳解由 AI 查閱文獻後整理。計分採當年公布答案。若指定書目和題幹原始論文的查證結果不同，詳解列出兩種查證狀態與差異。書頁為印刷頁碼，PDF 為電子檔頁序。</p>
       <details><summary>112、116 年度參考書目</summary>
         <ul><li>Ingle’s Endodontics，第 7 版</li><li>Endodontics: Principles and Practice，第 6 版</li><li>Cohen’s Pathways of the Pulp，第 12 版</li><li>Textbook and Color Atlas of Traumatic Injuries to the Teeth，第 5 版</li><li>Seltzer and Bender’s Dental Pulp，第 2 版。本站另標示用於補充的 2002 年版。</li></ul>
         <p>兩份書目均列 Journal of Endodontics、International Endodontic Journal 及《牙髓病科學雜誌》的綜論。112 年範圍為 2018–2021，116 年為 2022–2025。</p>
@@ -677,11 +731,21 @@ function download(filename, body, type) {
 function exportNotes() {
   const blocks = sortIds(Object.keys(data.notes)).map(id => {
     const question = questions.get(id);
-    const formatted = referenceEntries(id).map(({ reference }) => {
-      return [reference.book || reference.title, ...referenceFragments(reference)].filter(Boolean).join(" · ");
-    }).filter(Boolean);
-    const citations = formatted.length ? `\n\n參考資料\n\n${formatted.map(source => `- ${source}`).join("\n")}` : "";
-    return `## ${questionNumber(question)}\n\n${question.stem}\n\n${data.notes[id]}${citations}`;
+    const entry = evidence[id];
+    const formalStatus = formalStatusLabel(entry);
+    const assessment = formalStatus ? `\n\n綜合查證 · ${evidenceLabels[entry.status]}／指定書目查證 · ${formalStatus}` : "";
+    const citations = referenceGroups(id).map(([role, entries]) => {
+      const support = role === "textbook" && evidence[id]?.textbookSupport;
+      const sources = entries.map(({ reference }) => {
+        const url = referenceURL(reference);
+        const title = reference.title && reference.title !== reference.book ? reference.title : "";
+        const locator = [reference.book || (url ? "" : reference.title), ...referenceFragments(reference)].filter(Boolean).join(" · ");
+        const link = url ? `[${(title || "原文").replace(/[\[\]]/g, "\\$&")}](<${url}>)` : title;
+        return [locator, link, reference.support].filter(Boolean).join(" · ");
+      }).filter(Boolean);
+      return [`### ${sourceLabels[role]}`, support, sources.map(source => `- ${source}`).join("\n")].filter(Boolean).join("\n\n");
+    }).map(section => `\n\n${section}`).join("");
+    return `## ${questionNumber(question)}\n\n${question.stem}\n\n${data.notes[id]}${assessment}${citations}`;
   });
   if (!blocks.length) return;
   download("Endo-個人筆記.md", `# Endo 個人筆記\n\n${blocks.join("\n\n---\n\n")}\n`, "text/markdown;charset=utf-8");
@@ -927,7 +991,7 @@ window.addEventListener("hashchange", () => {
 });
 
 async function readJson(name) {
-  const response = await fetch(`./data/${name}.json`);
+  const response = await fetch(`./data/${name}.json`, { cache: "no-cache" });
   if (!response.ok) throw new Error(`${name}: ${response.status}`);
   return response.json();
 }
