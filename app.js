@@ -895,6 +895,7 @@ async function exportNotes(ids, title, control) {
     return [
       `## ${questionNumber(question)}`, question.stem, ...images, choices,
       previous && `上次誤選 ${previous.join("、")}`, `官方答案 ${offered(question)}`,
+      entry.dispute && `**${disputeTypes[entry.dispute.type]}**　${entry.dispute.note}`,
       entry.explanation, assessment, markdownOptionReviews(id), note && `### 我的筆記\n\n${note}`, citations.trim(),
     ].filter(Boolean).join("\n\n");
   });

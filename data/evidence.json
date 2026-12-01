@@ -443,8 +443,34 @@
     "role": "textbook",
     "page": "1000",
     "chapter": "Chapter 31: Management Considerations for the Medically Complex Endodontic Patient"
+   },
+   {
+    "book": "International Endodontic Journal",
+    "title": "Allergy to sodium hypochlorite during root canal therapy: a case report",
+    "year": 1994,
+    "page": "163–167",
+    "section": "Abstract / single case",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/7995650/",
+    "role": "supplement",
+    "doi": "10.1111/j.1365-2591.1994.tb00247.x",
+    "supplemental": true
+   },
+   {
+    "book": "Clinical & Experimental Allergy",
+    "title": "Anaphylaxis to chlorhexidine. Case report. Implication of immunoglobulin E antibodies and identification of an allergenic determinant",
+    "year": 2000,
+    "page": "1001–1007",
+    "section": "Abstract, Conclusions",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/10848923/",
+    "role": "supplement",
+    "doi": "10.1046/j.1365-2222.2000.00887.x",
+    "supplemental": true
    }
-  ]
+  ],
+  "dispute": {
+   "type": "edition",
+   "note": "官答 C。Cohen 第 12 版對疑似或確診次氯酸鈉過敏者提醒避用 CHX。Ingle 第 7 版將 CHX 和碘化鉀碘溶液列為替代品，也指出兩者各有過敏的可能。"
+  }
  },
  "105-13": {
   "status": "verified",
@@ -1017,6 +1043,17 @@
     "page": "60",
     "role": "textbook",
     "chapter": "Chapter 2: Structure and Function of the Pulp–Dentin Complex"
+   },
+   {
+    "book": "Restorative Dentistry & Endodontics",
+    "title": "Endodontic characteristics of mandibular premolar with dens evaginatus: a retrospective study",
+    "year": 2024,
+    "page": "e28",
+    "section": "Introduction; Methods and cohort scope",
+    "url": "https://www.rde.ac/journal/view.php?number=1112",
+    "role": "supplement",
+    "doi": "10.5395/rde.2024.49.e28",
+    "supplemental": true
    }
   ]
  },
@@ -1321,6 +1358,17 @@
     "role": "textbook",
     "page": "475",
     "chapter": "12 Regenerative Endodontics"
+   },
+   {
+    "book": "Journal of Endodontics",
+    "title": "Revascularization: A Treatment for Permanent Teeth with Necrotic Pulp and Incomplete Root Development",
+    "year": 2013,
+    "page": "320",
+    "section": "Revascularization Versus Other Terms",
+    "url": "https://doi.org/10.1016/j.joen.2012.11.014",
+    "role": "supplement",
+    "doi": "10.1016/j.joen.2012.11.014",
+    "supplemental": true
    }
   ]
  },
@@ -2712,9 +2760,24 @@
     "role": "textbook",
     "page": "53",
     "chapter": "Chapter 1: Anatomy and Morphology of Teeth and Their Root Canal Systems"
+   },
+   {
+    "book": "Journal of Endodontics",
+    "title": "Operating Microscope Improves Negotiation of Second Mesiobuccal Canals in Maxillary Molars",
+    "year": 2001,
+    "page": "684",
+    "section": "Table 1; Discussion, apparent vs true MB-2",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/11716081/",
+    "role": "supplement",
+    "doi": "10.1097/00004770-200111000-00008",
+    "supplemental": true
    }
   ],
-  "textbookSupport": "Cohen 12e 書頁 218（PDF 231）指出 MB2 在 MB1 的近心、腭側，因此 B 所稱遠心錯誤。"
+  "textbookSupport": "Cohen 12e 書頁 218（PDF 231）指出 MB2 在 MB1 的近心、腭側，因此 B 所稱遠心錯誤。",
+  "dispute": {
+   "type": "condition",
+   "note": "官答 B。A 的 84% 來自第一、第二大臼齒合併樣本中先找到疑似第二開口的 43 顆。改以全部 45 顆作分母是 80%，無法直接當作所有上顎第一大臼齒的比例。"
+  }
  },
  "106-06": {
   "status": "verified",
@@ -3135,6 +3198,38 @@
     "role": "textbook",
     "page": "20",
     "chapter": "Chapter 1 Wound Healing Subsequent to Injury"
+   },
+   {
+    "book": "Archives of Oral Biology",
+    "title": "Stimulation of prostaglandin E2 biosynthesis in rat dental pulp explants in vitro by 5-hydroxytryptamine",
+    "year": 1982,
+    "page": "961–964",
+    "section": "Abstract, rat dental pulp PGE2",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/6818936/",
+    "role": "supplement",
+    "doi": "10.1016/0003-9969(82)90103-0",
+    "supplemental": true
+   },
+   {
+    "book": "Circulation Research",
+    "title": "Stimulation of aortic smooth muscle prostacyclin by serotonin: role of distinct receptors in contractile and synthetic states",
+    "year": 1989,
+    "page": "807–808",
+    "section": "Results, PGI2 from bovine aortic media explants",
+    "url": "https://www.ahajournals.org/doi/pdf/10.1161/01.RES.64.4.806#page=2",
+    "role": "supplement",
+    "doi": "10.1161/01.res.64.4.806",
+    "supplemental": true
+   },
+   {
+    "book": "Federation Proceedings",
+    "title": "Endothelial serotonin uptake and mediation of prostanoid secretion and stress fiber formation",
+    "year": 1985,
+    "page": "2616–2619",
+    "section": "Abstract, aortic endothelial control context",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/3891416/",
+    "role": "supplement",
+    "supplemental": true
    }
   ]
  },
@@ -4706,6 +4801,28 @@
     "pdfPage": 1158,
     "section": "Age-related pulp changes",
     "role": "textbook"
+   },
+   {
+    "book": "Ingle’s Endodontics",
+    "title": "Endodontic Therapy in the Elderly Patient",
+    "edition": "7",
+    "year": 2019,
+    "page": "1139",
+    "pdfPage": 1164,
+    "section": "Endodontic treatment outcome and oral tissue healing",
+    "role": "textbook",
+    "chapter": "Chapter 37: Endodontic Therapy in the Elderly Patient"
+   },
+   {
+    "book": "International Endodontic Journal",
+    "title": "Predictors of periapical bone healing associated with teeth having large periapical lesions following nonsurgical root canal treatment or retreatment: A cone beam computed tomography-based retrospective study",
+    "year": 2024,
+    "page": "28–30",
+    "section": "Results, Tables 1–2, Figure 7",
+    "url": "https://onlinelibrary.wiley.com/doi/10.1111/iej.13993",
+    "doi": "10.1111/iej.13993",
+    "role": "supplement",
+    "supplemental": true
    }
   ]
  },
@@ -7524,9 +7641,42 @@
     "supplemental": true,
     "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2024/018930s016%2C018845s017lbl.pdf#page=4",
     "role": "supplement"
+   },
+   {
+    "book": "International Endodontic Journal",
+    "title": "In vitro antimicrobial activity of several concentrations of sodium hypochlorite and chlorhexidine gluconate in the elimination of Enterococcus faecalis",
+    "year": 2001,
+    "page": "425",
+    "section": "34:424–428，Table 1，liquid versus gel and NaOCl",
+    "url": "https://doi.org/10.1046/j.1365-2591.2001.00410.x",
+    "role": "supplement",
+    "supplemental": true
+   },
+   {
+    "book": "International Endodontic Journal",
+    "title": "Antibacterial and smear layer removal ability of a novel irrigant, QMiX",
+    "year": 2012,
+    "page": "363–371",
+    "section": "45(4)，Abstract，planktonic results",
+    "url": "https://onlinelibrary.wiley.com/doi/10.1111/j.1365-2591.2011.01985.x",
+    "role": "supplement",
+    "supplemental": true
+   },
+   {
+    "book": "Ingle’s Endodontics",
+    "edition": "7",
+    "page": "650",
+    "pdfPage": 675,
+    "section": "Irrigation, Stojicic citation 159",
+    "role": "textbook",
+    "chapter": "Chapter 21: Irrigants and Intracanal Medicaments"
    }
   ],
-  "textbookSupport": "Ingle 7e p.650 有不同沖洗液對 E. faecalis 的殺菌比較；Cohen 12e pp.276、282 討論氯己定與氫氧化鈣。"
+  "textbookSupport": "Ingle 7e p.650 有不同沖洗液對 E. faecalis 的殺菌比較；Cohen 12e pp.276、282 討論氯己定與氫氧化鈣。",
+  "dispute": {
+   "type": "condition",
+   "note": "官答 C。Gomes 與 Stojicic 的體外試驗比較 C、D 兩種藥液，作用快慢的順序不同。原卷沒有指定製劑型態、試驗條件或「最有效」的評量方式。"
+  }
  },
  "108-06": {
   "status": "verified",
@@ -8650,8 +8800,31 @@
     "role": "textbook",
     "page": "79",
     "chapter": "Chapter 2: Structure and Function of the Pulp–Dentin Complex"
+   },
+   {
+    "book": "Cohen’s Pathways of the Pulp",
+    "edition": "12",
+    "page": "518",
+    "pdfPage": 531,
+    "section": "Dendritic cells",
+    "role": "textbook",
+    "chapter": "13 Structure and Functions of the Dentin-Pulp Complex"
+   },
+   {
+    "book": "Journal of Dental Research",
+    "title": "Immunocompetent cells in the normal dental pulp",
+    "year": 1987,
+    "page": "1149",
+    "section": "Abstract and normal pulp immunohistology",
+    "url": "https://doi.org/10.1177/00220345870660061101",
+    "role": "supplement",
+    "supplemental": true
    }
-  ]
+  ],
+  "dispute": {
+   "type": "alternative",
+   "note": "官答 D。A 只說正常牙髓中央「可見」樹突細胞，Jontell 等人的人類牙髓組織觀察也支持這個位置。較常在周邊發現，不能排除中央也有。"
+  }
  },
  "108-29": {
   "status": "verified",
@@ -9748,6 +9921,17 @@
     "role": "textbook",
     "page": "676",
     "chapter": "17 Evaluation of Outcomes"
+   },
+   {
+    "book": "International Endodontic Journal",
+    "title": "Dissolution of pulp tissue by aqueous solution of chlorhexidine digluconate and chlorhexidine digluconate gel",
+    "year": 2004,
+    "page": "38–41",
+    "section": "37(1)，Abstract，Results",
+    "url": "https://onlinelibrary.wiley.com/doi/abs/10.1111/j.1365-2591.2004.00749.x",
+    "role": "supplement",
+    "doi": "10.1111/j.1365-2591.2004.00749.x",
+    "supplemental": true
    }
   ]
  },
@@ -10559,9 +10743,24 @@
     "support": "本節明確區分生理性次級牙本質與外在刺激引發的第三級牙本質，並把 reparative dentin 列為後者的一類。",
     "url": "https://api.pageplace.de/preview/DT0400.9780867158717_A38511801/preview-9780867158717_A38511801.pdf#page=45",
     "role": "textbook"
+   },
+   {
+    "book": "Seltzer and Bender’s Dental Pulp",
+    "title": "Seltzer and Bender’s Dental Pulp",
+    "year": 2012,
+    "page": "33–34",
+    "section": "Ch.2，Physiologic Secondary Dentinogenesis；Tertiary Dentinogenesis",
+    "url": "https://api.pageplace.de/preview/DT0400.9780867158717_A38511801/preview-9780867158717_A38511801.pdf#page=44",
+    "role": "textbook",
+    "edition": "2",
+    "chapter": "Chapter 2"
    }
   ],
-  "textbookSupport": "紙頁 27：初級牙本質包含最早的 mantle dentin；次級為逐步形成的規則牙本質；第三級才是對齲齒、磨耗、備洞等傷害刺激的局部反應。 紙頁 34：本節明確區分生理性次級牙本質與外在刺激引發的第三級牙本質，並把 reparative dentin 列為後者的一類。"
+  "textbookSupport": "紙頁 27：初級牙本質包含最早的 mantle dentin；次級為逐步形成的規則牙本質；第三級才是對齲齒、磨耗、備洞等傷害刺激的局部反應。 紙頁 34：本節明確區分生理性次級牙本質與外在刺激引發的第三級牙本質，並把 reparative dentin 列為後者的一類。",
+  "dispute": {
+   "type": "alternative",
+   "note": "官答 A。C 的次級牙本質也可在牙齒發育完成後生理性沉積，外界刺激並非必要條件。依題幹「接受外界刺激所產生」的限制，C 也符合反問。"
+  }
  },
  "109-19": {
   "status": "verified",
@@ -10735,7 +10934,7 @@
  "109-24": {
   "status": "partial",
   "formalStatus": "partial",
-  "explanation": "正常牙髓可有 T 細胞、巨噬細胞及其他常住免疫細胞。Cohen 用「很少見」描述正常牙髓的肥大細胞，慢性發炎時才常見；B 細胞在正常未發炎髓中也很少見。答案 D 可當成相對辨別，題目的「沒有」沒有原文支持。",
+  "explanation": "官答 D。Freitas 等人僅在牙髓息肉中檢出肥大細胞。Dinakar 等人比較各 15 份非發炎與發炎牙髓，整組結果兩組均有檢出，發炎組較多。B 細胞也可在健康牙髓中檢出。不同樣本及檢測所得的「少見」或「未檢出」，都應與原卷的「沒有」分開判讀。",
   "references": [
    {
     "book": "Cohen’s Pathways of the Pulp",
@@ -10803,8 +11002,44 @@
     "role": "textbook",
     "page": "519",
     "chapter": "13 Structure and Functions of the Dentin-Pulp Complex"
+   },
+   {
+    "book": "Journal of Endodontics",
+    "title": "Phenotypic Analysis of Immunocompetent Cells in Healthy Human Dental Pulp",
+    "year": 2015,
+    "page": "623–624",
+    "section": "41(5):621–627，Results，Fig. 2A–B",
+    "url": "https://doi.org/10.1016/j.joen.2015.01.005",
+    "role": "supplement",
+    "supplemental": true
+   },
+   {
+    "book": "Journal of Oral and Maxillofacial Pathology",
+    "title": "Immunohistochemical quantification of mast cells in inflamed and noninflamed pulp tissue",
+    "year": 2018,
+    "page": "73–77",
+    "section": "Results, Table 1 and Fig. 4",
+    "role": "supplement",
+    "doi": "10.4103/jomfp.JOMFP_206_16",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5917546/",
+    "supplemental": true
+   },
+   {
+    "book": "Oral Surgery, Oral Medicine, Oral Pathology, Oral Radiology, and Endodontology",
+    "title": "Mast cells and lymphocyte subsets in pulps from healthy and carious human teeth",
+    "year": 2007,
+    "page": "e95–e102",
+    "section": "Abstract, Results",
+    "role": "supplement",
+    "pmid": "17320429",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/17320429/",
+    "supplemental": true
    }
-  ]
+  ],
+  "dispute": {
+   "type": "condition",
+   "note": "官答 D（肥大細胞）。人類研究有的在非發炎牙髓未檢出，有的在非發炎組仍檢出少量。B 細胞則已在健康牙髓的流式細胞分析中檢出。"
+  }
  },
  "109-25": {
   "status": "partial",
@@ -10968,8 +11203,23 @@
     "url": "https://pubmed.ncbi.nlm.nih.gov/16123703/",
     "role": "supplement",
     "supplemental": true
+   },
+   {
+    "book": "Journal of Endodontics",
+    "title": "The Effects of Temperature on Sodium Hypochlorite Short-Term Stability, Pulp Dissolution Capacity, and Antimicrobial Efficacy",
+    "year": 2005,
+    "page": "670–671",
+    "section": "31(9):669–671，Tissue Dissolution Assay and Fig. 1",
+    "url": "https://www.yoursmile.ch/fileadmin/Media/80_Downloads/Publikationen/2005_Sirtes_et_al_JOE.pdf#page=3",
+    "role": "supplement",
+    "pdfPage": 3,
+    "supplemental": true
    }
-  ]
+  ],
+  "dispute": {
+   "type": "condition",
+   "note": "官答 B（45°C）。Cohen 第 12 版圖 8.48 寫 0.5%，但 Sirtes 原研究圖 1 在這個溫度測的是 1%。原圖無法驗證題目的 0.5%。"
+  }
  },
  "109-29": {
   "status": "verified",
@@ -11360,6 +11610,16 @@
     "role": "textbook",
     "page": "1134",
     "chapter": "Chapter 37: Endodontic Therapy in the Elderly Patient"
+   },
+   {
+    "book": "Pain Practice",
+    "title": "Incidence and Characteristics of Acute Referred Orofacial Pain Caused by a Posterior Single Tooth Pulpitis in an Iranian Population",
+    "year": 2014,
+    "page": "摘要",
+    "section": "Abstract；age association P > 0.05",
+    "url": "https://onlinelibrary.wiley.com/doi/full/10.1111/papr.12034",
+    "role": "supplement",
+    "supplemental": true
    }
   ]
  },
@@ -11545,9 +11805,33 @@
     "page": "38",
     "chapter": "Chapter 1: Anatomy and Morphology of Teeth and Their Root Canal Systems",
     "role": "textbook"
+   },
+   {
+    "book": "Oral Surgery, Oral Medicine, Oral Pathology",
+    "title": "Root canal anatomy of the human permanent teeth",
+    "year": 1984,
+    "page": "592",
+    "section": "Table IV, first two rows and prior publication footnote",
+    "url": "https://www.oooojournal.net/article/0030-4220(84)90085-9/fulltext",
+    "role": "supplement",
+    "supplemental": true
+   },
+   {
+    "book": "Journal of the American Dental Association",
+    "title": "Root canal anatomy of the mandibular anterior teeth",
+    "year": 1974,
+    "page": "369–371",
+    "section": "Table 2, canal configurations",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/4527223/",
+    "role": "supplement",
+    "supplemental": true
    }
   ],
-  "textbookSupport": "Ingle 7e 書頁 27–28，列出下顎犬齒及門齒的根管構型比例；新刊只對齒外齒選項提供補充。"
+  "textbookSupport": "Ingle 7e 書頁 27–28，列出下顎犬齒及門齒的根管構型比例；新刊只對齒外齒選項提供補充。",
+  "dispute": {
+   "type": "alternative",
+   "note": "官答 B。C 的 26% 與 28.1% 見於多項研究的彙整。題目點名 Vertucci，他自己的資料中，下顎正中門齒與側門齒為 30% 與 25%，因此 C 的歸屬也有誤。"
+  }
  },
  "109-40": {
   "status": "verified",
@@ -12025,6 +12309,34 @@
     "page": "201",
     "role": "textbook",
     "chapter": "Chapter 7: Dental Innervations and Pain of Pulpal Origin"
+   },
+   {
+    "book": "Ingle’s Endodontics",
+    "edition": "7",
+    "pdfPage": 226,
+    "page": "201",
+    "chapter": "Chapter 7: Dental Innervations and Pain of Pulpal Origin",
+    "section": "Table 7-1 and Distribution",
+    "role": "textbook"
+   },
+   {
+    "book": "Cohen’s Pathways of the Pulp",
+    "edition": "12",
+    "pdfPage": 536,
+    "page": "523",
+    "chapter": "13 Structure and Functions of the Dentin-Pulp Complex",
+    "section": "Sensory Nerve Fibers and Tables 13.1–13.2",
+    "role": "textbook"
+   },
+   {
+    "book": "Journal de Biologie Buccale",
+    "title": "Morphometric analysis of human pulp myelinated fibers during aging",
+    "year": 1985,
+    "page": "摘要",
+    "section": "Abstract；3,606 myelinated fibers",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/2422161/",
+    "role": "supplement",
+    "supplemental": true
    }
   ]
  },
@@ -13451,8 +13763,23 @@
     "url": "https://doi.org/10.1038/sj.bdj.2014.142",
     "role": "supplement",
     "supplemental": true
+   },
+   {
+    "book": "British Dental Journal",
+    "title": "Micro-surgical endodontics",
+    "year": 2014,
+    "page": "173",
+    "section": "Root end resection",
+    "url": "https://www.nature.com/articles/sj.bdj.2014.142.pdf#page=5",
+    "role": "supplement",
+    "pdfPage": 5,
+    "supplemental": true
    }
-  ]
+  ],
+  "dispute": {
+   "type": "alternative",
+   "note": "官答 A。D 寫的是「75% 的根尖分支」，原文的 75% 指「根尖 3 mm 內有根管變異的牙齒」。分母不同，依原文字義 D 也符合反問。"
+  }
  },
  "111-35": {
   "status": "verified",
@@ -14977,6 +15304,16 @@
     "supplemental": true,
     "url": "https://doi.org/10.1083/jcb.201512074",
     "role": "supplement"
+   },
+   {
+    "book": "International Journal of Developmental Biology",
+    "title": "Evidence for the role of the enamel knot as a control center in mammalian tooth cusp formation: non-dividing cells express growth stimulating Fgf-4 gene",
+    "year": 1994,
+    "page": "464",
+    "section": "Results: First signs of ceasing proliferation；Figs. 1–2",
+    "url": "https://ijdb.ehu.eus/article/pdf/7848830#page=2",
+    "role": "supplement",
+    "supplemental": true
    }
   ],
   "textbookSupport": "紙頁 14：初級 enamel knot 首次出現於 late bud stage，cap stage 變大，early bell stage 已看不到；直接區別 A、B 的時間意義。 紙頁 15：圖呈現初級牙釉結的訊號分子與位置隨發育變化；初次出現的精確時點在前一頁正文。",
@@ -16269,9 +16606,36 @@
     "supplemental": true,
     "url": "https://doi.org/10.1371/journal.pone.0219536",
     "role": "supplement"
+   },
+   {
+    "book": "Endodontic Topics",
+    "title": "Local anesthetic failure in endodontics: Mechanisms and Management",
+    "year": 2002,
+    "page": "32",
+    "section": "1:26–39，4. Effect of Inflammation on Blood Flow",
+    "url": "https://winnetkaendodontics.com/wp-content/uploads/2022/07/Local-anesthetic-failure-in-Enododontics-Mechanisms-and-Management.pdf#page=7",
+    "role": "supplement",
+    "pdfPage": 7,
+    "doi": "10.1034/j.1601-1546.2002.10103.x",
+    "supplemental": true
+   },
+   {
+    "book": "U.S. Food and Drug Administration",
+    "title": "2% Xylocaine Dental with Epinephrine — Prescribing Information",
+    "year": 2018,
+    "page": "2",
+    "section": "Clinical Pharmacology，Pharmacokinetics and Metabolism",
+    "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2018/021381s006lbl.pdf#page=2",
+    "role": "supplement",
+    "pdfPage": 2,
+    "supplemental": true
    }
   ],
-  "textbookSupport": "教材說明發炎部位 pH 降低，會減少能穿過神經膜的游離鹼型局麻藥，支持 A。它也指出下齒槽神經阻斷注射位置遠離發炎牙時，局部酸化不足以解釋失敗。本頁未證明 B 所稱的局麻藥代謝加速。"
+  "textbookSupport": "教材說明發炎部位 pH 降低，會減少能穿過神經膜的游離鹼型局麻藥，支持 A。它也指出下齒槽神經阻斷注射位置遠離發炎牙時，局部酸化不足以解釋失敗。本頁未證明 B 所稱的局麻藥代謝加速。",
+  "dispute": {
+   "type": "condition",
+   "note": "原卷複選 A、B。B 所說的血管擴張可加快麻藥進入血液，屬局部吸收。以 lidocaine 為例，其主要代謝部位在肝臟。"
+  }
  },
  "112-45": {
   "status": "verified",
@@ -18008,6 +18372,17 @@
     "page": "586",
     "chapter": "Chapter 20: Preparation of the Coronal and Radicular Spaces",
     "role": "textbook"
+   },
+   {
+    "book": "Journal of Dental Sciences",
+    "title": "Effect of sodium hypochlorite on conventional and heat-treated nickel-titanium endodontic rotary instruments – An in vitro study",
+    "year": 2021,
+    "page": "738–743",
+    "section": "Results／SEM figures；Discussion",
+    "url": "https://doi.org/10.1016/j.jds.2020.08.015",
+    "role": "supplement",
+    "doi": "10.1016/j.jds.2020.08.015",
+    "supplemental": true
    }
   ]
  },
@@ -20535,6 +20910,16 @@
     "page": "807",
     "section": "Local Anesthetic Agents, 1:50,000 epinephrine paragraph preceding Systemic Effects of Vasoconstrictors in Local Anesthetics",
     "role": "textbook"
+   },
+   {
+    "book": "International Endodontic Journal",
+    "title": "Plasma catecholamine and haemodynamic responses to surgical endodontic anaesthetic protocols",
+    "year": 1996,
+    "page": "37",
+    "section": "Summary, 1:100,000 and 1:50,000 arms",
+    "url": "https://doi.org/10.1111/j.1365-2591.1996.tb01357.x",
+    "role": "supplement",
+    "supplemental": true
    }
   ]
  },
@@ -23578,6 +23963,28 @@
     "supplemental": true,
     "url": "https://doi.org/10.1073/pnas.86.16.6367",
     "role": "supplement"
+   },
+   {
+    "book": "Bulletin of Tokyo Dental College",
+    "title": "Expression of Cytokeratin in Experimentally Created Inflammatory Cyst in Vivo and in Vitro",
+    "year": 2019,
+    "page": "270",
+    "section": "Figure 3, MER cell proliferation",
+    "url": "https://www.jstage.jst.go.jp/article/tdcpublication/60/4/60_2018-0059/_pdf#page=4",
+    "role": "supplement",
+    "pdfPage": 4,
+    "supplemental": true
+   },
+   {
+    "book": "Bulletin of Tokyo Dental College",
+    "title": "Expression of Cytokeratin in Experimentally Created Inflammatory Cyst in Vivo and in Vitro",
+    "year": 2019,
+    "page": "271",
+    "section": "Figures 4–5, day 1 differentiation markers",
+    "url": "https://www.jstage.jst.go.jp/article/tdcpublication/60/4/60_2018-0059/_pdf#page=5",
+    "role": "supplement",
+    "pdfPage": 5,
+    "supplemental": true
    }
   ]
  },
