@@ -3508,7 +3508,7 @@
  "106-02": {
   "status": "partial",
   "formalStatus": "partial",
-  "explanation": "選 A 為錯誤敘述。牙本質小管所占面積在牙本質與牙釉質交界處約為 1%，往牙髓方向增加，至髓腔側約為 45%；交界處並非 25%。",
+  "explanation": "官答 A。牙本質小管所占面積在 DEJ 約為 1%，近髓腔側約為 45%，A 的 25% 不符。C 的數值也有問題：齒頸部牙根約為每平方公釐 15,000 條，約 8,000 條是根尖附近的數值。",
   "references": [
    {
     "book": "Ingle’s Endodontics",
@@ -4004,6 +4004,37 @@
     "page": "11",
     "chapter": "Chapter 1: Anatomy and Morphology of Teeth and Their Root Canal Systems",
     "role": "textbook"
+   },
+   {
+    "book": "Cohen’s Pathways of the Pulp",
+    "edition": "11",
+    "page": "143",
+    "pdfPage": 161,
+    "role": "supplement",
+    "section": "上、下顎小臼齒的根尖形態及治療失敗的可能原因",
+    "supplemental": true
+   },
+   {
+    "book": "International Journal of Morphology",
+    "title": "Morphology of the Physiological Apical Foramen of Maxillary Premolars",
+    "year": 2018,
+    "page": "166",
+    "section": "Table I, maxillary second premolar root groups",
+    "url": "https://www.scielo.cl/pdf/ijmorphol/v36n1/0717-9502-ijmorphol-36-01-00164.pdf#page=3",
+    "role": "supplement",
+    "doi": "10.4067/S0717-95022018000100164",
+    "supplemental": true
+   },
+   {
+    "book": "Journal of Endodontics",
+    "title": "Effect of Different Apical Preparation Sizes on Outcome of Primary Endodontic Treatment: A Randomized Controlled Trial",
+    "year": 2012,
+    "page": "1313–1314",
+    "section": "Tables 4–5, PAI healing and regression",
+    "url": "https://www.sciencedirect.com/science/article/pii/S0099239912006061",
+    "role": "supplement",
+    "doi": "10.1016/j.joen.2012.06.024",
+    "supplemental": true
    }
   ],
   "textbookSupport": "Ingle 7e PDF 41／印刷 p.16 說明上顎第二小臼齒可有多個根尖出口，須區分主要孔與較細的副孔。",
@@ -6376,6 +6407,28 @@
     "book": "Journal of Endodontics",
     "title": "Reduction in tooth stiffness as a result of endodontic and restorative procedures",
     "year": 1989,
+    "page": "514–516",
+    "section": "Tables 1–2、Figs. 2–4；完整牙→不同開擴項目",
+    "url": "https://www.academia.edu/26698085/Reduction_in_Tooth_Stiffness_as_a_Result_of_Endodontic_and_Restorative_Procedures",
+    "role": "supplement",
+    "doi": "10.1016/S0099-2399(89)80191-8",
+    "supplemental": true
+   },
+   {
+    "book": "Quintessence International",
+    "title": "Biomechanical considerations for the restoration of endodontically treated teeth: a systematic review of the literature—Part 1. Composition and micro- and macrostructure alterations",
+    "year": 2007,
+    "page": "735–736",
+    "section": "Fracture resistance and tooth stiffness；Fig. 1 B、D",
+    "url": "https://access.archive-ouverte.unige.ch/access/metadata/be9fba13-523b-4bb9-b602-2118e4e81560/download#page=4",
+    "role": "supplement",
+    "pmid": 17873980,
+    "supplemental": true
+   },
+   {
+    "book": "Journal of Endodontics",
+    "title": "Reduction in tooth stiffness as a result of endodontic and restorative procedures",
+    "year": 1989,
     "page": "514",
     "section": "Original full-article mirror, Table 1",
     "url": "https://www.academia.edu/26698085/Reduction_in_Tooth_Stiffness_as_a_Result_of_Endodontic_and_Restorative_Procedures",
@@ -6390,6 +6443,29 @@
     "section": "Author-uploaded original full text, Table 1",
     "url": "https://www.researchgate.net/publication/298899189_Fracture_resistance_of_endodontically_treated_mandibular_first_molars_with_conservative_access_cavity_and_different_restorative_techniques_An_in_vitro_study",
     "role": "supplement",
+    "supplemental": true
+   },
+   {
+    "book": "Journal of Endodontics",
+    "title": "Reduction in tooth stiffness as a result of endodontic and restorative procedures",
+    "year": 1989,
+    "page": "514–515",
+    "section": "Table 1 與 Discussion 引用 Carter #6",
+    "url": "https://www.academia.edu/26698085/Reduction_in_Tooth_Stiffness_as_a_Result_of_Endodontic_and_Restorative_Procedures",
+    "role": "supplement",
+    "doi": "10.1016/S0099-2399(89)80191-8",
+    "supplemental": true
+   },
+   {
+    "book": "Journal of Biomechanics",
+    "title": "Punch shear testing of extracted vital and endodontically treated teeth",
+    "year": 1983,
+    "page": "841",
+    "section": "原刊摘要：離體牙本質片的沖切試驗",
+    "url": "https://www.sciencedirect.com/science/article/abs/pii/0021929083900088",
+    "role": "supplement",
+    "doi": "10.1016/0021-9290(83)90008-8",
+    "pmid": 6643522,
     "supplemental": true
    },
    {
@@ -6412,6 +6488,28 @@
     "role": "supplement",
     "doi": "10.18502/jcr.v13i3.23107",
     "supplemental": true
+   },
+   {
+    "book": "Journal of Endodontics",
+    "title": "Reduction in tooth stiffness as a result of endodontic and restorative procedures",
+    "year": 1989,
+    "page": "514–516",
+    "section": "Table 2 與 Results：two-surface cavity",
+    "url": "https://www.academia.edu/26698085/Reduction_in_Tooth_Stiffness_as_a_Result_of_Endodontic_and_Restorative_Procedures",
+    "role": "supplement",
+    "doi": "10.1016/S0099-2399(89)80191-8",
+    "supplemental": true
+   },
+   {
+    "book": "Operative Dentistry",
+    "title": "Effect of Prepared Cavities on the Strength of Teeth",
+    "year": 1981,
+    "page": "4",
+    "section": "Table 2；完整、OCC 與 MOD 的破裂力",
+    "url": "https://operative-dentistry.kglmeridian.com/downloadpdf/view/journals/odnt/6/1/article-p1.pdf#page=6",
+    "role": "supplement",
+    "pmid": 6941225,
+    "supplemental": true
    }
   ],
   "textbookSupport": "Cohen 12e p.872 所引 5% 為剛性變化。",
@@ -6429,7 +6527,7 @@
  "106-46": {
   "status": "verified",
   "formalStatus": "partial",
-  "explanation": "官答 D。Cohen 第 945 頁表 25.2 將牙髓來源列為菌種較少，牙周來源列為菌相較複雜。考後的組合病灶研究比較 12 組根管與牙周囊袋，圖 3 顯示兩處的多樣性有別，牙周囊袋的物種數較高。這項結果支持 D 的方向寫反，但樣本限於有組合病灶的牙。 A 至 C 都要連同病程、牙骨質完整性與根尖血供來讀。",
+  "explanation": "官答 D。Cohen 第 945 頁表 25.2 將牙髓來源列為菌種較少，牙周來源列為菌相較複雜。考後的組合病灶研究比較 12 組根管與牙周囊袋，圖 3 顯示兩處的多樣性有別，牙周囊袋檢出的操作分類單元（OTU）較多。這項結果支持 D 的方向寫反，但樣本限於有組合病灶的牙。 A 至 C 需合併病程、牙骨質完整性與根尖血供判讀。",
   "references": [
    {
     "book": "Ingle’s Endodontics",
@@ -7293,6 +7391,16 @@
     "doi": "10.1016/0030-4220(93)90073-D",
     "pmid": "8247504",
     "supplemental": true
+   },
+   {
+    "book": "Ingle’s Endodontics",
+    "edition": "6",
+    "page": "1208",
+    "pdfPage": 47,
+    "section": "Retreatment and restoration／冠方或釘柱旁持續滲漏時的根尖手術結果",
+    "chapter": "Chapter 32: Treatment Outcome: The Potential for Healing and Retained Function",
+    "supplemental": true,
+    "role": "supplement"
    }
   ],
   "dispute": {
@@ -8926,6 +9034,27 @@
     "role": "supplement",
     "pdfPage": 4,
     "doi": "10.1016/j.joen.2017.04.025",
+    "supplemental": true
+   },
+   {
+    "book": "Universidad Nacional Mayor de San Marcos，牙醫學位論文",
+    "title": "Efectividad antibacteriana del uso alternado de dos soluciones de gluconato de clorhexidina al 0.12% y 2% con hipoclorito de sodio al 5.25% en el tratamiento de conductos radiculares",
+    "year": 2008,
+    "page": "77–78",
+    "section": "Results、Table 4.7，兩組第 7 天的比較",
+    "url": "https://cybertesis.unmsm.edu.pe/backend/api/core/bitstreams/3965ce59-1cc5-4641-8a82-2a04e2b86486/content#page=85",
+    "role": "supplement",
+    "supplemental": true
+   },
+   {
+    "book": "Journal of Endodontics",
+    "title": "Residual antimicrobial activity after canal irrigation with chlorhexidine",
+    "year": 1997,
+    "page": "230",
+    "section": "Table 1、Figure 2；離體殘留抑菌",
+    "url": "https://www.angelofreireendodontia.com.br/conteudo/dow/001/arq/000102.pdf#page=2",
+    "role": "supplement",
+    "doi": "10.1016/S0099-2399(97)80052-0",
     "supplemental": true
    }
   ]
@@ -10754,9 +10883,9 @@
   }
  },
  "108-06": {
-  "status": "verified",
+  "status": "partial",
   "formalStatus": "verified",
-  "explanation": "根尖囊腫相關牙齒常可見根管內生物膜；所引資料顯示其出現率為95%，因此「沒有關係」是錯誤敘述。",
+  "explanation": "官答 B。與根尖囊腫相關的牙齒有 95% 可見根管內生物膜。A 的 80% 則是未治療樣本中在根尖段檢出生物膜的牙根比例，不能解讀為生物膜的空間分布比例。",
   "references": [
    {
     "book": "Cohen’s Pathways of the Pulp",
@@ -10826,7 +10955,14 @@
     "doi": "10.1016/j.joen.2017.12.005",
     "supplemental": true
    }
-  ]
+  ],
+  "dispute": {
+   "type": "alternative",
+   "note": "官答 B。A 也把百分比的分母寫反：80% 指 64 個未治療的病變牙根中，有 51 個在根尖段檢出生物膜。原研究未量測全部生物膜有幾成位於根尖段。",
+   "refs": [
+    1
+   ]
+  }
  },
  "108-07": {
   "status": "verified",
@@ -11226,7 +11362,7 @@
  "108-12": {
   "status": "verified",
   "formalStatus": "verified",
-  "explanation": "蜂窩性組織炎需要建立有效的引流通道。切口應考量腫脹的低位與周圍解剖構造，不能一律在腫脹最大處平行切開，因此 B 錯誤。",
+  "explanation": "官答 B。Cohen 第 748 頁說的是波動感最明顯處，並在這個情境列縱向切口。原卷寫「腫脹最大處平行做一切線」，沒有交代平行於哪個構造；腫脹最大處也未必就是波動感最明顯處。",
   "references": [
    {
     "book": "Cohen’s Pathways of the Pulp",
@@ -11328,6 +11464,15 @@
     "doi": "10.1016/j.adaj.2023.10.009",
     "role": "supplement",
     "supplemental": true
+   },
+   {
+    "book": "Cohen’s Pathways of the Pulp",
+    "edition": "12",
+    "page": "748",
+    "pdfPage": 761,
+    "section": "Chapter 19／Incision for Drainage、Fig. 19.6",
+    "role": "textbook",
+    "chapter": "19 Management of Endodontic Emergencies"
    }
   ]
  },
@@ -12348,9 +12493,9 @@
   ]
  },
  "108-30": {
-  "status": "verified",
+  "status": "partial",
   "formalStatus": "verified",
-  "explanation": "治療後仍有根尖周圍炎的根管，常檢出糞腸球菌（E. faecalis）。它能適應根管封填後的不利環境，並可在長期缺乏養分後恢復生長，因此選 B。常被檢出不等於已證實它是所有治療失敗的主因。",
+  "explanation": "官答 B。原卷問的是「常見」，並未寫「最常見」。第 5 版《Principles and Practice》第 44 頁表 3.2 中，B、C、D 分別為 77%、55%、23%，皆曾檢出。A 另有菌名拼寫差異。 檢出某菌也不能單獨證明它造成該病例的治療失敗。",
   "references": [
    {
     "book": "Cohen’s Pathways of the Pulp",
@@ -12402,8 +12547,47 @@
     "supplemental": true,
     "url": "https://doi.org/10.1016/j.joen.2022.01.016",
     "role": "supplement"
+   },
+   {
+    "book": "Endodontics: Principles and Practice",
+    "edition": "5",
+    "page": "44",
+    "pdfPage": 56,
+    "role": "supplement",
+    "section": "Table 3.2／治療後有根尖周圍炎的根管，菌種檢出百分比",
+    "supplemental": true
+   },
+   {
+    "book": "International Journal of Systematic and Evolutionary Microbiology",
+    "title": "Dialister invisus sp. nov., isolated from the human oral cavity",
+    "year": 2003,
+    "page": "1937",
+    "section": "Species description",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/14657126/",
+    "role": "supplement",
+    "supplemental": true
+   },
+   {
+    "book": "Iranian Journal of Microbiology",
+    "title": "Identification of microorganisms in persistent/secondary endodontic infections with respect to clinical and radiographic findings: bacterial culture and molecular detection",
+    "year": 2019,
+    "page": "124",
+    "section": "Table 4, size of periapical lesions",
+    "url": "https://publish.kne-publishing.com/index.php/IJM/article/download/1073/736/#page=5",
+    "role": "supplement",
+    "supplemental": true
    }
-  ]
+  ],
+  "dispute": {
+   "type": "alternative",
+   "note": "官答 B。原卷問的是「常見」，並未寫「最常見」。第 5 版《Principles and Practice》第 44 頁表 3.2 中，B、C、D 分別為 77%、55%、23%，皆曾檢出。A 另有菌名拼寫差異。",
+   "refs": [
+    4,
+    5,
+    6,
+    0
+   ]
+  }
  },
  "108-31": {
   "status": "verified",
@@ -15531,7 +15715,7 @@
  "109-30": {
   "status": "partial",
   "formalStatus": "partial",
-  "explanation": "官方選 A（merging type）。Gao、Fan 等用離體牙的序列 micro-CT 建立三維分類。Fig. 3A1–A3 的匯合型在根尖孔前是一條主要根管，冠方或中段仍可見不同程度的分隔；Fig. 2 是橫切面量測示意。原卷單張根尖片只顯示根充影像向根尖收攏，與 A 相容。影像重疊無法顯示根管在各深度的實際匯流，也未能確認這張片是該研究原圖。逐圖核對 Gao、Fan 等 2006 年原著，圖 1–3 是離體牙的三維重建與切面，沒有這張可見鄰牙的臨床術後根尖片。",
+  "explanation": "官答 A（merging type）。Gao、Fan 等 2006 年以 micro-CT 重建，圖 3A1–A3 的根管在根尖孔前匯合。臨床可對照 Wang 等第 163 頁圖 4e–h：四種髓室底形態的術後片，都可歸入放射影像匯合型。題片外觀與 A 相容，但單張投影無法確認各深度的三維連通。 原卷使用的臨床片不在題幹點名的 2006 年原著圖 1–3 內。",
   "references": [
    {
     "book": "Cohen’s Pathways of the Pulp",
@@ -15598,6 +15782,17 @@
     "pmid": "17055907",
     "url": "https://doi.org/10.1016/j.joen.2006.05.014",
     "role": "supplement"
+   },
+   {
+    "book": "International Journal of Oral Science",
+    "title": "Incidence of C-shaped root canal systems in mandibular second molars in the native Chinese population by analysis of clinical methods",
+    "year": 2012,
+    "doi": "10.1038/ijos.2012.42",
+    "page": "162–163",
+    "section": "Figures 1、3、4e–h 及 Table 1／放射分類與四種不同髓室底形態的術後對照",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3464989/#fig4",
+    "role": "supplement",
+    "supplemental": true
    },
    {
     "book": "Journal of Endodontics",
@@ -17038,7 +17233,7 @@
  "111-04": {
   "status": "partial",
   "formalStatus": "partial",
-  "explanation": "這張片與 109 年第 30 題使用同一張放射線影像。圖中已充填的臼齒顯出一個向根尖收束的不透光輪廓，與官方答案 A 的 merging type 相容。Cohen Fig. 7.84A 是 Gao、Fan 等人 2006 年的 micro-CT 三維分類圖，顯示匯合型，B、C 則分別為對稱型與不對稱型。原卷單一投影中的充填影像有重疊，無法沿根追出兩條管道的實際匯流，亦未確認題片出自該研究。逐圖核對 Gao、Fan 等 2006 年原著，圖 1–3 是離體牙的三維重建與切面，沒有這張可見鄰牙的臨床術後根尖片。",
+  "explanation": "官答 A（merging type）。Gao、Fan 等 2006 年以 micro-CT 重建，圖 3A1–A3 的根管在根尖孔前匯合。臨床可對照 Wang 等第 163 頁圖 4e–h：四種髓室底形態的術後片，都可歸入放射影像匯合型。題片外觀與 A 相容，但單張投影無法確認各深度的三維連通。 原卷使用的臨床片不在題幹點名的 2006 年原著圖 1–3 內。",
   "references": [
    {
     "book": "Cohen’s Pathways of the Pulp",
@@ -17103,6 +17298,17 @@
     "pmid": "17055907",
     "url": "https://doi.org/10.1016/j.joen.2006.05.014",
     "role": "supplement"
+   },
+   {
+    "book": "International Journal of Oral Science",
+    "title": "Incidence of C-shaped root canal systems in mandibular second molars in the native Chinese population by analysis of clinical methods",
+    "year": 2012,
+    "doi": "10.1038/ijos.2012.42",
+    "page": "162–163",
+    "section": "Figures 1、3、4e–h 及 Table 1／放射分類與四種不同髓室底形態的術後對照",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3464989/#fig4",
+    "role": "supplement",
+    "supplemental": true
    },
    {
     "book": "Journal of Endodontics",
@@ -19006,9 +19212,42 @@
     "chapter": "Chapter 36: Endodontic–Periodontal Interrelationships"
    },
    {
+    "book": "European Endodontic Journal",
+    "title": "Histopathological Investigation of Dental Pulp Reactions Related to Periodontitis",
+    "year": 2021,
+    "doi": "10.14744/eej.2021.96268",
+    "pmid": "34650012",
+    "page": "166",
+    "section": "Table 1／Fibrosis in severe periodontitis and controls",
+    "url": "https://pdf.journalagent.com/eurendodj/pdfs/EEJ_6_2_164_169.pdf#page=3",
+    "role": "supplement",
+    "supplemental": true
+   },
+   {
+    "book": "Compendium of Continuing Education in Dentistry",
+    "title": "Histopathologic Changes in Dental Pulp of Teeth with Chronic Periodontitis",
+    "year": 2014,
+    "page": "344–351",
+    "section": "Histologic Evaluation, Fig. 2 and apical-root-half results",
+    "url": "https://compendiumlive.com/2014/05/histopathologic-changes-in-dental-pulp-of-teeth-with-chronic-periodontitis/",
+    "role": "supplement",
+    "supplemental": true
+   },
+   {
+    "book": "ISRN Dentistry",
+    "title": "Histopathological Features of Dental Pulp in Teeth with Different Levels of Chronic Periodontitis Severity",
+    "year": 2012,
+    "page": "271350",
+    "section": "§3.2, Group 2–3, Figs. 2–3",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3346691/#sec3",
+    "role": "supplement",
+    "doi": "10.5402/2012/271350",
+    "supplemental": true
+   },
+   {
     "book": "Journal of advanced periodontology & implant dentistry",
     "title": "Histological characteristics of dental pulp in teeth with periodontal problems and healthy teeth",
-    "year": 2022,
+    "year": 2023,
     "page": "10-14",
     "doi": "10.34172/japid.2023.005",
     "url": "https://pubmed.ncbi.nlm.nih.gov/37645556/",
@@ -19269,10 +19508,11 @@
    {
     "book": "Seltzer and Bender’s Dental Pulp",
     "edition": "2002",
-    "chapter": "PulpAs a Connective Tissue",
+    "chapter": "Chapter 5: Pulp As a Connective Tissue",
     "pdfPage": 120,
     "supplemental": true,
-    "role": "supplement"
+    "role": "supplement",
+    "page": "110"
    },
    {
     "book": "Cohen’s Pathways of the Pulp",
@@ -19422,6 +19662,15 @@
     "url": "https://bradent.ro/wp-content/uploads/2014/03/Root-canal-morphology-by-Frank-J.-Vertucci.pdf#page=3",
     "role": "supplement",
     "pdfPage": 3,
+    "supplemental": true
+   },
+   {
+    "book": "Cohen’s Pathways of the Pulp",
+    "edition": "10",
+    "page": "139",
+    "pdfPage": 156,
+    "role": "supplement",
+    "section": "Figure 7-6 A–C／圖 B 的分母是主根管發出側枝的牙齒",
     "supplemental": true
    }
   ],
@@ -19863,7 +20112,7 @@
   "textbookSupport": "Cohen 12e 書頁 25、851；Ingle 7e 書頁 401 列未治療牙 VRF 的 Chan 原研究。"
  },
  "112-01": {
-  "status": "verified",
+  "status": "partial",
   "formalStatus": "verified",
   "explanation": "鑽石鑽針修磨骨質效率較低，且容易被骨屑堵塞、妨礙冷卻液接觸切削面，增加發熱與發炎並減緩癒合，因此 B 所述不正確。修骨宜使用圓型鑽針，配合冷卻與輕柔的刷動。",
   "references": [
@@ -19926,7 +20175,17 @@
     "url": "https://doi.org/10.3109/02844318409052849",
     "role": "supplement"
    }
-  ]
+  ],
+  "dispute": {
+   "type": "condition",
+   "note": "官答 B。C 的 44–47°C 不是已證實的人體臨界值。Eriksson 與 Albrektsson 的兔骨試驗同樣加熱一分鐘，47°C 和 50°C 降低骨形成，44°C 沒有達到顯著差異。",
+   "refs": [
+    1,
+    2,
+    3,
+    4
+   ]
+  }
  },
  "112-02": {
   "status": "verified",
@@ -20800,6 +21059,38 @@
     "supplemental": true,
     "url": "https://doi.org/10.1177/154411130401500604",
     "role": "supplement"
+   },
+   {
+    "book": "Ingle’s Endodontics",
+    "edition": "6",
+    "page": "310",
+    "pdfPage": 2,
+    "section": "Figures 1–2／少數病灶上皮內襯的來源",
+    "chapter": "Chapter 8: Non-Microbial Endodontic Disease",
+    "supplemental": true,
+    "role": "supplement"
+   },
+   {
+    "book": "Journal of Dental Research",
+    "title": "Expression of Keratinocyte Growth Factor in Periapical Lesions",
+    "year": 1996,
+    "page": "1660–1661",
+    "section": "Results, Figs. 1–4",
+    "url": "https://deepblue.lib.umich.edu/bitstream/handle/2027.42/66683/10.1177_00220345960750090701.pdf?sequence=2#page=3",
+    "doi": "10.1177/00220345960750090701",
+    "role": "supplement",
+    "supplemental": true
+   },
+   {
+    "book": "Bulletin of Tokyo Dental College",
+    "title": "Expression of Cytokeratin in Experimentally Created Inflammatory Cyst in Vivo and in Vitro",
+    "year": 2019,
+    "page": "270–271",
+    "section": "In vitro Results, Figs. 3–5",
+    "url": "https://www.jstage.jst.go.jp/article/tdcpublication/60/4/60_2018-0059/_pdf#page=4",
+    "doi": "10.2209/tdcpublication.2018-0059",
+    "role": "supplement",
+    "supplemental": true
    },
    {
     "book": "Journal of Oral Pathology",
@@ -22025,6 +22316,15 @@
     "url": "https://suffolkrootcanal.co.uk/wp-content/uploads/2015/04/Harrsion-and-Jurosky.pdf#page=1",
     "role": "supplement",
     "pdfPage": 1,
+    "supplemental": true
+   },
+   {
+    "book": "Cohen’s Pathways of the Pulp",
+    "edition": "11",
+    "page": "393",
+    "pdfPage": 429,
+    "role": "supplement",
+    "section": "Healing of hard tissue／早期骨形成時點",
     "supplemental": true
    }
   ],
