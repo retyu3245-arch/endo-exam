@@ -2017,8 +2017,34 @@
     "supplemental": true,
     "url": "https://doi.org/10.1016/j.joen.2018.11.003",
     "role": "supplement"
+   },
+   {
+    "book": "Cohen’s Pathways of the Pulp",
+    "title": "Cleaning and Shaping of the Root Canal System",
+    "edition": "12",
+    "year": 2021,
+    "page": "274",
+    "pdfPage": 287,
+    "section": "Figure 8.48",
+    "role": "textbook",
+    "chapter": "8 Cleaning and Shaping of the Root Canal System"
+   },
+   {
+    "book": "Journal of Endodontics",
+    "title": "The Effects of Temperature on Sodium Hypochlorite Short-Term Stability, Pulp Dissolution Capacity, and Antimicrobial Efficacy",
+    "year": 2005,
+    "page": "670–671",
+    "section": "Tissue Dissolution Assay and Results; Figure 1",
+    "url": "https://www.yoursmile.ch/fileadmin/Media/80_Downloads/Publikationen/2005_Sirtes_et_al_JOE.pdf",
+    "doi": "10.1097/01.don.0000153846.62144.d2",
+    "role": "supplement",
+    "supplemental": true
    }
-  ]
+  ],
+  "dispute": {
+   "type": "condition",
+   "note": "官答 A。B 的 0.5% 見 Cohen 第 12 版圖 8.48，但圖說所引原始研究在 45°C 測的是 1% NaOCl。"
+  }
  },
  "105-45": {
   "status": "verified",
@@ -3804,6 +3830,28 @@
     "page": "450",
     "role": "textbook",
     "chapter": "21 - Adjunctive Procedures"
+   },
+   {
+    "book": "Cohen’s Pathways of the Pulp",
+    "title": "Periradicular Surgery",
+    "edition": "12",
+    "year": 2021,
+    "page": "452",
+    "pdfPage": 465,
+    "section": "Factors related to prognosis, lesion diameter",
+    "role": "textbook",
+    "chapter": "11 Periradicular Surgery"
+   },
+   {
+    "book": "Saudi Dental Journal",
+    "title": "The use of guided tissue regeneration in endodontic Microsurgery: Setting a threshold",
+    "year": 2024,
+    "page": "461–465",
+    "section": "Table 3 and Results, modeled CBCT lesion depth and height",
+    "url": "https://link.springer.com/article/10.1016/j.sdentj.2023.12.005",
+    "doi": "10.1016/j.sdentj.2023.12.005",
+    "role": "supplement",
+    "supplemental": true
    }
   ]
  },
@@ -5823,6 +5871,17 @@
     "doi": "10.1111/j.1365-2591.2011.01873.x",
     "pmid": "21366627",
     "url": "https://www.aae.org/specialty/wp-content/uploads/sites/2/2017/07/ngnonsurgicaloutcomestoothsurvival.pdf#page=11",
+    "role": "supplement",
+    "supplemental": true
+   },
+   {
+    "book": "Journal of Endodontics",
+    "title": "Treatment Outcome in Endodontics: The Toronto Study—Phases 3 and 4: Orthograde Retreatment",
+    "year": 2008,
+    "page": "132–135",
+    "section": "Intervention, Table 1 variables, Table 2 and Table 4 predictive results",
+    "url": "https://hodsollhousedental.co.uk/wp-content/uploads/2014/01/de-chevigny-phase-3-and-4-retreatment.pdf",
+    "doi": "10.1016/j.joen.2007.11.003",
     "role": "supplement",
     "supplemental": true
    }
@@ -9331,9 +9390,23 @@
     "page": "712",
     "chapter": "Chapter 22: Obturation of the Radicular Spaces",
     "role": "textbook"
+   },
+   {
+    "book": "Journal of Endodontics",
+    "title": "The morphologic characteristics of the distolingual roots of mandibular first molars in a Taiwanese population",
+    "year": 2009,
+    "page": "643",
+    "section": "Abstract；Methods and Results",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/19410075/",
+    "role": "supplement",
+    "supplemental": true
    }
   ],
-  "textbookSupport": "Ingle 7e 書頁 35 區分 radix entomolaris 與 radix paramolaris，支持 B 錯。"
+  "textbookSupport": "Ingle 7e 書頁 35 區分 radix entomolaris 與 radix paramolaris，支持 B 錯。",
+  "dispute": {
+   "type": "alternative",
+   "note": "官答 B 的牙根名稱確實有誤。若將 C 的 10.1–26.8% 視為全亞洲的完整範圍，考前研究也有超出上下限的樣本。"
+  }
  },
  "108-40": {
   "status": "verified",
@@ -11065,9 +11138,9 @@
   ]
  },
  "109-32": {
-  "status": "verified",
+  "status": "partial",
   "formalStatus": "verified",
-  "explanation": "轉移痛可能讓疼痛位置與真正來源不同；下顎大臼齒的疼痛可轉移至上顎大臼齒，因此不能只憑患者指出的牙位判定來源。",
+  "explanation": "下顎後牙的疼痛可能轉移到上顎後牙，符合官答 C。B 也有直接依據。前牙冷刺激實驗記錄到跨中線轉移，Harris 的病例中，右下側門齒根尖病灶引起患者自覺的左下第一大臼齒疼痛。這些資料支持跨中線的可能性，未提供其臨床發生率。",
   "references": [
    {
     "book": "Cohen’s Pathways of the Pulp",
@@ -11095,9 +11168,33 @@
     "role": "textbook",
     "page": "30",
     "chapter": "1 Diagnosis"
+   },
+   {
+    "book": "Journal of Dental Research",
+    "title": "Accuracy of Localization of Pulpal Pain on Cold Stimulation",
+    "year": 1985,
+    "page": "1155",
+    "section": "Abstract；upper and lower anterior teeth；cross-midline referral",
+    "url": "https://journals.sagepub.com/doi/10.1177/00220345850640091301",
+    "role": "supplement",
+    "supplemental": true
+   },
+   {
+    "book": "The Journal of the American Dental Association",
+    "title": "Endodontic Pain Referred Across the Midline: Report of Case",
+    "year": 1973,
+    "page": "1240",
+    "section": "Publisher case summary；right mandibular lateral incisor to left first molar",
+    "url": "https://www.sciencedirect.com/science/article/pii/S000281777376044X",
+    "role": "supplement",
+    "supplemental": true
    }
   ],
-  "textbookSupport": "Cohen 12e 書頁 119：後牙轉移痛模式，包含上下顎同側後牙及耳旁疼痛。"
+  "textbookSupport": "Cohen 12e 書頁 119：後牙轉移痛模式，包含上下顎同側後牙及耳旁疼痛。",
+  "dispute": {
+   "type": "alternative",
+   "note": "官答 C。B 只問前牙痛是否「可能」轉移到對側，冷刺激實驗與臨床病例皆有記錄。"
+  }
  },
  "109-33": {
   "status": "verified",
@@ -11786,9 +11883,23 @@
     "url": "https://www.aeroc.org.tw/publications/magazine/2025021601/3.%E9%BD%92%E5%A4%96%E9%BD%92%E5%90%88%E4%BD%B5%E6%A0%B9%E5%B0%96%E5%91%A8%E5%9C%8D%E7%82%8E%E8%88%87%E9%96%8B%E6%94%BE%E5%9E%8B%E6%A0%B9%E5%B0%96%E4%B9%8B%E6%B2%BB%E7%99%82%E7%AD%96%E7%95%A5-%E5%85%A9%E4%BE%8B%E7%97%85%E4%BE%8B%E5%A0%B1%E5%91%8A.pdf",
     "role": "supplement",
     "supplemental": true
+   },
+   {
+    "book": "American Association of Endodontists",
+    "title": "AAE Clinical Considerations for a Regenerative Procedure",
+    "year": 2016,
+    "page": "2",
+    "section": "Follow-up；Primary / Secondary / Tertiary goals，2016-06-08 修訂",
+    "url": "https://www.aae.org/specialty/wp-content/uploads/sites/2/2017/06/currentregenerativeendodonticconsiderations.pdf#page=2",
+    "role": "supplement",
+    "supplemental": true
    }
   ],
-  "textbookSupport": "Cohen 12e 書頁 823 採 REP 三層目標：症狀與癒合為首要，畸根持續成熟為次要、感覺反應為第三層。"
+  "textbookSupport": "Cohen 12e 書頁 823 採 REP 三層目標：症狀與癒合為首要，畸根持續成熟為次要、感覺反應為第三層。",
+  "dispute": {
+   "type": "condition",
+   "note": "官答 C。AAE 把根壁增厚或根長增加列為次要目標，因此 B 也無須在每一例達成。A 的「完全癒合」也比指引的「有骨癒合證據」更嚴格。"
+  }
  },
  "109-49": {
   "status": "verified",
@@ -12341,7 +12452,11 @@
     "page": "50",
     "chapter": "2 Radiographic Interpretation"
    }
-  ]
+  ],
+  "dispute": {
+   "type": "alternative",
+   "note": "原卷問錯誤敘述，官答 B。但 frontal 與 coronal 都是冠狀面。A 的中文「毫西弗」與括號內的微西弗（μSv）相差 1,000 倍，依文字或符號判讀會得到不同結果。"
+  }
  },
  "111-13": {
   "status": "partial",
@@ -14864,7 +14979,11 @@
     "role": "supplement"
    }
   ],
-  "textbookSupport": "紙頁 14：初級 enamel knot 首次出現於 late bud stage，cap stage 變大，early bell stage 已看不到；直接區別 A、B 的時間意義。 紙頁 15：圖呈現初級牙釉結的訊號分子與位置隨發育變化；初次出現的精確時點在前一頁正文。"
+  "textbookSupport": "紙頁 14：初級 enamel knot 首次出現於 late bud stage，cap stage 變大，early bell stage 已看不到；直接區別 A、B 的時間意義。 紙頁 15：圖呈現初級牙釉結的訊號分子與位置隨發育變化；初次出現的精確時點在前一頁正文。",
+  "dispute": {
+   "type": "condition",
+   "note": "官答 B（帽蓋期）。若「出現」指最早可辨識的徵象，Ingle 圖 2-1B 與其他指定教材亦支持 A（蕾期末）。"
+  }
  },
  "112-14": {
   "status": "verified",
@@ -16680,7 +16799,11 @@
     "role": "textbook",
     "chapter": "12 - Root Canal Anatomy"
    }
-  ]
+  ],
+  "dispute": {
+   "type": "credit",
+   "note": "113 年修正版原卷第 2 頁註明「ABCD 均給分」。這是單選題，選任何一項都給分。"
+  }
  },
  "113-06": {
   "status": "verified",
@@ -17728,7 +17851,11 @@
     "section": "Cone-beam Computed Tomography，scan time 與 exposure time",
     "role": "textbook"
    }
-  ]
+  ],
+  "dispute": {
+   "type": "credit",
+   "note": "113 年修正版原卷第 5 頁接受 C 或 D，單選其中一項即可得分。"
+  }
  },
  "113-23": {
   "status": "verified",
@@ -18265,6 +18392,27 @@
     "pdfPage": 1053,
     "page": "1028",
     "chapter": "Chapter 33: Outcomes of Endodontic Therapy",
+    "role": "textbook"
+   },
+   {
+    "book": "Acta Stomatologica Croatica",
+    "title": "Partial Pulpotomy in Crown-Fractured Incisors – Results 3 to 15 Years After Treatment",
+    "year": 1993,
+    "page": "168、171",
+    "section": "Table 1；Results：≤72 versus >72 hours",
+    "url": "https://hrcak.srce.hr/file/147154#page=2",
+    "role": "supplement",
+    "pdfPage": 2,
+    "supplemental": true
+   },
+   {
+    "book": "Ingle’s Endodontics",
+    "edition": "7",
+    "pdfPage": 1055,
+    "page": "1030",
+    "chapter": "Chapter 33: Outcomes of Endodontic Therapy",
+    "title": "Ingle’s Endodontics",
+    "section": "Chapter 33: Outcomes of Endodontic Therapy",
     "role": "textbook"
    }
   ]
@@ -19686,7 +19834,11 @@
     "page": "178",
     "chapter": "Chapter 7 Bone-Resorbing Osteoclasts"
    }
-  ]
+  ],
+  "dispute": {
+   "type": "condition",
+   "note": "官答 D 寫作 IGF-β。破骨細胞研究中抑制分化的因子是 IFN-β。原卷用字不同，目前沒有可確認命題原意的勘誤。"
+  }
  },
  "114-14": {
   "status": "verified",
@@ -20091,7 +20243,11 @@
     "role": "supplement",
     "supplemental": true
    }
-  ]
+  ],
+  "dispute": {
+   "type": "condition",
+   "note": "官答 B（腭側）。原卷第 7 頁的兩張影像未標示管球移向，讀者無法只靠圖面位移獨立驗證頰、腭側。"
+  }
  },
  "114-24": {
   "status": "verified",
@@ -23936,6 +24092,10 @@
     "url": "https://www.aapd.org/globalassets/media/policies_guidelines/e_iadt-avulsion.pdf#page=5",
     "role": "society"
    }
-  ]
+  ],
+  "dispute": {
+   "type": "edition",
+   "note": "官答 B、C、D。針對開放根尖且口外乾燥逾 60 分鐘的再植牙，不同年代的指引對根管治療時機有不同建議。"
+  }
  }
 }

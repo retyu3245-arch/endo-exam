@@ -537,7 +537,8 @@ function evidenceContent(id) {
     : supportingNotice("evidence", "詳解") || '<p class="explanation-copy">這題的詳解尚待核對。</p>';
   return `<h3 id="evidence-heading" tabindex="-1">詳解 ${status ? `<span class="evidence-status">${formalStatus ? "綜合查證 · " : ""}${status}</span>` : ""}</h3>
     ${formalStatus ? `<p class="source-note formal-status">指定書目查證 · ${formalStatus}</p>` : ""}
-    ${copy}`;
+      ${entry.dispute ? `<p class="production"><strong>${escape(disputeTypes[entry.dispute.type])}</strong>　${escape(entry.dispute.note)}</p>` : ""}
+      ${copy}`;
 }
 
 function explanation(question, session) {
@@ -556,6 +557,10 @@ function explanation(question, session) {
 }
 
 function refreshSupportingContent(name) {
+  if (name === "evidence" && location.hash === "#disputes") {
+    render();
+    return;
+  }
   const panel = main.querySelector(".explanation");
   if (!panel) return;
   const id = panel.dataset.questionId;
@@ -755,11 +760,33 @@ function renderMine() {
     </section>`;
 }
 
-function renderInspection(id) {
+const disputeTypes = {
+  credit: "原卷特殊給分",
+  alternative: "其他選項也有文獻依據",
+  condition: "題意或條件影響判讀",
+  edition: "不同版本的建議有別",
+};
+
+function renderDisputes() {
+  const heading = '<section class="page-title"><h1>爭議題與特殊給分</h1></section>';
+  if (supportingData.evidence.status !== "ready") return heading + supportingNotice("evidence", "爭議題");
+  const groups = Object.entries(disputeTypes).map(([key, label]) => {
+    const rows = [...questions.values()].filter(q => evidence[q.id]?.dispute?.type === key);
+    if (!rows.length) return "";
+    return `<section><h2>${label}</h2><ul class="panel entry-list">${rows.map(q =>
+      `<li><a href="#disputes/${q.id}" class="entry"><span class="entry-main">
+      <span class="entry-meta">${questionNumber(q)}</span><span>${escape(evidence[q.id].dispute.note)}</span>
+      </span><span aria-hidden="true">›</span></a></li>`).join("")}</ul></section>`;
+  });
+  return heading + groups.join("");
+}
+
+function renderInspection(id, fromDisputes = false) {
   const question = questions.get(id);
   if (!question) return `<section class="panel empty"><p>找不到這一題。</p><a href="#home">回到題庫</a></section>`;
-  const back = reviewFilter === "wrong" || reviewFilter === "resolved" ? "review" : "mine";
-  return `<div class="inspection"><a class="back-link" href="#${back}">‹ 返回${back === "review" ? "錯題本" : "我的紀錄"}</a>
+  const back = fromDisputes ? "disputes" : reviewFilter === "wrong" || reviewFilter === "resolved" ? "review" : "mine";
+  const backLabel = { disputes: "爭議題", review: "錯題本", mine: "我的紀錄" }[back];
+  return `<div class="inspection"><a class="back-link" href="#${back}">‹ 返回${backLabel}</a>
     ${renderQuestion(question, null, true)}</div>`;
 }
 
@@ -788,13 +815,14 @@ function render(focus = false) {
     else link.removeAttribute("aria-current");
   }
   const views = {
-    home: renderHome, review: renderWrong, mine: renderMine, about: renderAbout,
+    home: renderHome, review: renderWrong, mine: renderMine, about: renderAbout, disputes: renderDisputes,
     session: () => session ? renderSession(session) : renderHome(),
     result: () => session?.finished ? renderResult(session) : session
       ? '<section class="panel empty"><p>這份試卷仍在作答中。</p><a class="button primary" href="#session">繼續作答</a></section>'
       : renderHome(),
   };
   const activeView = Object.hasOwn(views, route) ? views[route]
+    : route.startsWith("disputes/") ? () => renderInspection(route.slice(9), true)
     : route.startsWith("question/") ? () => renderInspection(route.slice(9)) : renderHome;
   main.innerHTML = activeView();
   if (focus) {
