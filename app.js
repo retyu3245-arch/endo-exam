@@ -18,6 +18,7 @@ let exportingNotes = false;
 const markdownLoadError = "詳解暫時無法載入。請連線後再次點選匯出 Markdown。";
 let data = clean();
 let reviewFilter = "wrong";
+let disputeYear = "";
 let resultFilter = "all";
 let navigatorOpen = window.matchMedia("(min-width: 900px)").matches;
 let noteOpen = "";
@@ -456,17 +457,29 @@ function sourceAnchor(id, index) {
   return `endo-source-${id}-${index}`;
 }
 
-function optionReviewRows(id) {
-  const sourceIndexes = new Map(referenceEntries(id).flatMap(({index, indexes}) =>
+function referenceIndexMap(id) {
+  return new Map(referenceEntries(id).flatMap(({index, indexes}) =>
     indexes.map(original => [original, index])));
+}
+
+function shownIndexes(refs, sourceIndexes) {
+  return Array.isArray(refs) ? [...new Set(refs.map(index => sourceIndexes.get(index)).filter(Number.isInteger))] : [];
+}
+
+function sourceButtons(id, indexes) {
+  return indexes.length ? `<div class="option-review-sources">${indexes.map(index =>
+    `<button type="button" class="option-source" data-action="option-source" data-target="${sourceAnchor(id, index)}" aria-controls="${sourceAnchor(id, index)}">來源 ${index + 1}</button>`
+  ).join("")}</div>` : "";
+}
+
+function optionReviewRows(id) {
+  const sourceIndexes = referenceIndexMap(id);
   return letters.map(letter => {
     const item = optionReviews[id]?.[letter];
     if (!record(item) || typeof item.text !== "string" || !item.text.trim()) {
       return { letter, text: "本選項尚待核對。", status: "missing", indexes: [] };
     }
-    const indexes = Array.isArray(item.refs)
-      ? [...new Set(item.refs.map(index => sourceIndexes.get(index)).filter(Number.isInteger))]
-      : [];
+    const indexes = shownIndexes(item.refs, sourceIndexes);
     return { letter, text: item.text, status: item.status, indexes };
   });
 }
@@ -490,9 +503,7 @@ function optionReviewContent(id) {
         <div class="option-review-body">
           ${status === "limited" ? '<span class="option-review-limit">證據有限</span>' : ""}
           <p class="option-review-copy">${escape(text)}</p>
-          ${indexes.length ? `<div class="option-review-sources">${indexes.map(index =>
-            `<button type="button" class="option-source" data-action="option-source" data-target="${sourceAnchor(id, index)}" aria-controls="${sourceAnchor(id, index)}">來源 ${index + 1}</button>`
-          ).join("")}</div>` : ""}
+          ${sourceButtons(id, indexes)}
         </div>
       </li>`).join("")}
     </ul>`}`;
@@ -537,7 +548,8 @@ function evidenceContent(id) {
     : supportingNotice("evidence", "詳解") || '<p class="explanation-copy">這題的詳解尚待核對。</p>';
   return `<h3 id="evidence-heading" tabindex="-1">詳解 ${status ? `<span class="evidence-status">${formalStatus ? "綜合查證 · " : ""}${status}</span>` : ""}</h3>
     ${formalStatus ? `<p class="source-note formal-status">指定書目查證 · ${formalStatus}</p>` : ""}
-      ${entry.dispute ? `<p class="production"><strong>${escape(disputeTypes[entry.dispute.type])}</strong>　${escape(entry.dispute.note)}</p>` : ""}
+      ${entry.dispute ? `<div class="dispute-note"><p class="production"><strong>${escape(disputeTypes[entry.dispute.type])}</strong>　${escape(entry.dispute.note)}</p>
+        ${sourceButtons(id, shownIndexes(entry.dispute.refs, referenceIndexMap(id)))}</div>` : ""}
       ${copy}`;
 }
 
@@ -545,7 +557,7 @@ function explanation(question, session) {
   const outcome = session ? assess(question, selected(session, question.id)) : "";
   const labels = { correct: "答對", wrong: "答錯", blank: "未作答" };
   return `<section class="explanation" data-question-id="${question.id}" tabindex="-1" aria-label="官方答案與詳解">
-    <p class="answer-line"><strong>${question.creditAll ? offered(question) : `正解 ${escape(offered(question))}`}</strong>
+    <p class="answer-line"><strong>${question.creditAll ? offered(question) : `原卷答案 ${escape(offered(question))}`}</strong>
       ${outcome ? `<span class="outcome ${outcome}">${labels[outcome]}</span>` : ""}
       ${!session && data.wrong[question.id]?.lastChoice ? `<span>上次誤選 ${data.wrong[question.id].lastChoice.join("、")}</span>` : ""}</p>
     ${question.sourceNote ? `<p class="source-note">${escape(question.sourceNote)}</p>` : ""}
@@ -770,15 +782,22 @@ const disputeTypes = {
 function renderDisputes() {
   const heading = '<section class="page-title"><h1>爭議題與特殊給分</h1></section>';
   if (supportingData.evidence.status !== "ready") return heading + supportingNotice("evidence", "爭議題");
+  const all = [...questions.values()].filter(q => evidence[q.id]?.dispute);
+  const counts = new Map();
+  for (const q of all) counts.set(q.year, (counts.get(q.year) || 0) + 1);
+  const filter = `<div class="list-header"><select name="dispute-year" class="button secondary" aria-label="爭議題年度">
+    <option value="">全部年度（${all.length} 題）</option>
+    ${years.filter(year => counts.has(year)).map(year => `<option value="${year}" ${String(year) === disputeYear ? "selected" : ""}>${year} 年度（${counts.get(year)} 題）</option>`).join("")}
+  </select></div>`;
   const groups = Object.entries(disputeTypes).map(([key, label]) => {
-    const rows = [...questions.values()].filter(q => evidence[q.id]?.dispute?.type === key);
+    const rows = all.filter(q => (!disputeYear || String(q.year) === disputeYear) && evidence[q.id].dispute.type === key);
     if (!rows.length) return "";
     return `<section><h2>${label}</h2><ul class="panel entry-list">${rows.map(q =>
       `<li><a href="#disputes/${q.id}" class="entry"><span class="entry-main">
       <span class="entry-meta">${questionNumber(q)}</span><span>${escape(evidence[q.id].dispute.note)}</span>
       </span><span aria-hidden="true">›</span></a></li>`).join("")}</ul></section>`;
   });
-  return heading + groups.join("");
+  return heading + filter + groups.join("");
 }
 
 function renderInspection(id, fromDisputes = false) {
@@ -896,6 +915,8 @@ async function exportNotes(ids, title, control) {
       `## ${questionNumber(question)}`, question.stem, ...images, choices,
       previous && `上次誤選 ${previous.join("、")}`, `官方答案 ${offered(question)}`,
       entry.dispute && `**${disputeTypes[entry.dispute.type]}**　${entry.dispute.note}`,
+      entry.dispute && shownIndexes(entry.dispute.refs, referenceIndexMap(id)).map(index =>
+        `[來源 ${index + 1}](#${sourceAnchor(id, index)})`).join("、"),
       entry.explanation, assessment, markdownOptionReviews(id), note && `### 我的筆記\n\n${note}`, citations.trim(),
     ].filter(Boolean).join("\n\n");
   });
@@ -1108,6 +1129,12 @@ main.addEventListener("click", event => {
 
 main.addEventListener("change", event => {
   const input = event.target;
+  if (input instanceof HTMLSelectElement && input.name === "dispute-year") {
+    disputeYear = input.value;
+    render();
+    main.querySelector('[name="dispute-year"]')?.focus({ preventScroll: true });
+    return;
+  }
   if (!(input instanceof HTMLInputElement)) return;
   switch (input.name) {
     case "answer": editChoice(input); return;
