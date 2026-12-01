@@ -72,6 +72,10 @@ function validateBackup(value) {
     if (!questions.has(id) || !record(info) || !Number.isSafeInteger(info.count) || info.count < 1 ||
         !dateValue(info.last) || (info.resolved && !dateValue(info.resolved))) invalid();
     rebuilt.wrong[id] = { count: info.count, last: info.last, resolved: info.resolved || "" };
+    if (info.lastChoice !== undefined) {
+      if (!checkedChoice(info.lastChoice, questions.get(id)) || !info.lastChoice.length) invalid();
+      rebuilt.wrong[id].lastChoice = [...info.lastChoice];
+    }
   }
   for (const [id, saved] of Object.entries(value.favorites)) {
     if (!questions.has(id) || saved !== true) invalid();
@@ -166,7 +170,7 @@ function assess(question, choice) {
 function recordAnswer(question, answer) {
   const outcome = assess(question, answer);
   if (outcome === "wrong") {
-    data.wrong[question.id] = { count: (data.wrong[question.id]?.count || 0) + 1, last: timestamp(), resolved: "" };
+    data.wrong[question.id] = { count: (data.wrong[question.id]?.count || 0) + 1, last: timestamp(), resolved: "", lastChoice: [...answer] };
   } else if (outcome === "correct" && data.wrong[question.id]) {
     data.wrong[question.id].resolved = timestamp();
   }
@@ -480,7 +484,8 @@ function explanation(question, session) {
   }
   return `<section class="explanation" aria-label="官方答案與詳解">
     <p class="answer-line"><strong>${question.creditAll ? offered(question) : `正解 ${escape(offered(question))}`}</strong>
-      ${outcome ? `<span class="outcome ${outcome}">${labels[outcome]}</span>` : ""}</p>
+      ${outcome ? `<span class="outcome ${outcome}">${labels[outcome]}</span>` : ""}
+      ${!session && data.wrong[question.id]?.lastChoice ? `<span>上次誤選 ${data.wrong[question.id].lastChoice.join("、")}</span>` : ""}</p>
     ${question.sourceNote ? `<p class="source-note">${escape(question.sourceNote)}</p>` : ""}
     <div data-live-explanation><h3>詳解 ${status ? `<span class="evidence-status">${formalStatus ? "綜合查證 · " : ""}${status}</span>` : ""}</h3>
       ${formalStatus ? `<p class="source-note formal-status">指定書目查證 · ${formalStatus}</p>` : ""}
@@ -628,6 +633,7 @@ function renderWrong() {
       ${button(`待複習 ${pending.length}`, "review-filter", reviewFilter !== "resolved" ? "selected" : "secondary", `data-filter="wrong" aria-pressed="${reviewFilter !== "resolved"}"`)}
       ${button(`已訂正 ${resolved.length}`, "review-filter", reviewFilter === "resolved" ? "selected" : "secondary", `data-filter="resolved" aria-pressed="${reviewFilter === "resolved"}"`)}
     </div>
+    ${ids.length ? button("匯出錯題 Markdown", "export-wrong", "text") : ""}
   </div>
   ${ids.length ? reviewRows(ids, "wrong") : `<p class="panel empty">${reviewFilter === "resolved" ? "還沒有已訂正的錯題。" : "目前沒有待複習的錯題。"}</p>`}`;
 }
@@ -728,12 +734,24 @@ function download(filename, body, type) {
   window.setTimeout(() => URL.revokeObjectURL(url), 1000);
 }
 
-function exportNotes() {
-  const blocks = sortIds(Object.keys(data.notes)).map(id => {
+async function exportNotes(ids, title) {
+  if (!ids.length) return;
+  if (evidenceStatus !== "ready") {
+    try {
+      const payload = await readJson("evidence");
+      if (!record(payload)) throw new Error();
+      evidence = payload;
+      evidenceStatus = "ready";
+    } catch {
+      storageError("詳解尚未載入。請連線後再匯出 Markdown，或到「我的」備份個人紀錄。");
+      return;
+    }
+  }
+  const blocks = sortIds(ids).map(id => {
     const question = questions.get(id);
     const entry = evidence[id];
     const formalStatus = formalStatusLabel(entry);
-    const assessment = formalStatus ? `\n\n綜合查證 · ${evidenceLabels[entry.status]}／指定書目查證 · ${formalStatus}` : "";
+    const assessment = formalStatus ? `綜合查證 · ${evidenceLabels[entry.status]}／指定書目查證 · ${formalStatus}` : evidenceLabels[entry.status];
     const citations = referenceGroups(id).map(([role, entries]) => {
       const support = role === "textbook" && evidence[id]?.textbookSupport;
       const sources = entries.map(({ reference }) => {
@@ -745,10 +763,17 @@ function exportNotes() {
       }).filter(Boolean);
       return [`### ${sourceLabels[role]}`, support, sources.map(source => `- ${source}`).join("\n")].filter(Boolean).join("\n\n");
     }).map(section => `\n\n${section}`).join("");
-    return `## ${questionNumber(question)}\n\n${question.stem}\n\n${data.notes[id]}${assessment}${citations}`;
+    const choices = question.options.map((option, index) => `- ${letters[index]}. ${option}`).join("\n");
+    const previous = data.wrong[id]?.lastChoice;
+    const note = data.notes[id];
+    const images = question.images.map(path => `![原卷附圖](<${new URL(path, document.baseURI).href}>)`);
+    return [
+      `## ${questionNumber(question)}`, question.stem, ...images, choices,
+      previous && `上次誤選 ${previous.join("、")}`, `官方答案 ${offered(question)}`,
+      entry.explanation, assessment, note && `### 我的筆記\n\n${note}`, citations.trim(),
+    ].filter(Boolean).join("\n\n");
   });
-  if (!blocks.length) return;
-  download("Endo-個人筆記.md", `# Endo 個人筆記\n\n${blocks.join("\n\n---\n\n")}\n`, "text/markdown;charset=utf-8");
+  download(`Endo-${title}.md`, `# Endo ${title}\n\n${blocks.join("\n\n---\n\n")}\n`, "text/markdown;charset=utf-8");
   announce("已準備筆記下載。");
 }
 
@@ -931,7 +956,12 @@ const actions = {
     render();
     document.querySelector(`[data-action="review-filter"][data-filter="${reviewFilter}"]`)?.focus();
   },
-  "export-notes": exportNotes,
+  "export-notes": () => exportNotes(Object.keys(data.notes), "個人筆記"),
+  "export-wrong": () => {
+    const resolved = reviewFilter === "resolved";
+    const ids = Object.keys(data.wrong).filter(id => !!data.wrong[id].resolved === resolved);
+    return exportNotes(ids, resolved ? "已訂正錯題" : "待複習錯題");
+  },
   "download-backup": () => {
     download(`Endo-備份-${timestamp().slice(0, 10)}.json`, JSON.stringify(data, null, 2), "application/json;charset=utf-8");
     announce("已準備備份下載。");
