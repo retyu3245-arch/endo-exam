@@ -204,9 +204,22 @@ main:focus, .stem:focus, .explanation:focus { outline: none; }
 .explanation h3:not(:first-child) { margin-top: 13px; }
 .evidence-status { display: inline-block; font-size: .74rem; color: var(--muted); margin-left: 5px; font-weight: 600; vertical-align: middle; }
 .explanation-copy { margin-top: 5px; white-space: pre-line; }
+.option-review-section { padding-top: 12px; border-top: 1px solid var(--border); }
+.option-reviews { display: grid; gap: 0; margin: 6px 0 0; padding: 0; list-style: none; }
+.option-review { display: grid; grid-template-columns: 1.65rem minmax(0, 1fr); gap: .65rem; padding: 10px 0; }
+.option-review + .option-review { border-top: 1px solid var(--border); }
+.option-review-letter { display: grid; place-items: center; align-self: start; width: 1.65rem; height: 1.65rem; border: 1px solid var(--border); border-radius: 6px; color: var(--primary-dark); background: var(--paper); line-height: 1; }
+.option-review-copy { white-space: pre-line; }
+.option-review-limit { display: block; width: fit-content; padding: 0 .4em; margin-bottom: 3px; border-radius: 4px; background: var(--accent-soft); color: var(--wrong); font-size: .78rem; font-weight: 650; }
+.option-review-sources, .supporting-notice { display: flex; flex-wrap: wrap; align-items: center; gap: 0 .7em; }
+.option-source { min-height: 32px; padding: 0 .35rem; margin-inline-start: -.35rem; border: 0; border-radius: 4px; color: var(--primary-dark); background: transparent; font-size: .84rem; font-weight: 650; text-decoration: underline; text-underline-offset: .19em; white-space: nowrap; }
+.option-source:hover { color: var(--primary); }
+[data-live-sources]:empty { display: none; }
 .references { list-style: none; margin: 8px 0 0; padding: 0; display: grid; gap: 9px; font-size: .9rem; color: var(--muted); }
-.references li { border-top: 1px solid var(--border); padding-top: 8px; }
+.references li { border-top: 1px solid var(--border); padding-top: 8px; scroll-margin-block-start: 6rem; }
+.references li:focus { outline: 2px solid var(--primary); outline-offset: 3px; border-radius: 4px; background: var(--primary-soft); }
 .references li strong { color: var(--ink); }
+.source-number { display: inline-block; margin-inline-end: .65em; color: var(--primary-dark); font-size: .82rem; white-space: nowrap; }
 .references a { text-decoration: underline; }
 .references .button { margin-top: 6px; }
 .source-group { margin-top: 16px; }

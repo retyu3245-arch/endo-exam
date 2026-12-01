@@ -67,6 +67,14 @@
     "page": "76",
     "section": "Pulp Extracellular Matrix",
     "role": "textbook"
+   },
+   {
+    "book": "Cohen’s Pathways of the Pulp",
+    "edition": "12",
+    "pdfPage": 534,
+    "role": "textbook",
+    "page": "521",
+    "chapter": "13 Structure and Functions of the Dentin-Pulp Complex"
    }
   ]
  },
@@ -115,6 +123,14 @@
     "page": "12",
     "section": "Pathogenesis of Apical Periodontitis",
     "role": "textbook"
+   },
+   {
+    "book": "Cohen’s Pathways of the Pulp",
+    "edition": "12",
+    "pdfPage": 634,
+    "role": "textbook",
+    "page": "621",
+    "chapter": "16 Pathobiology of Apical Periodontitis"
    }
   ]
  },
@@ -176,6 +192,14 @@
     "doi": "10.14219/jada.archive.1958.0024",
     "role": "supplement",
     "supplemental": true
+   },
+   {
+    "book": "Ingle’s Endodontics",
+    "edition": "7",
+    "pdfPage": 576,
+    "role": "textbook",
+    "page": "551",
+    "chapter": "Chapter 19: Preparation for Treatment"
    }
   ],
   "textbookSupport": "Ingle 7e 書頁 555、911 和 Cohen 12e 書頁 199、308 描述 CDJ、根尖狹窄與主根尖孔的差異及臨床定位限制。"
@@ -209,6 +233,30 @@
     "page": "102",
     "section": "Periapical Cysts and Periapical Granulomas",
     "role": "textbook"
+   },
+   {
+    "book": "Cohen’s Pathways of the Pulp",
+    "edition": "12",
+    "pdfPage": 357,
+    "role": "textbook",
+    "page": "344",
+    "chapter": "10 Nonsurgical Retreatment"
+   },
+   {
+    "book": "Cohen’s Pathways of the Pulp",
+    "edition": "12",
+    "pdfPage": 618,
+    "role": "textbook",
+    "page": "605",
+    "chapter": "15 Microbiology of Endodontic Infections"
+   },
+   {
+    "book": "Ingle’s Endodontics",
+    "edition": "7",
+    "pdfPage": 260,
+    "role": "textbook",
+    "page": "235",
+    "chapter": "Chapter 8: Examination and Diagnosis of Pulp, Root Canal, and Periapical/Periradicular Conditions"
    }
   ]
  },
@@ -234,6 +282,37 @@
     "page": "821",
     "section": "Root-End Filling: moisture control",
     "role": "textbook"
+   },
+   {
+    "book": "Cohen’s Pathways of the Pulp",
+    "edition": "12",
+    "pdfPage": 458,
+    "page": "445",
+    "chapter": "11 Periradicular Surgery",
+    "section": "Glass Ionomer Cement",
+    "role": "textbook"
+   },
+   {
+    "title": "Cytotoxic evaluation of root-end filling materials in cultures of human osteoblast-like cells and periodontal ligament cells",
+    "book": "Journal of Endodontics",
+    "year": 1999,
+    "page": "410–412",
+    "section": "Results and conclusions",
+    "doi": "10.1016/S0099-2399(99)80267-2",
+    "url": "https://doi.org/10.1016/S0099-2399(99)80267-2",
+    "role": "supplement",
+    "supplemental": true
+   },
+   {
+    "title": "Cytotoxicity of four root end filling materials",
+    "book": "Journal of Endodontics",
+    "year": 1995,
+    "page": "489–492",
+    "section": "Results, agar overlay and radiochromium",
+    "doi": "10.1016/S0099-2399(06)80518-2",
+    "url": "https://doi.org/10.1016/S0099-2399(06)80518-2",
+    "role": "supplement",
+    "supplemental": true
    }
   ]
  },
@@ -259,6 +338,14 @@
     "page": "801",
     "section": "Periapical Surgery",
     "role": "textbook"
+   },
+   {
+    "book": "Endodontics: Principles and Practice",
+    "edition": "6",
+    "pdfPage": 446,
+    "role": "textbook",
+    "page": "429",
+    "chapter": "20 - Apical Microsurgery"
    }
   ]
  },
@@ -275,6 +362,14 @@
     "page": "1093",
     "section": "Post Space Preparation",
     "role": "textbook"
+   },
+   {
+    "book": "Endodontics: Principles and Practice",
+    "edition": "6",
+    "pdfPage": 376,
+    "role": "textbook",
+    "page": "362",
+    "chapter": "16 - Restoration of Endodontically Treated Teeth"
    }
   ]
  },
@@ -291,6 +386,14 @@
     "page": "274",
     "section": "Allergic Reactions to Sodium Hypochlorite",
     "role": "textbook"
+   },
+   {
+    "book": "Ingle’s Endodontics",
+    "edition": "7",
+    "pdfPage": 1025,
+    "role": "textbook",
+    "page": "1000",
+    "chapter": "Chapter 31: Management Considerations for the Medically Complex Endodontic Patient"
    }
   ]
  },
@@ -314,6 +417,14 @@
     "page": "68",
     "role": "textbook",
     "chapter": "Chapter 2 Response of Oral Tissues to Trauma"
+   },
+   {
+    "book": "Cohen’s Pathways of the Pulp",
+    "edition": "12",
+    "pdfPage": 431,
+    "role": "textbook",
+    "page": "418",
+    "chapter": "11 Periradicular Surgery"
    }
   ]
  },
@@ -394,6 +505,14 @@
     "page": "515",
     "role": "textbook",
     "chapter": "13 Structure and Functions of the Dentin-Pulp Complex"
+   },
+   {
+    "book": "Ingle’s Endodontics",
+    "edition": "7",
+    "pdfPage": 148,
+    "role": "textbook",
+    "page": "123",
+    "chapter": "Chapter 4: Inflammation and Immunological Responses"
    }
   ]
  },
@@ -498,6 +617,14 @@
     "pmid": "17446442",
     "role": "society",
     "supplemental": true
+   },
+   {
+    "book": "Ingle’s Endodontics",
+    "edition": "7",
+    "pdfPage": 1009,
+    "role": "textbook",
+    "page": "984",
+    "chapter": "Chapter 31: Management Considerations for the Medically Complex Endodontic Patient"
    }
   ],
   "textbookSupport": "Ingle 7e 書頁 985（PDF 1010）指出，有使用血管收縮劑的適應症時，epinephrine 優先於 levonordefrin，因此 B 錯。"
@@ -530,6 +657,22 @@
     "page": "163",
     "role": "textbook",
     "chapter": "9 - Endodontic Emergencies and Therapeutics"
+   },
+   {
+    "book": "Cohen’s Pathways of the Pulp",
+    "edition": "12",
+    "pdfPage": 148,
+    "role": "textbook",
+    "page": "135",
+    "chapter": "4 Diagnosis of the Nonodontogenic Toothache"
+   },
+   {
+    "book": "Cohen’s Pathways of the Pulp",
+    "edition": "12",
+    "pdfPage": 145,
+    "role": "textbook",
+    "page": "132",
+    "chapter": "4 Diagnosis of the Nonodontogenic Toothache"
    }
   ]
  },
@@ -656,6 +799,22 @@
     "url": "https://www.aapd.org/globalassets/media/policies_guidelines/g_vpt-2024.pdf",
     "role": "society",
     "supplemental": true
+   },
+   {
+    "book": "Ingle’s Endodontics",
+    "edition": "7",
+    "pdfPage": 1202,
+    "role": "textbook",
+    "page": "1177",
+    "chapter": "Chapter 38: Endodontic Therapy in the Pediatric Patient"
+   },
+   {
+    "book": "Ingle’s Endodontics",
+    "edition": "7",
+    "pdfPage": 1186,
+    "role": "textbook",
+    "page": "1161",
+    "chapter": "Chapter 38: Endodontic Therapy in the Pediatric Patient"
    }
   ]
  },
@@ -780,6 +939,22 @@
     "url": "https://www.aeroc.org.tw/publications/magazine/2026021701/3.%E4%BB%A5%E9%8C%90%E7%8B%80%E5%B0%84%E6%9D%9F%E9%9B%BB%E8%85%A6%E6%96%B7%E5%B1%A4%E5%88%86%E6%9E%90%E5%9C%8B%E4%BA%BA%E4%B8%8B%E9%A1%8E%E7%AC%AC%E4%B8%80%E5%A4%A7%E8%87%BC%E9%BD%92%E4%B9%8B%E9%81%A0%E5%BF%83%E8%88%8C%E5%81%B4%E7%89%99%E6%A0%B9%E5%8F%8A%E6%A0%B9%E7%AE%A1.pdf",
     "role": "society",
     "supplemental": true
+   },
+   {
+    "book": "Ingle’s Endodontics",
+    "edition": "7",
+    "pdfPage": 80,
+    "role": "textbook",
+    "page": "55",
+    "chapter": "Chapter 1: Anatomy and Morphology of Teeth and Their Root Canal Systems"
+   },
+   {
+    "book": "Ingle’s Endodontics",
+    "edition": "7",
+    "pdfPage": 78,
+    "role": "textbook",
+    "page": "53",
+    "chapter": "Chapter 1: Anatomy and Morphology of Teeth and Their Root Canal Systems"
    }
   ],
   "textbookSupport": "Cohen 12e，書頁 221、223，指出下顎第一大臼齒近心根可有三管。"
@@ -797,6 +972,42 @@
     "page": "115",
     "section": "Table 4-2: Mast cell mediators",
     "role": "textbook"
+   },
+   {
+    "book": "Cohen’s Pathways of the Pulp",
+    "edition": "12",
+    "pdfPage": 532,
+    "role": "textbook",
+    "page": "519",
+    "chapter": "13 Structure and Functions of the Dentin-Pulp Complex"
+   },
+   {
+    "book": "Cohen’s Pathways of the Pulp",
+    "edition": "12",
+    "pdfPage": 532,
+    "page": "519",
+    "chapter": "13 Structure and Functions of the Dentin-Pulp Complex",
+    "section": "Mast Cell",
+    "role": "textbook"
+   },
+   {
+    "title": "The Mystifying Role of Mast Cells in the Pathogenesis of Periapical Pathologies - A Systematic Review",
+    "book": "Journal of Endodontics",
+    "year": 2025,
+    "page": "845–865",
+    "section": "Results, histological distribution across periapical lesions",
+    "doi": "10.1016/j.joen.2025.04.001",
+    "url": "https://doi.org/10.1016/j.joen.2025.04.001",
+    "role": "supplement",
+    "supplemental": true
+   },
+   {
+    "book": "Ingle’s Endodontics",
+    "edition": "7",
+    "pdfPage": 161,
+    "role": "textbook",
+    "page": "136",
+    "chapter": "Chapter 4: Inflammation and Immunological Responses"
    }
   ]
  },
@@ -845,6 +1056,20 @@
     "support": "綜論記載未礦化前期牙本質和細胞層失去保護後，礦化牙本質暴露，吸收細胞才可作用。這與官答 B 所隱含的「造牙本質細胞層不能阻止內吸收」衝突；仍未確立 A 的根鞘殘餘是否有保護作用。",
     "url": "https://www.aeroc.org.tw/publications/magazine/2017120802/02.Non%20-%20surgical%20root%20canal%20therapy%20for%20root%20resorption%20-%20A%20review%20of%20the%20academic.pdf",
     "role": "society",
+    "supplemental": true
+   },
+   {
+    "title": "Denervation resulting in dento-alveolar ankylosis associated with decreased Malassez epithelium",
+    "book": "Journal of Periodontal Research",
+    "year": 2004,
+    "page": "625–629",
+    "section": "Animal experiment, histologic results and conclusion",
+    "doi": "10.1177/154405910408300808",
+    "volume": "83",
+    "issue": "8",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/15271971/",
+    "pmid": "15271971",
+    "role": "supplement",
     "supplemental": true
    }
   ],
@@ -910,6 +1135,14 @@
     "page": "488",
     "role": "textbook",
     "chapter": "12 Regenerative Endodontics"
+   },
+   {
+    "book": "Cohen’s Pathways of the Pulp",
+    "edition": "12",
+    "pdfPage": 488,
+    "role": "textbook",
+    "page": "475",
+    "chapter": "12 Regenerative Endodontics"
    }
   ]
  },
@@ -941,6 +1174,14 @@
     "page": "20",
     "role": "textbook",
     "chapter": "1 Diagnosis"
+   },
+   {
+    "book": "Textbook and Color Atlas of Traumatic Injuries to the Teeth",
+    "edition": "5",
+    "pdfPage": 326,
+    "role": "textbook",
+    "page": "308",
+    "chapter": "Chapter 12 Examination and Diagnosis of Dental Injuries"
    }
   ]
  },
@@ -957,6 +1198,30 @@
     "page": "174",
     "section": "Intraligamentary Injection: Selective Anesthesia",
     "role": "textbook"
+   },
+   {
+    "book": "Endodontics: Principles and Practice",
+    "edition": "6",
+    "pdfPage": 161,
+    "role": "textbook",
+    "page": "151",
+    "chapter": "8 - Local Anesthesia"
+   },
+   {
+    "book": "Cohen’s Pathways of the Pulp",
+    "edition": "12",
+    "pdfPage": 33,
+    "role": "textbook",
+    "page": "20",
+    "chapter": "1 Diagnosis"
+   },
+   {
+    "book": "Endodontics: Principles and Practice",
+    "edition": "6",
+    "pdfPage": 156,
+    "role": "textbook",
+    "page": "146",
+    "chapter": "8 - Local Anesthesia"
    }
   ]
  },
@@ -1055,6 +1320,22 @@
     "page": "215",
     "section": "Surface Resorption",
     "role": "textbook"
+   },
+   {
+    "book": "Textbook and Color Atlas of Traumatic Injuries to the Teeth",
+    "edition": "5",
+    "pdfPage": 447,
+    "role": "textbook",
+    "page": "429",
+    "chapter": "Chapter 16 Luxation Injuries of Permanent Teeth: General Findings"
+   },
+   {
+    "book": "Textbook and Color Atlas of Traumatic Injuries to the Teeth",
+    "edition": "5",
+    "pdfPage": 232,
+    "role": "textbook",
+    "page": "214",
+    "chapter": "Chapter 8 Physical and Chemical Methods to Optimize Pulpal and Periodontal Healing After Traumatic Injuries"
    }
   ]
  },
@@ -1161,6 +1442,35 @@
     "doi": "10.1016/S0022-5320(72)90035-4",
     "role": "supplement",
     "supplemental": true
+   },
+   {
+    "book": "Cohen’s Pathways of the Pulp",
+    "edition": "12",
+    "pdfPage": 555,
+    "role": "textbook",
+    "page": "542",
+    "chapter": "13 Structure and Functions of the Dentin-Pulp Complex"
+   },
+   {
+    "book": "牙髓病科學雜誌（Journal of Endodontic Science）",
+    "title": "造牙本質細胞與牙髓",
+    "year": 2013,
+    "volume": "4",
+    "issue": "2",
+    "pdfPage": 2,
+    "section": "單篇 PDF 第 2 頁",
+    "page": "5",
+    "url": "https://www.aeroc.org.tw/publications/magazine/2013120402/Functions%20of%20the%20Odontoblasts.pdf",
+    "role": "society",
+    "supplemental": true
+   },
+   {
+    "book": "Textbook and Color Atlas of Traumatic Injuries to the Teeth",
+    "edition": "5",
+    "pdfPage": 90,
+    "role": "textbook",
+    "page": "72",
+    "chapter": "Chapter 2 Response of Oral Tissues to Trauma"
    }
   ],
   "textbookSupport": "2012 年 Dental Pulp 2e，書頁 31 與 Fig. 2-9：形成被覆牙本質時，odontoblast 正在完成終末分化，早期礦化依靠膜包覆基質小泡。"
@@ -1255,13 +1565,42 @@
     "page": "18",
     "section": "Reversible Pulpitis",
     "role": "textbook"
+   },
+   {
+    "book": "牙髓病科學雜誌（Journal of Endodontic Science）",
+    "title": "當代牙髓疾病臨床診斷用語",
+    "year": 2011,
+    "volume": "2",
+    "issue": "1",
+    "pdfPage": 3,
+    "section": "單篇 PDF 第 3 頁",
+    "page": "7",
+    "url": "https://www.aeroc.org.tw/publications/magazine/2011080201/Contemporary%20Endodontic%20Diagnostic%20Terminology.pdf",
+    "role": "society",
+    "supplemental": true
+   },
+   {
+    "book": "Endodontics: Principles and Practice",
+    "edition": "6",
+    "pdfPage": 19,
+    "role": "textbook",
+    "page": "13",
+    "chapter": "1 - Pathogenesis of Pulp and Periapical Diseases"
+   },
+   {
+    "book": "Ingle’s Endodontics",
+    "edition": "7",
+    "pdfPage": 425,
+    "role": "textbook",
+    "page": "400",
+    "chapter": "Chapter 13: Crown-Originating Dental Fractures"
    }
   ]
  },
  "105-44": {
   "status": "partial",
   "formalStatus": "partial",
-  "explanation": "Evanov 等的牛牙本質模型中，0.12% chlorhexidine gluconate 和 10% Ca(OH)₂ 在 46°C 對 E. faecalis 的抑制均強於 37°C，直接反駁 A。B 的對照組條件為 20°C 的 5.25% NaOCl，與 45°C 的 0.5% NaOCl 具有相近的牙髓組織溶解能力。C 的特定溫區以及 D 的浸泡一小時條件仍需原始數據。",
+  "explanation": "官答 A。Evanov 等的牛牙本質研究觀察到，加熱也能增強氯己定與氫氧化鈣的抑菌效果。B 的溫度可在 Cohen 第 274 頁圖 8.48 找到，但圖說與它引用的 Sirtes 原文使用的濃度不同：圖說寫 0.5%，原始牙髓溶解試驗用 1%。C 的特定溫區與 D 浸泡一小時的腐蝕結果，仍需各自的實驗證據。",
   "references": [
    {
     "book": "Cohen’s Pathways of the Pulp",
@@ -1271,6 +1610,38 @@
     "page": "274",
     "section": "Heated sodium hypochlorite",
     "role": "textbook"
+   },
+   {
+    "book": "Journal of Endodontics",
+    "title": "The effects of temperature on sodium hypochlorite short-term stability, pulp dissolution capacity, and antimicrobial efficacy",
+    "year": 2005,
+    "section": "31(9), pp.669–671 · Pulp dissolution, Fig. 1",
+    "pmid": "16123703",
+    "doi": "10.1097/01.don.0000153846.62144.d2",
+    "support": "牙髓溶解試驗以 1% NaOCl、45°C 與 5.25%、20°C 比較。原文未在這項比較使用 0.5%。",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/16123703/",
+    "role": "supplement",
+    "supplemental": true
+   },
+   {
+    "book": "Journal of Endodontics",
+    "title": "Antibacterial efficacy of calcium hydroxide and chlorhexidine gluconate irrigants at 37 degrees C and 46 degrees C",
+    "year": 2004,
+    "section": "30(9), pp.653–657 · Abstract, Results",
+    "pmid": "15329571",
+    "doi": "10.1097/01.don.0000121620.11272.22",
+    "support": "牛牙本質模型內，兩種藥物在較高溫度組均呈較強抑菌效果。結果適用於該模型。",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/15329571/",
+    "role": "supplement",
+    "supplemental": true
+   },
+   {
+    "book": "Ingle’s Endodontics",
+    "edition": "7",
+    "pdfPage": 612,
+    "role": "textbook",
+    "page": "587",
+    "chapter": "Chapter 20: Preparation of the Coronal and Radicular Spaces"
    }
   ]
  },
@@ -1287,6 +1658,22 @@
     "page": "443",
     "section": "Figure 11.42 Root-end preparation with ultrasonic devices",
     "role": "textbook"
+   },
+   {
+    "book": "Ingle’s Endodontics",
+    "edition": "7",
+    "pdfPage": 850,
+    "role": "textbook",
+    "page": "825",
+    "chapter": "Chapter 24: Surgical Endodontics"
+   },
+   {
+    "book": "Cohen’s Pathways of the Pulp",
+    "edition": "12",
+    "pdfPage": 455,
+    "role": "textbook",
+    "page": "442",
+    "chapter": "11 Periradicular Surgery"
    }
   ]
  },
@@ -1323,6 +1710,46 @@
     "doi": "10.1111/j.1600-9657.1986.tb00119.x",
     "role": "named",
     "supplemental": true
+   },
+   {
+    "book": "Endodontics: Principles and Practice",
+    "edition": "6",
+    "pdfPage": 473,
+    "role": "textbook",
+    "page": "455",
+    "chapter": "22 - Endodontic Treatment Outcomes"
+   },
+   {
+    "book": "Cohen’s Pathways of the Pulp",
+    "edition": "12",
+    "pdfPage": 673,
+    "role": "textbook",
+    "page": "660",
+    "chapter": "17 Evaluation of Outcomes"
+   },
+   {
+    "book": "Endodontics: Principles and Practice",
+    "edition": "6",
+    "pdfPage": 472,
+    "role": "textbook",
+    "page": "454",
+    "chapter": "22 - Endodontic Treatment Outcomes"
+   },
+   {
+    "book": "Cohen’s Pathways of the Pulp",
+    "edition": "12",
+    "pdfPage": 319,
+    "role": "textbook",
+    "page": "306",
+    "chapter": "9 Obturation of the Cleaned and Shaped Root Canal System"
+   },
+   {
+    "book": "Ingle’s Endodontics",
+    "edition": "7",
+    "pdfPage": 324,
+    "role": "textbook",
+    "page": "299",
+    "chapter": "Chapter 9: Imaging Devices and Techniques"
    }
   ],
   "textbookSupport": "Ingle 7e 書頁 1067（PDF 1092）與 Cohen 12e 書頁 657（PDF 670）的 PAI 指標採五級影像尺度。"
@@ -1355,6 +1782,14 @@
     "page": "941",
     "role": "textbook",
     "chapter": "25 Endo-Perio"
+   },
+   {
+    "book": "Cohen’s Pathways of the Pulp",
+    "edition": "12",
+    "pdfPage": 740,
+    "role": "textbook",
+    "page": "727",
+    "chapter": "18 Root Resorption"
    }
   ]
  },
@@ -1371,6 +1806,50 @@
     "page": "806",
     "section": "Local Anesthetic Medications",
     "role": "textbook"
+   },
+   {
+    "book": "Ingle’s Endodontics",
+    "edition": "7",
+    "pdfPage": 1022,
+    "role": "textbook",
+    "page": "997",
+    "chapter": "Chapter 31: Management Considerations for the Medically Complex Endodontic Patient"
+   },
+   {
+    "book": "Ingle’s Endodontics",
+    "edition": "7",
+    "pdfPage": 1037,
+    "role": "textbook",
+    "page": "1012",
+    "chapter": "Chapter 32: Drug Interactions and Laboratory Tests"
+   },
+   {
+    "book": "Clinical Pharmacology & Therapeutics",
+    "title": "Differential effect of chronic renal failure on the pharmacokinetics of lidocaine in patients receiving and not receiving hemodialysis",
+    "year": 2006,
+    "section": "Abstract：Methods、Results，非透析重度腎功能不全組",
+    "doi": "10.1016/j.clpt.2006.08.020",
+    "pmid": "17178261",
+    "supplemental": true,
+    "url": "https://pubmed.ncbi.nlm.nih.gov/17178261/",
+    "role": "supplement"
+   },
+   {
+    "book": "U.S. Food and Drug Administration",
+    "title": "2% Xylocaine DENTAL with epinephrine prescribing information",
+    "year": 2018,
+    "section": "Pharmacokinetics and metabolism；Dosage and administration",
+    "supplemental": true,
+    "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2018/021381s006lbl.pdf#page=2",
+    "role": "supplement"
+   },
+   {
+    "book": "Ingle’s Endodontics",
+    "edition": "7",
+    "pdfPage": 1160,
+    "role": "textbook",
+    "page": "1135",
+    "chapter": "Chapter 37: Endodontic Therapy in the Elderly Patient"
    }
   ]
  },
@@ -1396,6 +1875,38 @@
     "page": "87",
     "section": "Referred Pain",
     "role": "textbook"
+   },
+   {
+    "book": "Ingle’s Endodontics",
+    "edition": "7",
+    "pdfPage": 466,
+    "role": "textbook",
+    "page": "441",
+    "chapter": "Chapter 16: Rhinosinusitis and Endodontic Disease"
+   },
+   {
+    "book": "Ingle’s Endodontics",
+    "edition": "7",
+    "pdfPage": 490,
+    "role": "textbook",
+    "page": "465",
+    "chapter": "Chapter 17: Non-Odontogenic Toothache and Chronic Head and Neck Pain"
+   },
+   {
+    "book": "Ingle’s Endodontics",
+    "edition": "7",
+    "pdfPage": 1011,
+    "role": "textbook",
+    "page": "986",
+    "chapter": "Chapter 31: Management Considerations for the Medically Complex Endodontic Patient"
+   },
+   {
+    "book": "Ingle’s Endodontics",
+    "edition": "7",
+    "pdfPage": 488,
+    "role": "textbook",
+    "page": "463",
+    "chapter": "Chapter 17: Non-Odontogenic Toothache and Chronic Head and Neck Pain"
    }
   ]
  },
@@ -1412,6 +1923,14 @@
     "page": "539",
     "section": "Regulation of Pulpal Blood Flow",
     "role": "textbook"
+   },
+   {
+    "book": "Ingle’s Endodontics",
+    "edition": "7",
+    "pdfPage": 221,
+    "role": "textbook",
+    "page": "196",
+    "chapter": "Chapter 6: Periradicular Disease"
    }
   ]
  },
@@ -1437,6 +1956,14 @@
     "page": "19",
     "section": "Petersson comparison of cold, heat and electric testing",
     "role": "textbook"
+   },
+   {
+    "book": "Cohen’s Pathways of the Pulp",
+    "edition": "12",
+    "pdfPage": 32,
+    "role": "textbook",
+    "page": "19",
+    "chapter": "1 Diagnosis"
    }
   ]
  },
@@ -1453,6 +1980,22 @@
     "page": "61",
     "section": "Dentinal Tubules",
     "role": "textbook"
+   },
+   {
+    "book": "Ingle’s Endodontics",
+    "edition": "7",
+    "pdfPage": 1136,
+    "role": "textbook",
+    "page": "1111",
+    "chapter": "Chapter 36: Endodontic–Periodontal Interrelationships"
+   },
+   {
+    "book": "Cohen’s Pathways of the Pulp",
+    "edition": "12",
+    "pdfPage": 600,
+    "role": "textbook",
+    "page": "587",
+    "chapter": "15 Microbiology of Endodontic Infections"
    }
   ]
  },
@@ -1536,6 +2079,22 @@
     "doi": "10.1046/j.1365-2591.2001.00377.x",
     "role": "named",
     "supplemental": true
+   },
+   {
+    "book": "Ingle’s Endodontics",
+    "edition": "7",
+    "pdfPage": 42,
+    "role": "textbook",
+    "page": "17",
+    "chapter": "Chapter 1: Anatomy and Morphology of Teeth and Their Root Canal Systems"
+   },
+   {
+    "book": "Ingle’s Endodontics",
+    "edition": "7",
+    "pdfPage": 78,
+    "role": "textbook",
+    "page": "53",
+    "chapter": "Chapter 1: Anatomy and Morphology of Teeth and Their Root Canal Systems"
    }
   ],
   "textbookSupport": "Cohen 12e 書頁 218（PDF 231）指出 MB2 在 MB1 的近心、腭側，因此 B 所稱遠心錯誤。"
@@ -1648,6 +2207,14 @@
     "page": "542",
     "section": "Reactionary and Reparative Dentin",
     "role": "textbook"
+   },
+   {
+    "book": "Endodontics: Principles and Practice",
+    "edition": "6",
+    "pdfPage": 189,
+    "role": "textbook",
+    "page": "178",
+    "chapter": "10 - Management of the Vital Pulp and of Immature Teeth"
    }
   ]
  },
@@ -1664,6 +2231,30 @@
     "page": "521",
     "section": "Collagen Fibers in the Radicular Pulp",
     "role": "textbook"
+   },
+   {
+    "book": "Ingle’s Endodontics",
+    "edition": "7",
+    "pdfPage": 103,
+    "role": "textbook",
+    "page": "78",
+    "chapter": "Chapter 2: Structure and Function of the Pulp–Dentin Complex"
+   },
+   {
+    "book": "Cohen’s Pathways of the Pulp",
+    "edition": "12",
+    "pdfPage": 534,
+    "role": "textbook",
+    "page": "521",
+    "chapter": "13 Structure and Functions of the Dentin-Pulp Complex"
+   },
+   {
+    "book": "Cohen’s Pathways of the Pulp",
+    "edition": "12",
+    "pdfPage": 527,
+    "role": "textbook",
+    "page": "514",
+    "chapter": "13 Structure and Functions of the Dentin-Pulp Complex"
    }
   ]
  },
@@ -1760,6 +2351,22 @@
     "page": "78",
     "role": "textbook",
     "chapter": "Chapter 2: Structure and Function of the Pulp–Dentin Complex"
+   },
+   {
+    "book": "Cohen’s Pathways of the Pulp",
+    "edition": "12",
+    "pdfPage": 529,
+    "role": "textbook",
+    "page": "516",
+    "chapter": "13 Structure and Functions of the Dentin-Pulp Complex"
+   },
+   {
+    "book": "Cohen’s Pathways of the Pulp",
+    "edition": "12",
+    "pdfPage": 581,
+    "role": "textbook",
+    "page": "568",
+    "chapter": "14 Pulp Reactions to Caries and Dental Procedures"
    }
   ]
  },
@@ -1776,6 +2383,27 @@
     "page": "135",
     "section": "Mediators of bone resorption",
     "role": "textbook"
+   },
+   {
+    "book": "牙髓病科學雜誌（Journal of Endodontic Science）",
+    "title": "系統性疾病與用藥對根尖周圍炎之影響",
+    "year": 2023,
+    "volume": "14",
+    "issue": "2",
+    "pdfPage": 1,
+    "section": "單篇 PDF 第 1 頁",
+    "page": "8",
+    "url": "https://www.aeroc.org.tw/publications/magazine/2023081402/1.%E7%B3%BB%E7%B5%B1%E6%80%A7%E7%96%BE%E7%97%85%E8%88%87%E7%94%A8%E8%97%A5%E5%B0%8D%E6%A0%B9%E5%B0%96%E5%91%A8%E5%9C%8D%E7%82%8E%E4%B9%8B%E5%BD%B1%E9%9F%BF.pdf",
+    "role": "society",
+    "supplemental": true
+   },
+   {
+    "book": "Endodontics: Principles and Practice",
+    "edition": "6",
+    "pdfPage": 18,
+    "role": "textbook",
+    "page": "12",
+    "chapter": "1 - Pathogenesis of Pulp and Periapical Diseases"
    }
   ]
  },
@@ -1792,6 +2420,14 @@
     "page": "632",
     "section": "Lymphocytes in Asymptomatic Apical Periodontitis",
     "role": "textbook"
+   },
+   {
+    "book": "Cohen’s Pathways of the Pulp",
+    "edition": "12",
+    "pdfPage": 647,
+    "role": "textbook",
+    "page": "634",
+    "chapter": "16 Pathobiology of Apical Periodontitis"
    }
   ]
  },
@@ -1807,6 +2443,22 @@
     "page": "181",
     "role": "textbook",
     "chapter": "Chapter 6: Periradicular Disease"
+   },
+   {
+    "book": "Cohen’s Pathways of the Pulp",
+    "edition": "12",
+    "pdfPage": 97,
+    "role": "textbook",
+    "page": "84",
+    "chapter": "3 Lesions That Mimic Endodontic Pathosis"
+   },
+   {
+    "book": "Endodontics: Principles and Practice",
+    "edition": "6",
+    "pdfPage": 80,
+    "role": "textbook",
+    "page": "72",
+    "chapter": "4 - Endodontic Diagnosis and Treatment Planning"
    }
   ]
  },
@@ -1823,6 +2475,14 @@
     "page": "531",
     "section": "Chemical Mediators and Features of Pulpal Pain",
     "role": "textbook"
+   },
+   {
+    "book": "Textbook and Color Atlas of Traumatic Injuries to the Teeth",
+    "edition": "5",
+    "pdfPage": 38,
+    "role": "textbook",
+    "page": "20",
+    "chapter": "Chapter 1 Wound Healing Subsequent to Injury"
    }
   ]
  },
@@ -1871,6 +2531,30 @@
     "page": "632",
     "section": "Osteoprotegerin and RANKL",
     "role": "textbook"
+   },
+   {
+    "book": "Cohen’s Pathways of the Pulp",
+    "edition": "12",
+    "pdfPage": 636,
+    "role": "textbook",
+    "page": "623",
+    "chapter": "16 Pathobiology of Apical Periodontitis"
+   },
+   {
+    "book": "Ingle’s Endodontics",
+    "edition": "7",
+    "pdfPage": 221,
+    "role": "textbook",
+    "page": "196",
+    "chapter": "Chapter 6: Periradicular Disease"
+   },
+   {
+    "book": "Cohen’s Pathways of the Pulp",
+    "edition": "12",
+    "pdfPage": 638,
+    "role": "textbook",
+    "page": "625",
+    "chapter": "16 Pathobiology of Apical Periodontitis"
    }
   ]
  },
@@ -1901,6 +2585,14 @@
     "page": "603",
     "role": "textbook",
     "chapter": "15 Microbiology of Endodontic Infections"
+   },
+   {
+    "book": "Ingle’s Endodontics",
+    "edition": "7",
+    "pdfPage": 120,
+    "role": "textbook",
+    "page": "95",
+    "chapter": "Chapter 3: Microbial and Nonmicrobial Etiologies of Endodontic Diseases"
    }
   ]
  },
@@ -1940,6 +2632,14 @@
     "page": "630",
     "section": "Mediators of Increased Vascular Permeability",
     "role": "textbook"
+   },
+   {
+    "book": "Cohen’s Pathways of the Pulp",
+    "edition": "12",
+    "pdfPage": 641,
+    "role": "textbook",
+    "page": "628",
+    "chapter": "16 Pathobiology of Apical Periodontitis"
    }
   ]
  },
@@ -1994,6 +2694,22 @@
     "page": "21–26",
     "role": "supplement",
     "supplemental": true
+   },
+   {
+    "book": "Endodontics: Principles and Practice",
+    "edition": "6",
+    "pdfPage": 245,
+    "role": "textbook",
+    "page": "234",
+    "chapter": "12 - Root Canal Anatomy"
+   },
+   {
+    "book": "Ingle’s Endodontics",
+    "edition": "7",
+    "pdfPage": 1136,
+    "role": "textbook",
+    "page": "1111",
+    "chapter": "Chapter 36: Endodontic–Periodontal Interrelationships"
    }
   ],
   "textbookSupport": "Cohen 12e PDF 207／印刷 p.194 的根尖／根中／齒頸比例為 74%／11%／15%，未列根叉，且中段與齒頸的順序與 B 不同。Principles and Practice 6e PDF 245／印刷 p.234 另引 De Deus，使用不同分類。"
@@ -2075,6 +2791,30 @@
     "page": "118",
     "section": "Radiographic Appearance of Apical Lesions",
     "role": "textbook"
+   },
+   {
+    "book": "Cohen’s Pathways of the Pulp",
+    "edition": "12",
+    "pdfPage": 92,
+    "role": "textbook",
+    "page": "79",
+    "chapter": "3 Lesions That Mimic Endodontic Pathosis"
+   },
+   {
+    "book": "Textbook and Color Atlas of Traumatic Injuries to the Teeth",
+    "edition": "5",
+    "pdfPage": 331,
+    "role": "textbook",
+    "page": "313",
+    "chapter": "Chapter 12 Examination and Diagnosis of Dental Injuries"
+   },
+   {
+    "book": "Cohen’s Pathways of the Pulp",
+    "edition": "12",
+    "pdfPage": 876,
+    "role": "textbook",
+    "page": "863",
+    "chapter": "22 Chronic Cracks and Fractures"
    }
   ]
  },
@@ -2105,6 +2845,22 @@
     "pdfPage": 304,
     "page": "279",
     "role": "textbook",
+    "chapter": "Chapter 9: Imaging Devices and Techniques"
+   },
+   {
+    "book": "Ingle’s Endodontics",
+    "edition": "7",
+    "pdfPage": 278,
+    "role": "textbook",
+    "page": "253",
+    "chapter": "Chapter 8: Examination and Diagnosis of Pulp, Root Canal, and Periapical/Periradicular Conditions"
+   },
+   {
+    "book": "Ingle’s Endodontics",
+    "edition": "7",
+    "pdfPage": 301,
+    "role": "textbook",
+    "page": "276",
     "chapter": "Chapter 9: Imaging Devices and Techniques"
    }
   ]
@@ -2141,6 +2897,14 @@
     "url": "https://www.aeroc.org.tw/publications/magazine/2025081602/5.%E4%B8%8A%E9%A1%8E%E5%81%B4%E9%96%80%E9%BD%92%E9%9B%99%E7%89%99%E4%B8%AD%E7%89%99%E7%9A%84%E5%BE%AE%E5%89%B5%E6%B2%BB%E7%99%82-%E7%97%85%E4%BE%8B%E5%A0%B1%E5%91%8A.pdf",
     "role": "supplement",
     "supplemental": true
+   },
+   {
+    "book": "Ingle’s Endodontics",
+    "edition": "7",
+    "pdfPage": 826,
+    "role": "textbook",
+    "page": "801",
+    "chapter": "Chapter 24: Surgical Endodontics"
    }
   ],
   "textbookSupport": "Ingle 7e 書頁 866、868，內陷深度與 CEJ 的關係可區分型別；應依原考卷影像判讀。"
@@ -2167,6 +2931,14 @@
     "page": "306",
     "section": "Chelating Agents",
     "role": "textbook"
+   },
+   {
+    "book": "Endodontics: Principles and Practice",
+    "edition": "6",
+    "pdfPage": 317,
+    "role": "textbook",
+    "page": "305",
+    "chapter": "14 - Cleaning and Shaping"
    }
   ]
  },
@@ -2192,6 +2964,22 @@
     "page": "32",
     "section": "Management of Calcified Canals",
     "role": "textbook"
+   },
+   {
+    "book": "Ingle’s Endodontics",
+    "edition": "7",
+    "pdfPage": 801,
+    "role": "textbook",
+    "page": "776",
+    "chapter": "Chapter 23: Endodontic Orthograde Retreatment and Management of Mishaps"
+   },
+   {
+    "book": "Cohen’s Pathways of the Pulp",
+    "edition": "12",
+    "pdfPage": 297,
+    "role": "textbook",
+    "page": "284",
+    "chapter": "8 Cleaning and Shaping of the Root Canal System"
    }
   ]
  },
@@ -2217,6 +3005,22 @@
     "page": "413",
     "section": "Rationale for Surgical Treatment",
     "role": "textbook"
+   },
+   {
+    "book": "Endodontics: Principles and Practice",
+    "edition": "6",
+    "pdfPage": 182,
+    "role": "textbook",
+    "page": "171",
+    "chapter": "9 - Endodontic Emergencies and Therapeutics"
+   },
+   {
+    "book": "Cohen’s Pathways of the Pulp",
+    "edition": "12",
+    "pdfPage": 366,
+    "role": "textbook",
+    "page": "353",
+    "chapter": "10 Nonsurgical Retreatment"
    }
   ]
  },
@@ -2345,6 +3149,14 @@
     "url": "https://www.aeroc.org.tw/publications/magazine/2011080201/The%20Effect%20of%20Flap%20Design%20on%20Quality%20of%20Life%20in%20Periapical%20Surgery.pdf",
     "role": "society",
     "supplemental": true
+   },
+   {
+    "book": "Ingle’s Endodontics",
+    "edition": "7",
+    "pdfPage": 835,
+    "role": "textbook",
+    "page": "810",
+    "chapter": "Chapter 24: Surgical Endodontics"
    }
   ],
   "textbookSupport": "Cohen 12e p.434 描述包含骨膜的全厚瓣，切線要提供足夠視野和操作空間。"
@@ -2415,6 +3227,14 @@
     "page": "445",
     "section": "IRM and Super-EBA",
     "role": "textbook"
+   },
+   {
+    "book": "Cohen’s Pathways of the Pulp",
+    "edition": "12",
+    "pdfPage": 457,
+    "role": "textbook",
+    "page": "444",
+    "chapter": "11 Periradicular Surgery"
    }
   ]
  },
@@ -2438,6 +3258,22 @@
     "page": "1071",
     "role": "textbook",
     "chapter": "Chapter 34: Achieving Long-Term Success with Endodontic Therapy"
+   },
+   {
+    "book": "Cohen’s Pathways of the Pulp",
+    "edition": "12",
+    "pdfPage": 765,
+    "role": "textbook",
+    "page": "752",
+    "chapter": "19 Management of Endodontic Emergencies"
+   },
+   {
+    "book": "Endodontics: Principles and Practice",
+    "edition": "6",
+    "pdfPage": 56,
+    "role": "textbook",
+    "page": "48",
+    "chapter": "3 - Endodontic Radiology"
    }
   ]
  },
@@ -2481,6 +3317,22 @@
     "page": "423",
     "section": "Maxillary Sinus During Periradicular Surgery",
     "role": "textbook"
+   },
+   {
+    "book": "Cohen’s Pathways of the Pulp",
+    "edition": "12",
+    "pdfPage": 474,
+    "role": "textbook",
+    "page": "461",
+    "chapter": "11 Periradicular Surgery"
+   },
+   {
+    "book": "Cohen’s Pathways of the Pulp",
+    "edition": "12",
+    "pdfPage": 475,
+    "role": "textbook",
+    "page": "462",
+    "chapter": "11 Periradicular Surgery"
    }
   ]
  },
@@ -2529,6 +3381,38 @@
     "page": "387",
     "section": "Removal of separated instruments: staging platform",
     "role": "textbook"
+   },
+   {
+    "book": "Cohen’s Pathways of the Pulp",
+    "edition": "12",
+    "pdfPage": 303,
+    "role": "textbook",
+    "page": "290",
+    "chapter": "8 Cleaning and Shaping of the Root Canal System"
+   },
+   {
+    "book": "Ingle’s Endodontics",
+    "edition": "7",
+    "pdfPage": 610,
+    "role": "textbook",
+    "page": "585",
+    "chapter": "Chapter 20: Preparation of the Coronal and Radicular Spaces"
+   },
+   {
+    "book": "Ingle’s Endodontics",
+    "edition": "7",
+    "pdfPage": 612,
+    "role": "textbook",
+    "page": "587",
+    "chapter": "Chapter 20: Preparation of the Coronal and Radicular Spaces"
+   },
+   {
+    "book": "Endodontics: Principles and Practice",
+    "edition": "6",
+    "pdfPage": 322,
+    "role": "textbook",
+    "page": "310",
+    "chapter": "14 - Cleaning and Shaping"
    }
   ]
  },
@@ -2624,6 +3508,14 @@
     "page": "941",
     "role": "textbook",
     "chapter": "25 Endo-Perio"
+   },
+   {
+    "book": "Cohen’s Pathways of the Pulp",
+    "edition": "12",
+    "pdfPage": 958,
+    "role": "textbook",
+    "page": "945",
+    "chapter": "25 Endo-Perio"
    }
   ]
  },
@@ -2694,6 +3586,14 @@
     "page": "1139",
     "role": "textbook",
     "chapter": "Chapter 37: Endodontic Therapy in the Elderly Patient"
+   },
+   {
+    "book": "Ingle’s Endodontics",
+    "edition": "7",
+    "pdfPage": 1158,
+    "role": "textbook",
+    "page": "1133",
+    "chapter": "Chapter 37: Endodontic Therapy in the Elderly Patient"
    }
   ]
  },
@@ -2719,6 +3619,22 @@
     "page": "306",
     "section": "Chelating Agents",
     "role": "textbook"
+   },
+   {
+    "book": "Ingle’s Endodontics",
+    "edition": "7",
+    "pdfPage": 733,
+    "role": "textbook",
+    "page": "708",
+    "chapter": "Chapter 22: Obturation of the Radicular Spaces"
+   },
+   {
+    "book": "Ingle’s Endodontics",
+    "edition": "7",
+    "pdfPage": 740,
+    "role": "textbook",
+    "page": "715",
+    "chapter": "Chapter 22: Obturation of the Radicular Spaces"
    }
   ]
  },
@@ -2811,6 +3727,14 @@
     "doi": "10.1016/j.matbio.2009.03.006",
     "role": "supplement",
     "supplemental": true
+   },
+   {
+    "book": "Cohen’s Pathways of the Pulp",
+    "edition": "12",
+    "pdfPage": 494,
+    "role": "textbook",
+    "page": "481",
+    "chapter": "12 Regenerative Endodontics"
    }
   ],
   "textbookSupport": "2012 年 Dental Pulp 2e，書頁 19：DPP 分泌到細胞外後運抵礦化前緣，結合膠原並參與初始礦化；書中成核說明引用的是體外研究。"
@@ -2828,6 +3752,22 @@
     "page": "218",
     "section": "Maxillary First Molar Root Curvatures",
     "role": "textbook"
+   },
+   {
+    "book": "Ingle’s Endodontics",
+    "edition": "7",
+    "pdfPage": 41,
+    "role": "textbook",
+    "page": "16",
+    "chapter": "Chapter 1: Anatomy and Morphology of Teeth and Their Root Canal Systems"
+   },
+   {
+    "book": "Endodontics: Principles and Practice",
+    "edition": "6",
+    "pdfPage": 286,
+    "role": "textbook",
+    "page": "275",
+    "chapter": "13 - Isolation, Endodontic Access, and Length Determination"
    }
   ]
  },
@@ -2869,6 +3809,14 @@
     "page": "530",
     "section": "Hyperalgesia and Allodynia",
     "role": "textbook"
+   },
+   {
+    "book": "Endodontics: Principles and Practice",
+    "edition": "6",
+    "pdfPage": 93,
+    "role": "textbook",
+    "page": "84",
+    "chapter": "5 - Differential Diagnosis of Pains and Radiolucencies of Nonpulpal Origin"
    }
   ]
  },
@@ -2908,6 +3856,22 @@
     "page": "833",
     "role": "textbook",
     "chapter": "21 The Role of Endodontics After Dental Traumatic Injuries"
+   },
+   {
+    "book": "Cohen’s Pathways of the Pulp",
+    "edition": "12",
+    "pdfPage": 294,
+    "role": "textbook",
+    "page": "281",
+    "chapter": "8 Cleaning and Shaping of the Root Canal System"
+   },
+   {
+    "book": "Cohen’s Pathways of the Pulp",
+    "edition": "12",
+    "pdfPage": 328,
+    "role": "textbook",
+    "page": "315",
+    "chapter": "9 Obturation of the Cleaned and Shaped Root Canal System"
    }
   ]
  },
@@ -2933,6 +3897,22 @@
     "page": "530",
     "section": "Peripheral Sensitization",
     "role": "textbook"
+   },
+   {
+    "book": "Ingle’s Endodontics",
+    "edition": "7",
+    "pdfPage": 220,
+    "role": "textbook",
+    "page": "195",
+    "chapter": "Chapter 6: Periradicular Disease"
+   },
+   {
+    "book": "Ingle’s Endodontics",
+    "edition": "7",
+    "pdfPage": 230,
+    "role": "textbook",
+    "page": "205",
+    "chapter": "Chapter 7: Dental Innervations and Pain of Pulpal Origin"
    }
   ]
  },
@@ -2959,6 +3939,14 @@
     "url": "https://www.aeroc.org.tw/publications/magazine/2025081602/3.%E5%9E%82%E7%9B%B4%E7%89%99%E6%A0%B9%E6%96%B7%E8%A3%82%E7%89%99%E9%BD%92%E6%8E%A5%E5%8F%97%E6%A0%B9%E5%B0%96%E5%91%A8%E5%9C%8D%E6%89%8B%E8%A1%93%E4%B9%8B%E9%A0%90%E5%BE%8C%E5%9B%A0%E7%B4%A0-%E5%9B%9E%E6%BA%AF%E6%80%A7%E7%A0%94%E7%A9%B6.pdf",
     "role": "supplement",
     "supplemental": true
+   },
+   {
+    "book": "Ingle’s Endodontics",
+    "edition": "7",
+    "pdfPage": 416,
+    "role": "textbook",
+    "page": "391",
+    "chapter": "Chapter 13: Crown-Originating Dental Fractures"
    }
   ],
   "textbookSupport": "Ingle 7e 書頁 405，垂直牙根斷裂的起始位置、斷裂平面與範圍。"
@@ -2985,6 +3973,14 @@
     "page": "345",
     "section": "Causes of Posttreatment Disease",
     "role": "textbook"
+   },
+   {
+    "book": "Ingle’s Endodontics",
+    "edition": "7",
+    "pdfPage": 123,
+    "role": "textbook",
+    "page": "98",
+    "chapter": "Chapter 3: Microbial and Nonmicrobial Etiologies of Endodontic Diseases"
    }
   ]
  },
@@ -3001,6 +3997,14 @@
     "page": "418",
     "section": "Healing of Periradicular Excisional Wounds",
     "role": "textbook"
+   },
+   {
+    "book": "Ingle’s Endodontics",
+    "edition": "7",
+    "pdfPage": 847,
+    "role": "textbook",
+    "page": "822",
+    "chapter": "Chapter 24: Surgical Endodontics"
    }
   ]
  },
@@ -3035,6 +4039,14 @@
     "pdfPage": 426,
     "page": "413",
     "role": "textbook"
+   },
+   {
+    "book": "Ingle’s Endodontics",
+    "edition": "7",
+    "pdfPage": 991,
+    "role": "textbook",
+    "page": "966",
+    "chapter": "Chapter 30: Treatment of Endodontic Abscesses/Cellulitis, Cysts, and Flare-ups"
    }
   ]
  },
@@ -3058,6 +4070,14 @@
     "page": "1118",
     "role": "textbook",
     "chapter": "Chapter 36: Endodontic–Periodontal Interrelationships"
+   },
+   {
+    "book": "Cohen’s Pathways of the Pulp",
+    "edition": "12",
+    "pdfPage": 634,
+    "role": "textbook",
+    "page": "621",
+    "chapter": "16 Pathobiology of Apical Periodontitis"
    }
   ]
  },
@@ -3120,6 +4140,14 @@
     "page": "201",
     "section": "Straight-line Access and Access Cavity Preparations",
     "role": "textbook"
+   },
+   {
+    "book": "Endodontics: Principles and Practice",
+    "edition": "6",
+    "pdfPage": 292,
+    "role": "textbook",
+    "page": "281",
+    "chapter": "13 - Isolation, Endodontic Access, and Length Determination"
    }
   ]
  },
@@ -3153,6 +4181,14 @@
     "page": "67",
     "role": "textbook",
     "chapter": "Chapter 2: Structure and Function of the Pulp–Dentin Complex"
+   },
+   {
+    "book": "Ingle’s Endodontics",
+    "edition": "7",
+    "pdfPage": 89,
+    "role": "textbook",
+    "page": "64",
+    "chapter": "Chapter 2: Structure and Function of the Pulp–Dentin Complex"
    }
   ]
  },
@@ -3179,6 +4215,30 @@
     "url": "https://www.aeroc.org.tw/publications/magazine/2026021701/2.%E6%A0%B9%E5%B0%96%E7%97%85%E7%81%B6%E5%A4%A7%E5%B0%8F%E5%B0%8D%E6%A9%9F%E5%99%A8%E5%AD%B8%E7%BF%92%E9%91%91%E5%88%A5%E6%A0%B9%E5%B0%96%E7%89%87%E4%B8%8A%E6%A0%B9%E5%B0%96%E5%9B%8A%E8%85%AB%E8%88%87%E8%82%89%E8%8A%BD%E8%85%AB%E7%9A%84%E5%BD%B1%E9%9F%BF.pdf",
     "role": "society",
     "supplemental": true
+   },
+   {
+    "book": "Ingle’s Endodontics",
+    "edition": "7",
+    "pdfPage": 261,
+    "role": "textbook",
+    "page": "236",
+    "chapter": "Chapter 8: Examination and Diagnosis of Pulp, Root Canal, and Periapical/Periradicular Conditions"
+   },
+   {
+    "book": "Ingle’s Endodontics",
+    "edition": "7",
+    "pdfPage": 208,
+    "role": "textbook",
+    "page": "183",
+    "chapter": "Chapter 6: Periradicular Disease"
+   },
+   {
+    "book": "Ingle’s Endodontics",
+    "edition": "7",
+    "pdfPage": 260,
+    "role": "textbook",
+    "page": "235",
+    "chapter": "Chapter 8: Examination and Diagnosis of Pulp, Root Canal, and Periapical/Periradicular Conditions"
    }
   ],
   "textbookSupport": "Cohen 12e 書頁 636，根尖囊腫組織學及 true／pocket cyst 分型。"
@@ -3196,6 +4256,30 @@
     "page": "172",
     "section": "Intraosseous Injection and Bupivacaine",
     "role": "textbook"
+   },
+   {
+    "book": "Cohen’s Pathways of the Pulp",
+    "edition": "12",
+    "pdfPage": 183,
+    "role": "textbook",
+    "page": "170",
+    "chapter": "6 Pain Control"
+   },
+   {
+    "book": "Endodontics: Principles and Practice",
+    "edition": "6",
+    "pdfPage": 155,
+    "role": "textbook",
+    "page": "145",
+    "chapter": "8 - Local Anesthesia"
+   },
+   {
+    "book": "Cohen’s Pathways of the Pulp",
+    "edition": "12",
+    "pdfPage": 186,
+    "role": "textbook",
+    "page": "173",
+    "chapter": "6 Pain Control"
    }
   ]
  },
@@ -3221,6 +4305,14 @@
     "page": "575",
     "section": "Periodontal Therapy and Pulp Response",
     "role": "textbook"
+   },
+   {
+    "book": "Ingle’s Endodontics",
+    "edition": "7",
+    "pdfPage": 169,
+    "role": "textbook",
+    "page": "144",
+    "chapter": "Chapter 5: Pulpal Pathosis"
    }
   ]
  },
@@ -3316,6 +4408,14 @@
     "page": "450",
     "section": "Suture Materials in Periradicular Surgery",
     "role": "textbook"
+   },
+   {
+    "book": "Cohen’s Pathways of the Pulp",
+    "edition": "12",
+    "pdfPage": 461,
+    "role": "textbook",
+    "page": "448",
+    "chapter": "11 Periradicular Surgery"
    }
   ]
  },
@@ -3355,6 +4455,14 @@
     "support": "嚴格判準下，有病灶組的加權成功率為 65.7%，無病灶組為 93.5%，差 27.8 個百分點。",
     "role": "supplement",
     "supplemental": true
+   },
+   {
+    "book": "Cohen’s Pathways of the Pulp",
+    "edition": "12",
+    "pdfPage": 319,
+    "role": "textbook",
+    "page": "306",
+    "chapter": "9 Obturation of the Cleaned and Shaped Root Canal System"
    }
   ],
   "textbookSupport": "Ingle 7e p.360 的段落討論再治療預後與術前根尖狀態。"
@@ -3372,6 +4480,22 @@
     "page": "102",
     "section": "Clinical and Radiographic Features of Periapical Radiolucencies",
     "role": "textbook"
+   },
+   {
+    "book": "Cohen’s Pathways of the Pulp",
+    "edition": "12",
+    "pdfPage": 958,
+    "role": "textbook",
+    "page": "945",
+    "chapter": "25 Endo-Perio"
+   },
+   {
+    "book": "Ingle’s Endodontics",
+    "edition": "7",
+    "pdfPage": 1143,
+    "role": "textbook",
+    "page": "1118",
+    "chapter": "Chapter 36: Endodontic–Periodontal Interrelationships"
    }
   ]
  },
@@ -3388,6 +4512,34 @@
     "page": "806",
     "section": "Local Anesthetic Medications",
     "role": "textbook"
+   },
+   {
+    "book": "Ingle’s Endodontics",
+    "edition": "7",
+    "pdfPage": 1037,
+    "role": "textbook",
+    "page": "1012",
+    "chapter": "Chapter 32: Drug Interactions and Laboratory Tests"
+   },
+   {
+    "book": "Clinical Pharmacology & Therapeutics",
+    "title": "Differential effect of chronic renal failure on the pharmacokinetics of lidocaine in patients receiving and not receiving hemodialysis",
+    "year": 2006,
+    "section": "Abstract：Methods、Results，非透析重度腎功能不全組",
+    "doi": "10.1016/j.clpt.2006.08.020",
+    "pmid": "17178261",
+    "supplemental": true,
+    "url": "https://pubmed.ncbi.nlm.nih.gov/17178261/",
+    "role": "supplement"
+   },
+   {
+    "book": "U.S. Food and Drug Administration",
+    "title": "2% Xylocaine DENTAL with epinephrine prescribing information",
+    "year": 2018,
+    "section": "Pharmacokinetics and metabolism；Dosage and administration",
+    "supplemental": true,
+    "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2018/021381s006lbl.pdf#page=2",
+    "role": "supplement"
    }
   ]
  },
@@ -3420,6 +4572,30 @@
     "page": "309",
     "section": "Accessory Canals and Outcome",
     "role": "textbook"
+   },
+   {
+    "book": "Cohen’s Pathways of the Pulp",
+    "edition": "12",
+    "pdfPage": 207,
+    "role": "textbook",
+    "page": "194",
+    "chapter": "7 Tooth Morphology and Pulpal Access Cavities"
+   },
+   {
+    "book": "Cohen’s Pathways of the Pulp",
+    "edition": "12",
+    "pdfPage": 953,
+    "role": "textbook",
+    "page": "940",
+    "chapter": "25 Endo-Perio"
+   },
+   {
+    "book": "Ingle’s Endodontics",
+    "edition": "7",
+    "pdfPage": 30,
+    "role": "textbook",
+    "page": "5",
+    "chapter": "Chapter 1: Anatomy and Morphology of Teeth and Their Root Canal Systems"
    }
   ]
  },
@@ -3436,6 +4612,22 @@
     "page": "517",
     "section": "Pulp Fibroblast",
     "role": "textbook"
+   },
+   {
+    "book": "Ingle’s Endodontics",
+    "edition": "7",
+    "pdfPage": 911,
+    "role": "textbook",
+    "page": "886",
+    "chapter": "Chapter 27: Vital Pulp Therapy"
+   },
+   {
+    "book": "Ingle’s Endodontics",
+    "edition": "7",
+    "pdfPage": 961,
+    "role": "textbook",
+    "page": "936",
+    "chapter": "Chapter 29: Regenerative Endodontics"
    }
   ]
  },
@@ -3452,6 +4644,30 @@
     "page": "518",
     "section": "Dendritic Cell",
     "role": "textbook"
+   },
+   {
+    "book": "Ingle’s Endodontics",
+    "edition": "7",
+    "pdfPage": 169,
+    "role": "textbook",
+    "page": "144",
+    "chapter": "Chapter 5: Pulpal Pathosis"
+   },
+   {
+    "book": "Ingle’s Endodontics",
+    "edition": "7",
+    "pdfPage": 171,
+    "role": "textbook",
+    "page": "146",
+    "chapter": "Chapter 5: Pulpal Pathosis"
+   },
+   {
+    "book": "Cohen’s Pathways of the Pulp",
+    "edition": "12",
+    "pdfPage": 500,
+    "role": "textbook",
+    "page": "487",
+    "chapter": "12 Regenerative Endodontics"
    }
   ]
  },
@@ -3468,6 +4684,14 @@
     "page": "178",
     "section": "Table 6.5 Oxford League Table of Analgesic Efficacy",
     "role": "textbook"
+   },
+   {
+    "book": "Cohen’s Pathways of the Pulp",
+    "edition": "12",
+    "pdfPage": 192,
+    "role": "textbook",
+    "page": "179",
+    "chapter": "6 Pain Control"
    }
   ]
  },
@@ -3484,6 +4708,46 @@
     "page": "482",
     "section": "Release of Dentin-Derived Growth Factors",
     "role": "textbook"
+   },
+   {
+    "book": "Textbook and Color Atlas of Traumatic Injuries to the Teeth",
+    "edition": "5",
+    "pdfPage": 741,
+    "role": "textbook",
+    "page": "723",
+    "chapter": "Chapter 26 Regenerative Endodontics"
+   },
+   {
+    "book": "Cohen’s Pathways of the Pulp",
+    "edition": "12",
+    "pdfPage": 510,
+    "role": "textbook",
+    "page": "497",
+    "chapter": "12 Regenerative Endodontics"
+   },
+   {
+    "book": "Cohen’s Pathways of the Pulp",
+    "edition": "12",
+    "pdfPage": 511,
+    "role": "textbook",
+    "page": "498",
+    "chapter": "12 Regenerative Endodontics"
+   },
+   {
+    "book": "Ingle’s Endodontics",
+    "edition": "7",
+    "pdfPage": 669,
+    "role": "textbook",
+    "page": "644",
+    "chapter": "Chapter 21: Irrigants and Intracanal Medicaments"
+   },
+   {
+    "book": "Ingle’s Endodontics",
+    "edition": "7",
+    "pdfPage": 970,
+    "role": "textbook",
+    "page": "945",
+    "chapter": "Chapter 29: Regenerative Endodontics"
    }
   ]
  },
@@ -3520,6 +4784,14 @@
     "doi": "10.1016/j.joen.2015.07.013",
     "role": "society",
     "supplemental": true
+   },
+   {
+    "book": "Endodontics: Principles and Practice",
+    "edition": "6",
+    "pdfPage": 59,
+    "role": "textbook",
+    "page": "51",
+    "chapter": "3 - Endodontic Radiology"
    }
   ],
   "textbookSupport": "Cohen 12e 書頁 41、71（PDF 54、84）說明依目標區選擇有限視野、常規影像與較複雜診斷的適應症。"
@@ -3537,6 +4809,36 @@
     "page": "568",
     "section": "Stability of the Hybrid Layer",
     "role": "textbook"
+   },
+   {
+    "book": "Cohen’s Pathways of the Pulp",
+    "edition": "12",
+    "pdfPage": 689,
+    "role": "textbook",
+    "page": "676",
+    "chapter": "17 Evaluation of Outcomes"
+   },
+   {
+    "book": "Cohen’s Pathways of the Pulp",
+    "edition": "12",
+    "pdfPage": 291,
+    "role": "textbook",
+    "page": "278",
+    "chapter": "8 Cleaning and Shaping of the Root Canal System"
+   },
+   {
+    "book": "Journal of Endodontics",
+    "title": "Residual antimicrobial activity after canal irrigation with chlorhexidine",
+    "year": 1997,
+    "volume": 23,
+    "issue": 4,
+    "page": "230",
+    "section": "Results，Table 1、Fig. 2；Methods 的抑菌圈測試",
+    "doi": "10.1016/S0099-2399(97)80052-0",
+    "pmid": "9594771",
+    "supplemental": true,
+    "url": "https://pubmed.ncbi.nlm.nih.gov/9594771/",
+    "role": "supplement"
    }
   ]
  },
@@ -3599,6 +4901,14 @@
     "page": "345",
     "section": "Causes of Posttreatment Disease",
     "role": "textbook"
+   },
+   {
+    "book": "Cohen’s Pathways of the Pulp",
+    "edition": "12",
+    "pdfPage": 357,
+    "role": "textbook",
+    "page": "344",
+    "chapter": "10 Nonsurgical Retreatment"
    }
   ]
  },
@@ -3682,6 +4992,14 @@
     "page": "311",
     "section": "Smear Layer",
     "role": "textbook"
+   },
+   {
+    "book": "Endodontics: Principles and Practice",
+    "edition": "6",
+    "pdfPage": 316,
+    "role": "textbook",
+    "page": "304",
+    "chapter": "14 - Cleaning and Shaping"
    }
   ]
  },
@@ -3745,6 +5063,14 @@
     "page": "250",
     "section": "Table Comparing Maxillary First and Second Molars",
     "role": "textbook"
+   },
+   {
+    "book": "Ingle’s Endodontics",
+    "edition": "7",
+    "pdfPage": 46,
+    "role": "textbook",
+    "page": "21",
+    "chapter": "Chapter 1: Anatomy and Morphology of Teeth and Their Root Canal Systems"
    }
   ]
  },
@@ -3777,6 +5103,38 @@
     "page": "519",
     "section": "Pulpal cells and mast cells",
     "role": "textbook"
+   },
+   {
+    "book": "Cohen’s Pathways of the Pulp",
+    "edition": "12",
+    "pdfPage": 532,
+    "role": "textbook",
+    "page": "519",
+    "chapter": "13 Structure and Functions of the Dentin-Pulp Complex"
+   },
+   {
+    "book": "Ingle’s Endodontics",
+    "edition": "7",
+    "pdfPage": 170,
+    "role": "textbook",
+    "page": "145",
+    "chapter": "Chapter 5: Pulpal Pathosis"
+   },
+   {
+    "book": "Cohen’s Pathways of the Pulp",
+    "edition": "12",
+    "pdfPage": 579,
+    "role": "textbook",
+    "page": "566",
+    "chapter": "14 Pulp Reactions to Caries and Dental Procedures"
+   },
+   {
+    "book": "Endodontics: Principles and Practice",
+    "edition": "6",
+    "pdfPage": 159,
+    "role": "textbook",
+    "page": "149",
+    "chapter": "8 - Local Anesthesia"
    }
   ]
  },
@@ -3802,6 +5160,22 @@
     "page": "512–530",
     "section": "Primary infection and acute apical abscesses",
     "role": "review"
+   },
+   {
+    "book": "Ingle’s Endodontics",
+    "edition": "7",
+    "pdfPage": 116,
+    "role": "textbook",
+    "page": "91",
+    "chapter": "Chapter 3: Microbial and Nonmicrobial Etiologies of Endodontic Diseases"
+   },
+   {
+    "book": "Ingle’s Endodontics",
+    "edition": "7",
+    "pdfPage": 120,
+    "role": "textbook",
+    "page": "95",
+    "chapter": "Chapter 3: Microbial and Nonmicrobial Etiologies of Endodontic Diseases"
    }
   ]
  },
@@ -3954,6 +5328,14 @@
     "url": "https://www.aeroc.org.tw/publications/magazine/2024081502/2.%E6%B8%9B%E5%A3%93%E8%A1%93%E5%B0%8D%E5%A4%A7%E5%9E%8B%E6%A0%B9%E5%B0%96%E7%97%85%E7%81%B6%E7%99%BC%E7%82%8E%E5%92%8C%E7%B5%84%E7%B9%94%E4%BF%AE%E5%BE%A9%E7%94%9F%E7%89%A9%E6%A8%99%E8%AA%8C%E8%A1%A8%E7%8F%BE%E7%9A%84%E5%BD%B1%E9%9F%BF.pdf",
     "role": "supplement",
     "supplemental": true
+   },
+   {
+    "book": "Ingle’s Endodontics",
+    "edition": "7",
+    "pdfPage": 813,
+    "role": "textbook",
+    "page": "788",
+    "chapter": "Chapter 23: Endodontic Orthograde Retreatment and Management of Mishaps"
    }
   ],
   "textbookSupport": "Ingle 7e 書頁 189 與 Cohen 12e 書頁 413：病灶大小本身不足以決定是否優先手術。"
@@ -4009,6 +5391,33 @@
     "page": "592",
     "role": "textbook",
     "chapter": "15 Microbiology of Endodontic Infections"
+   },
+   {
+    "book": "Heliyon",
+    "title": "Three-dimension model of root canal morphology of primary maxillary incisors by micro-computed tomography study",
+    "year": 2024,
+    "volume": 10,
+    "issue": 3,
+    "page": "e25890",
+    "section": "Abstract；Results，四個根管切面寬度比較",
+    "doi": "10.1016/j.heliyon.2024.e25890",
+    "pmid": "38371975",
+    "supplemental": true,
+    "url": "https://pubmed.ncbi.nlm.nih.gov/38371975/",
+    "role": "supplement"
+   },
+   {
+    "book": "Pediatric Dentistry",
+    "title": "Diagnosis Dilemmas in Vital Pulp Therapy: Treatment for the Toothache Is Changing, Especially in Young, Immature Teeth",
+    "year": 2008,
+    "volume": 30,
+    "issue": 3,
+    "page": "198",
+    "section": "Development of Roots and Root Canals，乳 molar 段",
+    "pmid": "18615984",
+    "supplemental": true,
+    "url": "https://www.aapd.org/globalassets/media/publications/archives/197-205.pdf#page=2",
+    "role": "society"
    }
   ]
  },
@@ -4024,6 +5433,36 @@
     "page": "750",
     "role": "textbook",
     "chapter": "Chapter 23: Endodontic Orthograde Retreatment and Management of Mishaps"
+   },
+   {
+    "book": "International Journal of Oral Science",
+    "title": "Experts consensus on the procedure of dental operative microscope in endodontics and operative dentistry",
+    "edition": "15, article 43",
+    "year": 2023,
+    "section": "Select the appropriate magnification, PDF p.5",
+    "doi": "10.1038/s41368-023-00247-y",
+    "supplemental": true,
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10507013/",
+    "role": "supplement"
+   },
+   {
+    "book": "Dental Clinics of North America",
+    "title": "The use of the operating microscope in endodontics",
+    "year": 2010,
+    "page": "199–200",
+    "section": "The OM in Endodontics, Fig. 8",
+    "doi": "10.1016/j.cden.2010.01.002",
+    "supplemental": true,
+    "url": "https://doi.org/10.1016/j.cden.2010.01.002",
+    "role": "supplement"
+   },
+   {
+    "book": "Ingle’s Endodontics",
+    "edition": "7",
+    "pdfPage": 542,
+    "role": "textbook",
+    "page": "517",
+    "chapter": "Chapter 19: Preparation for Treatment"
    }
   ]
  },
@@ -4157,6 +5596,30 @@
     "page": "153",
     "section": "Hyperplastic Pulpitis and Figure 5-21 Pulp Polyp",
     "role": "textbook"
+   },
+   {
+    "book": "Endodontics: Principles and Practice",
+    "edition": "6",
+    "pdfPage": 17,
+    "role": "textbook",
+    "page": "11",
+    "chapter": "1 - Pathogenesis of Pulp and Periapical Diseases"
+   },
+   {
+    "book": "Ingle’s Endodontics",
+    "edition": "7",
+    "pdfPage": 252,
+    "role": "textbook",
+    "page": "227",
+    "chapter": "Chapter 8: Examination and Diagnosis of Pulp, Root Canal, and Periapical/Periradicular Conditions"
+   },
+   {
+    "book": "Endodontics: Principles and Practice",
+    "edition": "6",
+    "pdfPage": 18,
+    "role": "textbook",
+    "page": "12",
+    "chapter": "1 - Pathogenesis of Pulp and Periapical Diseases"
    }
   ]
  },
@@ -4201,6 +5664,29 @@
     "url": "https://www.aeroc.org.tw/publications/magazine/2014070501/Endodontic%20Irrigation%20Systems.pdf",
     "role": "society",
     "supplemental": true
+   },
+   {
+    "book": "Antimicrobial Agents and Chemotherapy",
+    "title": "An Enterococcus faecalis ABC homologue (Lsa) is required for the resistance of this species to clindamycin and quinupristin-dalfopristin",
+    "year": 2002,
+    "volume": 46,
+    "issue": 6,
+    "page": "1845–1850",
+    "section": "Abstract；Results，抗藥性與 lsa",
+    "doi": "10.1128/AAC.46.6.1845-1850.2002",
+    "pmid": "12019099",
+    "supplemental": true,
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC127256/",
+    "role": "supplement"
+   },
+   {
+    "book": "U.S. Food and Drug Administration",
+    "title": "Metronidazole tablets prescribing information",
+    "year": 2024,
+    "section": "Clinical Pharmacology — Microbiology；Mechanism of Action",
+    "supplemental": true,
+    "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2024/018930s016%2C018845s017lbl.pdf#page=4",
+    "role": "supplement"
    }
   ],
   "textbookSupport": "Ingle 7e p.650 有不同沖洗液對 E. faecalis 的殺菌比較；Cohen 12e pp.276、282 討論氯己定與氫氧化鈣。"
@@ -4218,6 +5704,14 @@
     "page": "595",
     "section": "Prevalence of Intraradicular Biofilms",
     "role": "textbook"
+   },
+   {
+    "book": "Ingle’s Endodontics",
+    "edition": "7",
+    "pdfPage": 676,
+    "role": "textbook",
+    "page": "651",
+    "chapter": "Chapter 21: Irrigants and Intracanal Medicaments"
    }
   ]
  },
@@ -4278,6 +5772,30 @@
     "section": "Factors Affecting Effective Dose ／ Three-dimensional Detection of Resorption",
     "doi": "10.1111/iej.13115",
     "role": "review"
+   },
+   {
+    "book": "Endodontics: Principles and Practice",
+    "edition": "6",
+    "pdfPage": 59,
+    "role": "textbook",
+    "page": "51",
+    "chapter": "3 - Endodontic Radiology"
+   },
+   {
+    "book": "Ingle’s Endodontics",
+    "edition": "7",
+    "pdfPage": 323,
+    "role": "textbook",
+    "page": "298",
+    "chapter": "Chapter 9: Imaging Devices and Techniques"
+   },
+   {
+    "book": "Cohen’s Pathways of the Pulp",
+    "edition": "12",
+    "pdfPage": 439,
+    "role": "textbook",
+    "page": "426",
+    "chapter": "11 Periradicular Surgery"
    }
   ]
  },
@@ -4309,6 +5827,14 @@
     "page": "438",
     "section": "Ferric Sulfate",
     "role": "textbook"
+   },
+   {
+    "book": "Ingle’s Endodontics",
+    "edition": "7",
+    "pdfPage": 1189,
+    "role": "textbook",
+    "page": "1164",
+    "chapter": "Chapter 38: Endodontic Therapy in the Pediatric Patient"
    }
   ]
  },
@@ -4334,6 +5860,43 @@
     "page": "694",
     "section": "Outcome of Nonsurgical Retreatment and Technical Obstacles",
     "role": "textbook"
+   },
+   {
+    "book": "牙髓病科學雜誌（Journal of Endodontic Science）",
+    "title": "非手術性根管再治療之預後及影響因子",
+    "year": 2022,
+    "volume": "13",
+    "issue": "2",
+    "pdfPage": 2,
+    "section": "單篇 PDF 第 2 頁",
+    "page": "11",
+    "url": "https://www.aeroc.org.tw/publications/magazine/2022081302/01.%E9%9D%9E%E6%89%8B%E8%A1%93%E6%80%A7%E6%A0%B9%E7%AE%A1%E5%86%8D%E6%B2%BB%E7%99%82%E4%B9%8B%E9%A0%90%E5%BE%8C%E5%8F%8A%E5%BD%B1%E9%9F%BF%E5%9B%A0%E5%AD%90.pdf",
+    "role": "society",
+    "supplemental": true
+   },
+   {
+    "book": "Ingle’s Endodontics",
+    "edition": "7",
+    "pdfPage": 385,
+    "role": "textbook",
+    "page": "360",
+    "chapter": "Chapter 11: Treatment Planning and Case Selection"
+   },
+   {
+    "book": "Cohen’s Pathways of the Pulp",
+    "edition": "12",
+    "pdfPage": 160,
+    "role": "textbook",
+    "page": "147",
+    "chapter": "5 Case Assessment and Treatment Planning"
+   },
+   {
+    "book": "Cohen’s Pathways of the Pulp",
+    "edition": "12",
+    "pdfPage": 781,
+    "role": "textbook",
+    "page": "768",
+    "chapter": "20 Managing Iatrogenic Events"
    }
   ]
  },
@@ -4359,6 +5922,14 @@
     "page": "130",
     "section": "Incision and Drainage Armamentarium",
     "role": "textbook"
+   },
+   {
+    "book": "Ingle’s Endodontics",
+    "edition": "7",
+    "pdfPage": 1001,
+    "role": "textbook",
+    "page": "976",
+    "chapter": "Chapter 30: Treatment of Endodontic Abscesses/Cellulitis, Cysts, and Flare-ups"
    }
   ]
  },
@@ -4434,6 +6005,14 @@
     "pdfPage": 210,
     "page": "197",
     "role": "textbook"
+   },
+   {
+    "book": "Endodontics: Principles and Practice",
+    "edition": "6",
+    "pdfPage": 240,
+    "role": "textbook",
+    "page": "229",
+    "chapter": "12 - Root Canal Anatomy"
    }
   ]
  },
@@ -4450,6 +6029,22 @@
     "page": "528",
     "section": "Hydrodynamic Mechanism of Dentin Sensitivity",
     "role": "textbook"
+   },
+   {
+    "book": "Cohen’s Pathways of the Pulp",
+    "edition": "12",
+    "pdfPage": 537,
+    "role": "textbook",
+    "page": "524",
+    "chapter": "13 Structure and Functions of the Dentin-Pulp Complex"
+   },
+   {
+    "book": "Cohen’s Pathways of the Pulp",
+    "edition": "12",
+    "pdfPage": 133,
+    "role": "textbook",
+    "page": "120",
+    "chapter": "4 Diagnosis of the Nonodontogenic Toothache"
    }
   ]
  },
@@ -4485,6 +6080,41 @@
     "section": "Functional Studies of Regulatory Cytokines",
     "role": "supplement",
     "supplemental": true
+   },
+   {
+    "book": "Australian Endodontic Journal",
+    "title": "Pro-inflammatory cytokine levels in human apical periodontitis: Correlation with clinical and histological findings",
+    "year": 2015,
+    "volume": "41",
+    "issue": "2",
+    "page": "72–77",
+    "section": "Results, Table 2（p. 74）",
+    "supplemental": true,
+    "doi": "10.1111/aej.12072",
+    "url": "https://doi.org/10.1111/aej.12072",
+    "role": "supplement"
+   },
+   {
+    "book": "Journal of Endodontics",
+    "title": "Interleukin 1-beta in symptomatic and asymptomatic human periradicular lesions",
+    "year": 1994,
+    "volume": "20",
+    "issue": "5",
+    "page": "225–227",
+    "section": "Abstract, Results",
+    "supplemental": true,
+    "doi": "10.1016/S0099-2399(06)80282-7",
+    "pmid": "7931012",
+    "url": "https://doi.org/10.1016/S0099-2399(06)80282-7",
+    "role": "supplement"
+   },
+   {
+    "book": "Ingle’s Endodontics",
+    "edition": "7",
+    "pdfPage": 160,
+    "role": "textbook",
+    "page": "135",
+    "chapter": "Chapter 4: Inflammation and Immunological Responses"
    }
   ]
  },
@@ -4501,6 +6131,30 @@
     "page": "345",
     "section": "Microbial Causes of Posttreatment Disease",
     "role": "textbook"
+   },
+   {
+    "book": "Cohen’s Pathways of the Pulp",
+    "edition": "12",
+    "pdfPage": 621,
+    "role": "textbook",
+    "page": "608",
+    "chapter": "15 Microbiology of Endodontic Infections"
+   },
+   {
+    "book": "Ingle’s Endodontics",
+    "edition": "7",
+    "pdfPage": 126,
+    "role": "textbook",
+    "page": "101",
+    "chapter": "Chapter 3: Microbial and Nonmicrobial Etiologies of Endodontic Diseases"
+   },
+   {
+    "book": "Endodontics: Principles and Practice",
+    "edition": "6",
+    "pdfPage": 22,
+    "role": "textbook",
+    "page": "16",
+    "chapter": "1 - Pathogenesis of Pulp and Periapical Diseases"
    }
   ]
  },
@@ -4535,6 +6189,22 @@
     "page": "569",
     "section": "Reactionary Dentin and Tubular Permeability",
     "role": "textbook"
+   },
+   {
+    "book": "Cohen’s Pathways of the Pulp",
+    "edition": "12",
+    "pdfPage": 599,
+    "role": "textbook",
+    "page": "586",
+    "chapter": "15 Microbiology of Endodontic Infections"
+   },
+   {
+    "book": "Ingle’s Endodontics",
+    "edition": "7",
+    "pdfPage": 111,
+    "role": "textbook",
+    "page": "86",
+    "chapter": "Chapter 3: Microbial and Nonmicrobial Etiologies of Endodontic Diseases"
    }
   ]
  },
@@ -4621,6 +6291,45 @@
     "page": "306",
     "section": "Interaction of EDTA with Sodium Hypochlorite",
     "role": "textbook"
+   },
+   {
+    "book": "Ingle’s Endodontics",
+    "edition": "7",
+    "pdfPage": 1025,
+    "role": "textbook",
+    "page": "1000",
+    "chapter": "Chapter 31: Management Considerations for the Medically Complex Endodontic Patient"
+   },
+   {
+    "book": "Cohen’s Pathways of the Pulp",
+    "edition": "12",
+    "pdfPage": 286,
+    "role": "textbook",
+    "page": "273",
+    "chapter": "8 Cleaning and Shaping of the Root Canal System"
+   },
+   {
+    "book": "Journal of Endodontics",
+    "title": "Effects of calcium hydroxide and sodium hypochlorite on the dissolution of necrotic porcine muscle tissue",
+    "year": 1988,
+    "volume": "14",
+    "issue": "3",
+    "page": "125–127",
+    "section": "Abstract and Results",
+    "supplemental": true,
+    "doi": "10.1016/S0099-2399(88)80212-7",
+    "pmid": "3268627",
+    "url": "https://doi.org/10.1016/S0099-2399(88)80212-7",
+    "role": "supplement"
+   },
+   {
+    "book": "Cohen’s Pathways of the Pulp",
+    "edition": "12",
+    "chapter": "8 Cleaning and Shaping of the Root Canal System",
+    "pdfPage": 287,
+    "page": "274",
+    "section": "Sodium Hypochlorite — Tissue Dissolution",
+    "role": "textbook"
    }
   ]
  },
@@ -4671,6 +6380,14 @@
     "page": "345",
     "section": "Foreign Bodies in Posttreatment Disease",
     "role": "textbook"
+   },
+   {
+    "book": "Cohen’s Pathways of the Pulp",
+    "edition": "12",
+    "pdfPage": 798,
+    "role": "textbook",
+    "page": "785",
+    "chapter": "20 Managing Iatrogenic Events"
    }
   ]
  },
@@ -4696,6 +6413,38 @@
     "page": "861",
     "section": "Figure 22.17 Rigid Versus Flexible Probes",
     "role": "textbook"
+   },
+   {
+    "book": "Cohen’s Pathways of the Pulp",
+    "edition": "12",
+    "pdfPage": 63,
+    "role": "textbook",
+    "page": "50",
+    "chapter": "2 Radiographic Interpretation"
+   },
+   {
+    "book": "Ingle’s Endodontics",
+    "edition": "7",
+    "pdfPage": 437,
+    "role": "textbook",
+    "page": "412",
+    "chapter": "Chapter 14: Vertical Root Fractures"
+   },
+   {
+    "book": "Ingle’s Endodontics",
+    "edition": "7",
+    "pdfPage": 440,
+    "role": "textbook",
+    "page": "415",
+    "chapter": "Chapter 14: Vertical Root Fractures"
+   },
+   {
+    "book": "Ingle’s Endodontics",
+    "edition": "7",
+    "pdfPage": 439,
+    "role": "textbook",
+    "page": "414",
+    "chapter": "Chapter 14: Vertical Root Fractures"
    }
   ]
  },
@@ -4752,6 +6501,22 @@
     "page": "59",
     "section": "Dental Follicle and Supporting Tissue",
     "role": "textbook"
+   },
+   {
+    "book": "Textbook and Color Atlas of Traumatic Injuries to the Teeth",
+    "edition": "5",
+    "pdfPage": 86,
+    "role": "textbook",
+    "page": "68",
+    "chapter": "Chapter 2 Response of Oral Tissues to Trauma"
+   },
+   {
+    "book": "Textbook and Color Atlas of Traumatic Injuries to the Teeth",
+    "edition": "5",
+    "pdfPage": 90,
+    "role": "textbook",
+    "page": "72",
+    "chapter": "Chapter 2 Response of Oral Tissues to Trauma"
    }
   ]
  },
@@ -4810,6 +6575,14 @@
     "doi": "10.2147/CCIDE.S247652",
     "role": "supplement",
     "supplemental": true
+   },
+   {
+    "book": "Ingle’s Endodontics",
+    "edition": "7",
+    "pdfPage": 304,
+    "role": "textbook",
+    "page": "279",
+    "chapter": "Chapter 9: Imaging Devices and Techniques"
    }
   ],
   "textbookSupport": "Cohen 12e PDF 231／印刷 p.218 與 Ingle 7e PDF 46／印刷 p.21 指第二 molar 牙根較接近且可融合。Principles and Practice 6e PDF 305／印刷 p.294 圖 13.44 的近心偏照用於分離上顎近頰根的兩條管，非 D 的頰腭兩根。"
@@ -4827,6 +6600,14 @@
     "page": "518",
     "section": "Dendritic Cell",
     "role": "textbook"
+   },
+   {
+    "book": "Ingle’s Endodontics",
+    "edition": "7",
+    "pdfPage": 104,
+    "role": "textbook",
+    "page": "79",
+    "chapter": "Chapter 2: Structure and Function of the Pulp–Dentin Complex"
    }
   ]
  },
@@ -4850,6 +6631,22 @@
     "page": "629",
     "role": "textbook",
     "chapter": "16 Pathobiology of Apical Periodontitis"
+   },
+   {
+    "book": "Cohen’s Pathways of the Pulp",
+    "edition": "12",
+    "pdfPage": 643,
+    "role": "textbook",
+    "page": "630",
+    "chapter": "16 Pathobiology of Apical Periodontitis"
+   },
+   {
+    "book": "Endodontics: Principles and Practice",
+    "edition": "6",
+    "pdfPage": 188,
+    "role": "textbook",
+    "page": "177",
+    "chapter": "10 - Management of the Vital Pulp and of Immature Teeth"
    }
   ]
  },
@@ -4866,6 +6663,14 @@
     "page": "606",
     "section": "Microbiota of Root Canal–Treated Teeth",
     "role": "textbook"
+   },
+   {
+    "book": "Ingle’s Endodontics",
+    "edition": "7",
+    "pdfPage": 119,
+    "role": "textbook",
+    "page": "94",
+    "chapter": "Chapter 3: Microbial and Nonmicrobial Etiologies of Endodontic Diseases"
    }
   ]
  },
@@ -4882,6 +6687,72 @@
     "page": "941",
     "section": "Effect of Periodontal Treatment on the Pulp",
     "role": "textbook"
+   },
+   {
+    "book": "Cohen’s Pathways of the Pulp",
+    "edition": "12",
+    "pdfPage": 588,
+    "role": "textbook",
+    "page": "575",
+    "chapter": "14 Pulp Reactions to Caries and Dental Procedures"
+   },
+   {
+    "book": "Cohen’s Pathways of the Pulp",
+    "edition": "12",
+    "chapter": "14 Pulp Reactions to Caries and Dental Procedures",
+    "pdfPage": 588,
+    "page": "575",
+    "section": "Pulp Reactions to Vital Bleaching Techniques",
+    "role": "textbook"
+   },
+   {
+    "book": "Oral Surgery, Oral Medicine, Oral Pathology, Oral Radiology, and Endodontology",
+    "title": "Human pulp responses to in-office tooth bleaching",
+    "year": 2010,
+    "volume": "109",
+    "issue": "4",
+    "page": "e59–e64",
+    "section": "Study design and Results",
+    "supplemental": true,
+    "doi": "10.1016/j.tripleo.2009.12.002",
+    "url": "https://doi.org/10.1016/j.tripleo.2009.12.002",
+    "role": "supplement"
+   },
+   {
+    "book": "Cohen’s Pathways of the Pulp",
+    "edition": "12",
+    "chapter": "14 Pulp Reactions to Caries and Dental Procedures",
+    "pdfPage": 591,
+    "page": "578",
+    "section": "Pulp Reactions to Implant Placement and Function",
+    "role": "textbook"
+   },
+   {
+    "book": "Periodontal Clinical Investigations",
+    "title": "Tooth devitalization via implant placement: a case report",
+    "year": 1998,
+    "volume": "20",
+    "issue": "1",
+    "page": "22–24",
+    "section": "Abstract, Case Report",
+    "supplemental": true,
+    "pmid": "9663120",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/9663120/",
+    "role": "supplement"
+   },
+   {
+    "book": "Scientific Reports",
+    "title": "Long term clinical result of implant induced injury on the adjacent tooth",
+    "year": 2021,
+    "volume": "11",
+    "issue": "1",
+    "page": "7913",
+    "section": "Results, Table 3 and Figs. 2–3",
+    "supplemental": true,
+    "doi": "10.1038/s41598-021-87062-9",
+    "pmid": "33846470",
+    "url": "https://doi.org/10.1038/s41598-021-87062-9",
+    "role": "supplement"
    }
   ]
  },
@@ -4898,6 +6769,22 @@
     "page": "123",
     "section": "Migraine",
     "role": "textbook"
+   },
+   {
+    "book": "Ingle’s Endodontics",
+    "edition": "7",
+    "pdfPage": 466,
+    "role": "textbook",
+    "page": "441",
+    "chapter": "Chapter 16: Rhinosinusitis and Endodontic Disease"
+   },
+   {
+    "book": "Ingle’s Endodontics",
+    "edition": "7",
+    "pdfPage": 503,
+    "role": "textbook",
+    "page": "478",
+    "chapter": "Chapter 17: Non-Odontogenic Toothache and Chronic Head and Neck Pain"
    }
   ]
  },
@@ -4914,6 +6801,14 @@
     "page": "321",
     "section": "Gutta-Percha",
     "role": "textbook"
+   },
+   {
+    "book": "Endodontics: Principles and Practice",
+    "edition": "6",
+    "pdfPage": 342,
+    "role": "textbook",
+    "page": "329",
+    "chapter": "15 - Obturation and Temporization"
    }
   ]
  },
@@ -4929,6 +6824,22 @@
     "page": "434",
     "role": "textbook",
     "chapter": "11 Periradicular Surgery"
+   },
+   {
+    "book": "Ingle’s Endodontics",
+    "edition": "7",
+    "pdfPage": 835,
+    "role": "textbook",
+    "page": "810",
+    "chapter": "Chapter 24: Surgical Endodontics"
+   },
+   {
+    "book": "Endodontics: Principles and Practice",
+    "edition": "6",
+    "pdfPage": 448,
+    "role": "textbook",
+    "page": "431",
+    "chapter": "20 - Apical Microsurgery"
    }
   ]
  },
@@ -4991,6 +6902,22 @@
     "page": "485",
     "section": "Hypoxia and Stem Cell Proliferation",
     "role": "textbook"
+   },
+   {
+    "book": "Ingle’s Endodontics",
+    "edition": "7",
+    "pdfPage": 983,
+    "role": "textbook",
+    "page": "958",
+    "chapter": "Chapter 29: Regenerative Endodontics"
+   },
+   {
+    "book": "Cohen’s Pathways of the Pulp",
+    "edition": "12",
+    "pdfPage": 496,
+    "role": "textbook",
+    "page": "483",
+    "chapter": "12 Regenerative Endodontics"
    }
   ]
  },
@@ -5016,6 +6943,22 @@
     "page": "504",
     "section": "Intraligamentary Injection",
     "role": "textbook"
+   },
+   {
+    "book": "Endodontics: Principles and Practice",
+    "edition": "6",
+    "pdfPage": 158,
+    "role": "textbook",
+    "page": "148",
+    "chapter": "8 - Local Anesthesia"
+   },
+   {
+    "book": "Cohen’s Pathways of the Pulp",
+    "edition": "12",
+    "pdfPage": 185,
+    "role": "textbook",
+    "page": "172",
+    "chapter": "6 Pain Control"
    }
   ]
  },
@@ -5057,6 +7000,30 @@
     "url": "https://www.aeroc.org.tw/publications/magazine/2026021701/3.%E4%BB%A5%E9%8C%90%E7%8B%80%E5%B0%84%E6%9D%9F%E9%9B%BB%E8%85%A6%E6%96%B7%E5%B1%A4%E5%88%86%E6%9E%90%E5%9C%8B%E4%BA%BA%E4%B8%8B%E9%A1%8E%E7%AC%AC%E4%B8%80%E5%A4%A7%E8%87%BC%E9%BD%92%E4%B9%8B%E9%81%A0%E5%BF%83%E8%88%8C%E5%81%B4%E7%89%99%E6%A0%B9%E5%8F%8A%E6%A0%B9%E7%AE%A1.pdf",
     "role": "society",
     "supplemental": true
+   },
+   {
+    "book": "Endodontics: Principles and Practice",
+    "edition": "6",
+    "pdfPage": 248,
+    "role": "textbook",
+    "page": "237",
+    "chapter": "12 - Root Canal Anatomy"
+   },
+   {
+    "book": "Ingle’s Endodontics",
+    "edition": "7",
+    "pdfPage": 64,
+    "role": "textbook",
+    "page": "39",
+    "chapter": "Chapter 1: Anatomy and Morphology of Teeth and Their Root Canal Systems"
+   },
+   {
+    "book": "Ingle’s Endodontics",
+    "edition": "7",
+    "pdfPage": 737,
+    "role": "textbook",
+    "page": "712",
+    "chapter": "Chapter 22: Obturation of the Radicular Spaces"
    }
   ],
   "textbookSupport": "Ingle 7e 書頁 35 區分 radix entomolaris 與 radix paramolaris，支持 B 錯。"
@@ -5074,6 +7041,30 @@
     "page": "517",
     "section": "Pulp Fibroblast",
     "role": "textbook"
+   },
+   {
+    "book": "Cohen’s Pathways of the Pulp",
+    "edition": "12",
+    "pdfPage": 525,
+    "role": "textbook",
+    "page": "512",
+    "chapter": "13 Structure and Functions of the Dentin-Pulp Complex"
+   },
+   {
+    "book": "Textbook and Color Atlas of Traumatic Injuries to the Teeth",
+    "edition": "5",
+    "pdfPage": 97,
+    "role": "textbook",
+    "page": "79",
+    "chapter": "Chapter 2 Response of Oral Tissues to Trauma"
+   },
+   {
+    "book": "Textbook and Color Atlas of Traumatic Injuries to the Teeth",
+    "edition": "5",
+    "pdfPage": 88,
+    "role": "textbook",
+    "page": "70",
+    "chapter": "Chapter 2 Response of Oral Tissues to Trauma"
    }
   ]
  },
@@ -5099,6 +7090,22 @@
     "page": "542",
     "section": "Reactionary and Reparative Dentin",
     "role": "textbook"
+   },
+   {
+    "book": "Ingle’s Endodontics",
+    "edition": "7",
+    "pdfPage": 177,
+    "role": "textbook",
+    "page": "152",
+    "chapter": "Chapter 5: Pulpal Pathosis"
+   },
+   {
+    "book": "Cohen’s Pathways of the Pulp",
+    "edition": "12",
+    "pdfPage": 556,
+    "role": "textbook",
+    "page": "543",
+    "chapter": "13 Structure and Functions of the Dentin-Pulp Complex"
    }
   ]
  },
@@ -5160,6 +7167,22 @@
     "url": "https://www.aeroc.org.tw/publications/magazine/2025081602/5.%E4%B8%8A%E9%A1%8E%E5%81%B4%E9%96%80%E9%BD%92%E9%9B%99%E7%89%99%E4%B8%AD%E7%89%99%E7%9A%84%E5%BE%AE%E5%89%B5%E6%B2%BB%E7%99%82-%E7%97%85%E4%BE%8B%E5%A0%B1%E5%91%8A.pdf",
     "role": "supplement",
     "supplemental": true
+   },
+   {
+    "book": "Ingle’s Endodontics",
+    "edition": "7",
+    "pdfPage": 894,
+    "role": "textbook",
+    "page": "869",
+    "chapter": "Chapter 26: Endodontic Therapy in Teeth with Anatomical Variations"
+   },
+   {
+    "book": "Cohen’s Pathways of the Pulp",
+    "edition": "12",
+    "pdfPage": 953,
+    "role": "textbook",
+    "page": "940",
+    "chapter": "25 Endo-Perio"
    }
   ],
   "textbookSupport": "Ingle 7e 書頁 866：齒內陷好發上顎側門齒，範圍可由牙冠向根方延伸。"
@@ -5177,6 +7200,38 @@
     "page": "69",
     "section": "AAE–AAOMR Position Statement on CBCT",
     "role": "textbook"
+   },
+   {
+    "book": "Ingle’s Endodontics",
+    "edition": "7",
+    "pdfPage": 323,
+    "role": "textbook",
+    "page": "298",
+    "chapter": "Chapter 9: Imaging Devices and Techniques"
+   },
+   {
+    "book": "Cohen’s Pathways of the Pulp",
+    "edition": "12",
+    "pdfPage": 52,
+    "role": "textbook",
+    "page": "39",
+    "chapter": "2 Radiographic Interpretation"
+   },
+   {
+    "book": "Cohen’s Pathways of the Pulp",
+    "edition": "12",
+    "pdfPage": 51,
+    "role": "textbook",
+    "page": "38",
+    "chapter": "2 Radiographic Interpretation"
+   },
+   {
+    "book": "Cohen’s Pathways of the Pulp",
+    "edition": "12",
+    "pdfPage": 53,
+    "role": "textbook",
+    "page": "40",
+    "chapter": "2 Radiographic Interpretation"
    }
   ]
  },
@@ -5193,6 +7248,14 @@
     "page": "590",
     "section": "Balanced Force Technique",
     "role": "textbook"
+   },
+   {
+    "book": "Endodontics: Principles and Practice",
+    "edition": "6",
+    "pdfPage": 325,
+    "role": "textbook",
+    "page": "313",
+    "chapter": "14 - Cleaning and Shaping"
    }
   ]
  },
@@ -5225,6 +7288,22 @@
     "page": "1135",
     "section": "Systemic Diseases and Diabetes in Elderly Endodontic Patients",
     "role": "textbook"
+   },
+   {
+    "book": "Ingle’s Endodontics",
+    "edition": "7",
+    "pdfPage": 385,
+    "role": "textbook",
+    "page": "360",
+    "chapter": "Chapter 11: Treatment Planning and Case Selection"
+   },
+   {
+    "book": "Ingle’s Endodontics",
+    "edition": "7",
+    "pdfPage": 1096,
+    "role": "textbook",
+    "page": "1071",
+    "chapter": "Chapter 34: Achieving Long-Term Success with Endodontic Therapy"
    }
   ]
  },
@@ -5256,6 +7335,14 @@
     "page": "276",
     "section": "Chlorhexidine Mode of Action",
     "role": "textbook"
+   },
+   {
+    "book": "Cohen’s Pathways of the Pulp",
+    "edition": "12",
+    "pdfPage": 689,
+    "role": "textbook",
+    "page": "676",
+    "chapter": "17 Evaluation of Outcomes"
    }
   ]
  },
@@ -5297,6 +7384,14 @@
     "page": "132",
     "section": "Toll-Like Receptors",
     "role": "textbook"
+   },
+   {
+    "book": "Cohen’s Pathways of the Pulp",
+    "edition": "12",
+    "pdfPage": 637,
+    "role": "textbook",
+    "page": "624",
+    "chapter": "16 Pathobiology of Apical Periodontitis"
    }
   ]
  },
@@ -5338,6 +7433,22 @@
     "page": "543",
     "section": "Replacement of Primary Odontoblasts",
     "role": "textbook"
+   },
+   {
+    "book": "Cohen’s Pathways of the Pulp",
+    "edition": "12",
+    "pdfPage": 530,
+    "role": "textbook",
+    "page": "517",
+    "chapter": "13 Structure and Functions of the Dentin-Pulp Complex"
+   },
+   {
+    "book": "Cohen’s Pathways of the Pulp",
+    "edition": "12",
+    "pdfPage": 527,
+    "role": "textbook",
+    "page": "514",
+    "chapter": "13 Structure and Functions of the Dentin-Pulp Complex"
    }
   ]
  },
@@ -5363,6 +7474,14 @@
     "page": "71",
     "section": "AAE–AAOMR Recommendation 7",
     "role": "textbook"
+   },
+   {
+    "book": "Cohen’s Pathways of the Pulp",
+    "edition": "12",
+    "pdfPage": 82,
+    "role": "textbook",
+    "page": "69",
+    "chapter": "2 Radiographic Interpretation"
    }
   ]
  },
@@ -5379,6 +7498,30 @@
     "page": "123",
     "section": "Trigeminal Autonomic Cephalalgias",
     "role": "textbook"
+   },
+   {
+    "book": "Cohen’s Pathways of the Pulp",
+    "edition": "12",
+    "pdfPage": 141,
+    "role": "textbook",
+    "page": "128",
+    "chapter": "4 Diagnosis of the Nonodontogenic Toothache"
+   },
+   {
+    "book": "Ingle’s Endodontics",
+    "edition": "7",
+    "pdfPage": 235,
+    "role": "textbook",
+    "page": "210",
+    "chapter": "Chapter 7: Dental Innervations and Pain of Pulpal Origin"
+   },
+   {
+    "book": "Cohen’s Pathways of the Pulp",
+    "edition": "12",
+    "pdfPage": 136,
+    "role": "textbook",
+    "page": "123",
+    "chapter": "4 Diagnosis of the Nonodontogenic Toothache"
    }
   ]
  },
@@ -5395,6 +7538,14 @@
     "page": "16",
     "section": "Heat Testing",
     "role": "textbook"
+   },
+   {
+    "book": "Cohen’s Pathways of the Pulp",
+    "edition": "12",
+    "pdfPage": 29,
+    "role": "textbook",
+    "page": "16",
+    "chapter": "1 Diagnosis"
    }
   ]
  },
@@ -5485,6 +7636,40 @@
     "page": "841",
     "section": "Treatment of Post-Traumatic Inflammatory Resorption",
     "role": "textbook"
+   },
+   {
+    "book": "Ingle’s Endodontics",
+    "edition": "7",
+    "pdfPage": 124,
+    "role": "textbook",
+    "page": "99",
+    "chapter": "Chapter 3: Microbial and Nonmicrobial Etiologies of Endodontic Diseases"
+   },
+   {
+    "book": "Cohen’s Pathways of the Pulp",
+    "edition": "12",
+    "pdfPage": 297,
+    "role": "textbook",
+    "page": "284",
+    "chapter": "8 Cleaning and Shaping of the Root Canal System"
+   },
+   {
+    "book": "Cohen’s Pathways of the Pulp",
+    "pdfPage": 296,
+    "section": "Formaldehyde",
+    "edition": "12",
+    "role": "textbook",
+    "page": "283",
+    "chapter": "8 Cleaning and Shaping of the Root Canal System"
+   },
+   {
+    "book": "Cohen’s Pathways of the Pulp",
+    "pdfPage": 297,
+    "section": "Formaldehyde（續）",
+    "edition": "12",
+    "role": "textbook",
+    "page": "284",
+    "chapter": "8 Cleaning and Shaping of the Root Canal System"
    }
   ]
  },
@@ -5510,6 +7695,14 @@
     "page": "694",
     "section": "Nonsurgical Retreatment and Technical Obstacles",
     "role": "textbook"
+   },
+   {
+    "book": "Cohen’s Pathways of the Pulp",
+    "edition": "12",
+    "pdfPage": 160,
+    "role": "textbook",
+    "page": "147",
+    "chapter": "5 Case Assessment and Treatment Planning"
    }
   ]
  },
@@ -5526,6 +7719,22 @@
     "page": "758",
     "section": "Extrusion of Sodium Hypochlorite",
     "role": "textbook"
+   },
+   {
+    "book": "Cohen’s Pathways of the Pulp",
+    "edition": "12",
+    "pdfPage": 288,
+    "role": "textbook",
+    "page": "275",
+    "chapter": "8 Cleaning and Shaping of the Root Canal System"
+   },
+   {
+    "book": "Cohen’s Pathways of the Pulp",
+    "edition": "12",
+    "pdfPage": 289,
+    "role": "textbook",
+    "page": "276",
+    "chapter": "8 Cleaning and Shaping of the Root Canal System"
    }
   ]
  },
@@ -5542,6 +7751,22 @@
     "page": "89",
     "section": "Bacterial Invasion of Dentinal Tubules",
     "role": "textbook"
+   },
+   {
+    "book": "Cohen’s Pathways of the Pulp",
+    "edition": "12",
+    "pdfPage": 603,
+    "role": "textbook",
+    "page": "590",
+    "chapter": "15 Microbiology of Endodontic Infections"
+   },
+   {
+    "book": "Ingle’s Endodontics",
+    "edition": "7",
+    "pdfPage": 218,
+    "role": "textbook",
+    "page": "193",
+    "chapter": "Chapter 6: Periradicular Disease"
    }
   ]
  },
@@ -5558,6 +7783,14 @@
     "page": "270",
     "section": "Mechanical and Chemical Objectives of Irrigation",
     "role": "textbook"
+   },
+   {
+    "book": "Endodontics: Principles and Practice",
+    "edition": "6",
+    "pdfPage": 318,
+    "role": "textbook",
+    "page": "306",
+    "chapter": "14 - Cleaning and Shaping"
    }
   ]
  },
@@ -5620,6 +7853,22 @@
     "page": "1111",
     "section": "Dentinal Tubules as Pathways of Communication",
     "role": "textbook"
+   },
+   {
+    "book": "Endodontics: Principles and Practice",
+    "edition": "6",
+    "pdfPage": 9,
+    "role": "textbook",
+    "page": "3",
+    "chapter": "1 - Pathogenesis of Pulp and Periapical Diseases"
+   },
+   {
+    "book": "Cohen’s Pathways of the Pulp",
+    "edition": "12",
+    "pdfPage": 576,
+    "role": "textbook",
+    "page": "563",
+    "chapter": "14 Pulp Reactions to Caries and Dental Procedures"
    }
   ]
  },
@@ -5635,6 +7884,22 @@
     "page": "751",
     "role": "textbook",
     "chapter": "19 Management of Endodontic Emergencies"
+   },
+   {
+    "book": "Cohen’s Pathways of the Pulp",
+    "edition": "12",
+    "pdfPage": 191,
+    "role": "textbook",
+    "page": "178",
+    "chapter": "6 Pain Control"
+   },
+   {
+    "book": "Cohen’s Pathways of the Pulp",
+    "edition": "12",
+    "pdfPage": 196,
+    "role": "textbook",
+    "page": "183",
+    "chapter": "6 Pain Control"
    }
   ]
  },
@@ -5768,6 +8033,22 @@
     "doi": "10.1111/iej.13782",
     "pmid": "35670625",
     "role": "review"
+   },
+   {
+    "book": "Ingle’s Endodontics",
+    "edition": "7",
+    "pdfPage": 385,
+    "role": "textbook",
+    "page": "360",
+    "chapter": "Chapter 11: Treatment Planning and Case Selection"
+   },
+   {
+    "book": "Cohen’s Pathways of the Pulp",
+    "edition": "12",
+    "pdfPage": 167,
+    "role": "textbook",
+    "page": "154",
+    "chapter": "5 Case Assessment and Treatment Planning"
    }
   ]
  },
@@ -5799,6 +8080,30 @@
     "page": "149",
     "section": "Localized Pulp Necrosis and Hemodynamic Changes",
     "role": "textbook"
+   },
+   {
+    "book": "Cohen’s Pathways of the Pulp",
+    "edition": "12",
+    "pdfPage": 601,
+    "role": "textbook",
+    "page": "588",
+    "chapter": "15 Microbiology of Endodontic Infections"
+   },
+   {
+    "book": "Cohen’s Pathways of the Pulp",
+    "edition": "12",
+    "pdfPage": 635,
+    "role": "textbook",
+    "page": "622",
+    "chapter": "16 Pathobiology of Apical Periodontitis"
+   },
+   {
+    "book": "Ingle’s Endodontics",
+    "edition": "7",
+    "pdfPage": 169,
+    "role": "textbook",
+    "page": "144",
+    "chapter": "Chapter 5: Pulpal Pathosis"
    }
   ]
  },
@@ -5824,6 +8129,30 @@
     "page": "116",
     "section": "Dendritic Cells and T Cells",
     "role": "textbook"
+   },
+   {
+    "book": "Ingle’s Endodontics",
+    "edition": "7",
+    "pdfPage": 104,
+    "role": "textbook",
+    "page": "79",
+    "chapter": "Chapter 2: Structure and Function of the Pulp–Dentin Complex"
+   },
+   {
+    "book": "Ingle’s Endodontics",
+    "edition": "7",
+    "pdfPage": 105,
+    "role": "textbook",
+    "page": "80",
+    "chapter": "Chapter 2: Structure and Function of the Pulp–Dentin Complex"
+   },
+   {
+    "book": "Cohen’s Pathways of the Pulp",
+    "edition": "12",
+    "pdfPage": 532,
+    "role": "textbook",
+    "page": "519",
+    "chapter": "13 Structure and Functions of the Dentin-Pulp Complex"
    }
   ]
  },
@@ -5877,6 +8206,22 @@
     "page": "528",
     "section": "Hydrodynamic Mechanism of Dentin Sensitivity",
     "role": "textbook"
+   },
+   {
+    "book": "Ingle’s Endodontics",
+    "edition": "7",
+    "pdfPage": 180,
+    "role": "textbook",
+    "page": "155",
+    "chapter": "Chapter 5: Pulpal Pathosis"
+   },
+   {
+    "book": "Cohen’s Pathways of the Pulp",
+    "edition": "12",
+    "pdfPage": 542,
+    "role": "textbook",
+    "page": "529",
+    "chapter": "13 Structure and Functions of the Dentin-Pulp Complex"
    }
   ]
  },
@@ -5893,13 +8238,29 @@
     "page": "320",
     "section": "Box 9.2 Properties of an Ideal Obturation Material",
     "role": "textbook"
+   },
+   {
+    "book": "Cohen’s Pathways of the Pulp",
+    "edition": "12",
+    "pdfPage": 333,
+    "role": "textbook",
+    "page": "320",
+    "chapter": "9 Obturation of the Cleaned and Shaped Root Canal System"
+   },
+   {
+    "book": "Ingle’s Endodontics",
+    "edition": "7",
+    "pdfPage": 706,
+    "role": "textbook",
+    "page": "681",
+    "chapter": "Chapter 22: Obturation of the Radicular Spaces"
    }
   ]
  },
  "109-28": {
-  "status": "verified",
+  "status": "partial",
   "formalStatus": "verified",
-  "explanation": "圖說指出，0.5% 次氯酸鈉加熱至 45°C 時，溶解牙髓組織的能力與 5.25% 對照液相當，因此選 B。",
+  "explanation": "原卷選 B（45°C），符合 Cohen 第 274 頁圖 8.48 的圖說。Sirtes 原文也是在 45°C 觀察到與室溫 5.25% 溶液相當的牙髓溶解力，但實際使用的是 1% 溶液。題目寫的 0.5% 來自教材圖說，原研究沒有直接驗證這個濃度。",
   "references": [
    {
     "book": "Cohen’s Pathways of the Pulp",
@@ -5909,6 +8270,18 @@
     "page": "274",
     "section": "Figure 8.48 Effect of Heating Sodium Hypochlorite",
     "role": "textbook"
+   },
+   {
+    "book": "Journal of Endodontics",
+    "title": "The effects of temperature on sodium hypochlorite short-term stability, pulp dissolution capacity, and antimicrobial efficacy",
+    "year": 2005,
+    "section": "31(9), pp.669–671 · Pulp dissolution, Fig. 1",
+    "pmid": "16123703",
+    "doi": "10.1097/01.don.0000153846.62144.d2",
+    "support": "牙髓溶解試驗以 1% NaOCl、45°C 與 5.25%、20°C 比較。原文未在這項比較使用 0.5%。",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/16123703/",
+    "role": "supplement",
+    "supplemental": true
    }
   ]
  },
@@ -5935,6 +8308,38 @@
     "url": "https://www.aeroc.org.tw/publications/magazine/2026021701/3.%E4%BB%A5%E9%8C%90%E7%8B%80%E5%B0%84%E6%9D%9F%E9%9B%BB%E8%85%A6%E6%96%B7%E5%B1%A4%E5%88%86%E6%9E%90%E5%9C%8B%E4%BA%BA%E4%B8%8B%E9%A1%8E%E7%AC%AC%E4%B8%80%E5%A4%A7%E8%87%BC%E9%BD%92%E4%B9%8B%E9%81%A0%E5%BF%83%E8%88%8C%E5%81%B4%E7%89%99%E6%A0%B9%E5%8F%8A%E6%A0%B9%E7%AE%A1.pdf",
     "role": "society",
     "supplemental": true
+   },
+   {
+    "book": "Ingle’s Endodontics",
+    "edition": "7",
+    "pdfPage": 39,
+    "role": "textbook",
+    "page": "14",
+    "chapter": "Chapter 1: Anatomy and Morphology of Teeth and Their Root Canal Systems"
+   },
+   {
+    "book": "Cohen’s Pathways of the Pulp",
+    "edition": "12",
+    "pdfPage": 225,
+    "role": "textbook",
+    "page": "212",
+    "chapter": "7 Tooth Morphology and Pulpal Access Cavities"
+   },
+   {
+    "book": "Ingle’s Endodontics",
+    "edition": "7",
+    "pdfPage": 891,
+    "role": "textbook",
+    "page": "866",
+    "chapter": "Chapter 26: Endodontic Therapy in Teeth with Anatomical Variations"
+   },
+   {
+    "book": "Ingle’s Endodontics",
+    "edition": "7",
+    "pdfPage": 54,
+    "role": "textbook",
+    "page": "29",
+    "chapter": "Chapter 1: Anatomy and Morphology of Teeth and Their Root Canal Systems"
    }
   ],
   "textbookSupport": "Ingle 7e 書頁 33，三根下顎第一大臼齒有族群差異。"
@@ -5993,6 +8398,14 @@
     "page": "435",
     "section": "Figure 11.30 Submarginal Incision",
     "role": "textbook"
+   },
+   {
+    "book": "Endodontics: Principles and Practice",
+    "edition": "6",
+    "pdfPage": 448,
+    "role": "textbook",
+    "page": "431",
+    "chapter": "20 - Apical Microsurgery"
    }
   ]
  },
@@ -6019,6 +8432,14 @@
     "url": "https://www.aeroc.org.tw/publications/magazine/2024081502/1.%E8%A3%82%E9%BD%92%E8%AA%98%E7%99%BC%E4%B9%8B%E8%BD%89%E7%A7%BB%E6%80%A7%E7%96%BC%E7%97%9B%E7%9A%84%E8%A8%BA%E6%96%B7%E8%88%87%E6%B2%BB%E7%99%82-%E6%95%98%E8%BF%B0%E6%80%A7%E6%96%87%E7%8D%BB%E5%9B%9E%E9%A1%A7.pdf",
     "role": "supplement",
     "supplemental": true
+   },
+   {
+    "book": "Cohen’s Pathways of the Pulp",
+    "edition": "12",
+    "pdfPage": 43,
+    "role": "textbook",
+    "page": "30",
+    "chapter": "1 Diagnosis"
    }
   ],
   "textbookSupport": "Cohen 12e 書頁 119：後牙轉移痛模式，包含上下顎同側後牙及耳旁疼痛。"
@@ -6061,6 +8482,14 @@
     "page": "60",
     "section": "Embryology and Enamel Knots",
     "role": "textbook"
+   },
+   {
+    "book": "Textbook and Color Atlas of Traumatic Injuries to the Teeth",
+    "edition": "5",
+    "pdfPage": 86,
+    "role": "textbook",
+    "page": "68",
+    "chapter": "Chapter 2 Response of Oral Tissues to Trauma"
    }
   ]
  },
@@ -6087,6 +8516,22 @@
     "url": "https://www.aeroc.org.tw/publications/magazine/2025081602/1-%E8%A3%82%E9%BD%92%E4%B9%8B%E7%95%B6%E4%BB%A3%E8%99%95%E7%BD%AE%E8%88%87%E9%A0%90%E5%BE%8C%E4%B9%8B%E6%96%87%E7%8D%BB%E5%9B%9E%E9%A1%A7.pdf",
     "role": "supplement",
     "supplemental": true
+   },
+   {
+    "book": "Cohen’s Pathways of the Pulp",
+    "edition": "12",
+    "pdfPage": 862,
+    "role": "textbook",
+    "page": "849",
+    "chapter": "22 Chronic Cracks and Fractures"
+   },
+   {
+    "book": "Ingle’s Endodontics",
+    "edition": "7",
+    "pdfPage": 425,
+    "role": "textbook",
+    "page": "400",
+    "chapter": "Chapter 13: Crown-Originating Dental Fractures"
    }
   ],
   "textbookSupport": "Principles 6e 書頁 72（PDF 80）：裂齒多近遠中走向，可從牙冠向根方延伸。"
@@ -6147,6 +8592,22 @@
     "page": "33",
     "section": "Patients Using Antithrombotic Medication",
     "role": "textbook"
+   },
+   {
+    "book": "Ingle’s Endodontics",
+    "edition": "7",
+    "pdfPage": 1166,
+    "role": "textbook",
+    "page": "1141",
+    "chapter": "Chapter 37: Endodontic Therapy in the Elderly Patient"
+   },
+   {
+    "book": "Ingle’s Endodontics",
+    "edition": "7",
+    "pdfPage": 1159,
+    "role": "textbook",
+    "page": "1134",
+    "chapter": "Chapter 37: Endodontic Therapy in the Elderly Patient"
    }
   ]
  },
@@ -6170,13 +8631,21 @@
     "page": "390",
     "role": "textbook",
     "chapter": "18 - Procedural Accidents"
+   },
+   {
+    "book": "Endodontics: Principles and Practice",
+    "edition": "6",
+    "pdfPage": 407,
+    "role": "textbook",
+    "page": "392",
+    "chapter": "18 - Procedural Accidents"
    }
   ]
  },
  "109-39": {
-  "status": "verified",
+  "status": "partial",
   "formalStatus": "verified",
-  "explanation": "下顎犬齒以單根管為主；有兩根管時，所引資料指出常見型態為 Vertucci II 或 III 型。B 將型態寫成 II 或 V 型，且單根管比例 89.7% 也與資料所列的 90.5% 不符，因此是錯誤敘述。",
+  "explanation": "原卷選 B。Ingle 第 7 版第 28 頁列出的下顎犬齒單根管比例為 90.5%，有兩根管時常見 II 或 III 型。C 的 26% 與 28.1% 見於 Terry 教材的彙整表，但與 Vertucci 原研究表 2 的 30% 與 25% 不同。複習時須分開記錄比例的來源。",
   "references": [
    {
     "book": "Ingle’s Endodontics",
@@ -6211,6 +8680,40 @@
     "url": "https://www.aeroc.org.tw/publications/magazine/2025021601/3.%E9%BD%92%E5%A4%96%E9%BD%92%E5%90%88%E4%BD%B5%E6%A0%B9%E5%B0%96%E5%91%A8%E5%9C%8D%E7%82%8E%E8%88%87%E9%96%8B%E6%94%BE%E5%9E%8B%E6%A0%B9%E5%B0%96%E4%B9%8B%E6%B2%BB%E7%99%82%E7%AD%96%E7%95%A5-%E5%85%A9%E4%BE%8B%E7%97%85%E4%BE%8B%E5%A0%B1%E5%91%8A.pdf",
     "role": "supplement",
     "supplemental": true
+   },
+   {
+    "book": "Journal of the American Dental Association",
+    "title": "Root canal anatomy of the mandibular anterior teeth",
+    "year": 1974,
+    "volume": "89",
+    "issue": "2",
+    "page": "370",
+    "section": "Table 2 · Canal configurations",
+    "pmid": "4527223",
+    "doi": "10.14219/jada.archive.1974.0391",
+    "support": "表 2 分別以 100 顆下顎正中門齒與側門齒計算，II–IV 型合計分別為 30% 與 25%。",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/4527223/",
+    "role": "named",
+    "supplemental": true
+   },
+   {
+    "book": "Restoring the Intraradicular Space: Esthetic Post Systems",
+    "title": "Douglas A. Terry · Esthetic Post Systems",
+    "year": 2021,
+    "page": "10",
+    "section": "Table 1-1 · General guidelines for post placement",
+    "support": "表 1-1 整理的第二根管比例為下顎正中門齒 26%、側門齒 28.1%。",
+    "url": "https://api.pageplace.de/preview/DT0400.9781647241124_A42514508/preview-9781647241124_A42514508.pdf#page=23",
+    "role": "supplement",
+    "supplemental": true
+   },
+   {
+    "book": "Ingle’s Endodontics",
+    "edition": "7",
+    "pdfPage": 63,
+    "role": "textbook",
+    "page": "38",
+    "chapter": "Chapter 1: Anatomy and Morphology of Teeth and Their Root Canal Systems"
    }
   ],
   "textbookSupport": "Ingle 7e 書頁 27–28，列出下顎犬齒及門齒的根管構型比例；新刊只對齒外齒選項提供補充。"
@@ -6264,6 +8767,22 @@
     "support": "細胞起源為牙乳頭最外側的間葉細胞，經終末分化成為 odontoblast。",
     "url": "https://api.pageplace.de/preview/DT0400.9780867158717_A38511801/preview-9780867158717_A38511801.pdf#page=26",
     "role": "textbook"
+   },
+   {
+    "book": "Ingle’s Endodontics",
+    "edition": "7",
+    "pdfPage": 101,
+    "role": "textbook",
+    "page": "76",
+    "chapter": "Chapter 2: Structure and Function of the Pulp–Dentin Complex"
+   },
+   {
+    "book": "Cohen’s Pathways of the Pulp",
+    "edition": "12",
+    "pdfPage": 525,
+    "role": "textbook",
+    "page": "512",
+    "chapter": "13 Structure and Functions of the Dentin-Pulp Complex"
    }
   ],
   "textbookSupport": "紙頁 28：典型活躍分泌期的人類 odontoblast 有偏基底的細胞核與一條胞質突起，圖並顯示外形隨生命階段而改變。 紙頁 15：細胞起源為牙乳頭最外側的間葉細胞，經終末分化成為 odontoblast。"
@@ -6351,6 +8870,22 @@
     "page": "1111",
     "section": "Dentinal Tubule Distribution",
     "role": "textbook"
+   },
+   {
+    "book": "Cohen’s Pathways of the Pulp",
+    "edition": "12",
+    "pdfPage": 599,
+    "role": "textbook",
+    "page": "586",
+    "chapter": "15 Microbiology of Endodontic Infections"
+   },
+   {
+    "book": "Endodontics: Principles and Practice",
+    "edition": "6",
+    "pdfPage": 192,
+    "role": "textbook",
+    "page": "181",
+    "chapter": "10 - Management of the Vital Pulp and of Immature Teeth"
    }
   ]
  },
@@ -6401,6 +8936,14 @@
     "page": "578",
     "section": "Periradicular Lesions and Adjacent Osseointegrated Implants",
     "role": "textbook"
+   },
+   {
+    "book": "Cohen’s Pathways of the Pulp",
+    "edition": "12",
+    "pdfPage": 954,
+    "role": "textbook",
+    "page": "941",
+    "chapter": "25 Endo-Perio"
    }
   ]
  },
@@ -6417,6 +8960,14 @@
     "page": "806",
     "section": "Vasoconstrictors in Surgical Endodontics",
     "role": "textbook"
+   },
+   {
+    "book": "Ingle’s Endodontics",
+    "edition": "7",
+    "pdfPage": 525,
+    "role": "textbook",
+    "page": "500",
+    "chapter": "Chapter 18: Management of Pain, Fear, and Anxiety in the Endodontic Patient"
    }
   ]
  },
@@ -6479,6 +9030,14 @@
     "page": "213",
     "section": "Storage Media and PDL Viability",
     "role": "textbook"
+   },
+   {
+    "book": "Endodontics: Principles and Practice",
+    "edition": "6",
+    "pdfPage": 224,
+    "role": "textbook",
+    "page": "213",
+    "chapter": "11 - Management of Traumatic Dental Injuries"
    }
   ]
  },
@@ -6516,6 +9075,14 @@
     "url": "https://doi.org/10.1111/iej.13782",
     "pmid": "35670625",
     "role": "review"
+   },
+   {
+    "book": "Cohen’s Pathways of the Pulp",
+    "edition": "12",
+    "pdfPage": 399,
+    "role": "textbook",
+    "page": "386",
+    "chapter": "10 Nonsurgical Retreatment"
    }
   ]
  },
@@ -6581,6 +9148,14 @@
     "page": "230",
     "section": "Laws of the pulp chamber floor",
     "role": "textbook"
+   },
+   {
+    "book": "Endodontics: Principles and Practice",
+    "edition": "6",
+    "pdfPage": 240,
+    "role": "textbook",
+    "page": "229",
+    "chapter": "12 - Root Canal Anatomy"
    }
   ]
  },
@@ -6628,6 +9203,22 @@
     "page": "542",
     "section": "Tertiary Dentin",
     "role": "textbook"
+   },
+   {
+    "book": "Textbook and Color Atlas of Traumatic Injuries to the Teeth",
+    "edition": "5",
+    "pdfPage": 90,
+    "role": "textbook",
+    "page": "72",
+    "chapter": "Chapter 2 Response of Oral Tissues to Trauma"
+   },
+   {
+    "book": "Cohen’s Pathways of the Pulp",
+    "edition": "12",
+    "pdfPage": 556,
+    "role": "textbook",
+    "page": "543",
+    "chapter": "13 Structure and Functions of the Dentin-Pulp Complex"
    }
   ]
  },
@@ -6644,6 +9235,22 @@
     "page": "542",
     "section": "Tertiary Dentin",
     "role": "textbook"
+   },
+   {
+    "book": "Cohen’s Pathways of the Pulp",
+    "edition": "12",
+    "pdfPage": 919,
+    "role": "textbook",
+    "page": "906",
+    "chapter": "24 Vital Pulp Therapy"
+   },
+   {
+    "book": "Ingle’s Endodontics",
+    "edition": "7",
+    "pdfPage": 177,
+    "role": "textbook",
+    "page": "152",
+    "chapter": "Chapter 5: Pulpal Pathosis"
    }
   ]
  },
@@ -6660,6 +9267,14 @@
     "page": "519",
     "section": "Mast Cells",
     "role": "textbook"
+   },
+   {
+    "book": "Cohen’s Pathways of the Pulp",
+    "edition": "12",
+    "pdfPage": 530,
+    "role": "textbook",
+    "page": "517",
+    "chapter": "13 Structure and Functions of the Dentin-Pulp Complex"
    }
   ]
  },
@@ -6701,6 +9316,45 @@
     "page": "189",
     "section": "True Cysts and Pocket Cysts",
     "role": "textbook"
+   },
+   {
+    "book": "Cohen’s Pathways of the Pulp",
+    "edition": "12",
+    "pdfPage": 649,
+    "role": "textbook",
+    "page": "636",
+    "chapter": "16 Pathobiology of Apical Periodontitis"
+   },
+   {
+    "book": "Ingle’s Endodontics",
+    "edition": "7",
+    "pdfPage": 208,
+    "role": "textbook",
+    "page": "183",
+    "chapter": "Chapter 6: Periradicular Disease"
+   },
+   {
+    "book": "Cohen’s Pathways of the Pulp",
+    "edition": "12",
+    "pdfPage": 651,
+    "page": "638",
+    "chapter": "16 Pathobiology of Apical Periodontitis",
+    "section": "Figure 16.11: Cholesterol crystals",
+    "role": "textbook"
+   },
+   {
+    "title": "“True” Versus “Bay” Apical Cysts: Clinical, Radiographic, Histopathologic, and Histobacteriologic Features",
+    "book": "Journal of Endodontics",
+    "year": 2020,
+    "volume": "46",
+    "issue": "9",
+    "page": "1222",
+    "section": "Figure 3B: Bacteria in a true cyst lumen",
+    "doi": "10.1016/j.joen.2020.05.025",
+    "pdfPage": 6,
+    "url": "https://doi.org/10.1016/j.joen.2020.05.025",
+    "role": "supplement",
+    "supplemental": true
    }
   ]
  },
@@ -6745,6 +9399,22 @@
     "url": "https://www.aeroc.org.tw/publications/magazine/2017120802/02.Non%20-%20surgical%20root%20canal%20therapy%20for%20root%20resorption%20-%20A%20review%20of%20the%20academic.pdf",
     "role": "society",
     "supplemental": true
+   },
+   {
+    "book": "Endodontics: Principles and Practice",
+    "edition": "6",
+    "pdfPage": 17,
+    "role": "textbook",
+    "page": "11",
+    "chapter": "1 - Pathogenesis of Pulp and Periapical Diseases"
+   },
+   {
+    "book": "Ingle’s Endodontics",
+    "edition": "7",
+    "pdfPage": 411,
+    "role": "textbook",
+    "page": "386",
+    "chapter": "Chapter 12: Endodontic Considerations in Dental Trauma"
    }
   ],
   "textbookSupport": "Cohen 12e pp.727–729 分述內吸收病理、臨床表徵與管理。"
@@ -6762,6 +9432,30 @@
     "page": "213",
     "section": "Replantation Within 60 Minutes of Avulsion",
     "role": "textbook"
+   },
+   {
+    "book": "Cohen’s Pathways of the Pulp",
+    "edition": "12",
+    "pdfPage": 760,
+    "role": "textbook",
+    "page": "747",
+    "chapter": "19 Management of Endodontic Emergencies"
+   },
+   {
+    "book": "Endodontics: Principles and Practice",
+    "edition": "6",
+    "pdfPage": 225,
+    "role": "textbook",
+    "page": "214",
+    "chapter": "11 - Management of Traumatic Dental Injuries"
+   },
+   {
+    "book": "Cohen’s Pathways of the Pulp",
+    "edition": "12",
+    "pdfPage": 764,
+    "role": "textbook",
+    "page": "751",
+    "chapter": "19 Management of Endodontic Emergencies"
    }
   ]
  },
@@ -6805,6 +9499,24 @@
     "pdfPage": 436,
     "page": "411",
     "role": "textbook"
+   },
+   {
+    "book": "Anatomy and Physiology 2e",
+    "edition": "2",
+    "year": 2022,
+    "chapter": "1 An Introduction to the Human Body",
+    "section": "1.6 Anatomical Terminology, Figure 1.14 Planes of the Body",
+    "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/1-6-anatomical-terminology",
+    "role": "supplement",
+    "supplemental": true
+   },
+   {
+    "book": "Cohen’s Pathways of the Pulp",
+    "edition": "12",
+    "pdfPage": 63,
+    "role": "textbook",
+    "page": "50",
+    "chapter": "2 Radiographic Interpretation"
    }
   ]
  },
@@ -6828,6 +9540,19 @@
     "page": "864",
     "role": "textbook",
     "chapter": "22 Chronic Cracks and Fractures"
+   },
+   {
+    "title": "Occurrence of Vertical Root Fractures after Apical Surgery: A Retrospective Analysis",
+    "book": "Journal of Endodontics",
+    "year": 2021,
+    "volume": "47",
+    "issue": "2",
+    "page": "239–246",
+    "section": "Results: Postoperative VRF; Figs. 1–2: Histology at the level of root-end filling",
+    "doi": "10.1016/j.joen.2020.10.012",
+    "url": "https://doi.org/10.1016/j.joen.2020.10.012",
+    "role": "supplement",
+    "supplemental": true
    }
   ]
  },
@@ -6853,6 +9578,22 @@
     "page": "15",
     "section": "Condensing Osteitis",
     "role": "textbook"
+   },
+   {
+    "book": "Endodontics: Principles and Practice",
+    "edition": "6",
+    "pdfPage": 93,
+    "role": "textbook",
+    "page": "84",
+    "chapter": "5 - Differential Diagnosis of Pains and Radiolucencies of Nonpulpal Origin"
+   },
+   {
+    "book": "Endodontics: Principles and Practice",
+    "edition": "6",
+    "pdfPage": 76,
+    "role": "textbook",
+    "page": "68",
+    "chapter": "4 - Endodontic Diagnosis and Treatment Planning"
    }
   ]
  },
@@ -6900,6 +9641,22 @@
     "page": "306",
     "section": "Chlorhexidine and Chelators",
     "role": "textbook"
+   },
+   {
+    "book": "Endodontics: Principles and Practice",
+    "edition": "6",
+    "pdfPage": 437,
+    "role": "textbook",
+    "page": "421",
+    "chapter": "19 - Nonsurgical Retreatment"
+   },
+   {
+    "book": "Cohen’s Pathways of the Pulp",
+    "edition": "12",
+    "pdfPage": 324,
+    "role": "textbook",
+    "page": "311",
+    "chapter": "9 Obturation of the Cleaned and Shaped Root Canal System"
    }
   ]
  },
@@ -6946,6 +9703,38 @@
     "page": "493–503",
     "role": "named",
     "supplemental": true
+   },
+   {
+    "book": "Cohen’s Pathways of the Pulp",
+    "edition": "12",
+    "pdfPage": 670,
+    "role": "textbook",
+    "page": "657",
+    "chapter": "17 Evaluation of Outcomes"
+   },
+   {
+    "book": "Endodontics: Principles and Practice",
+    "edition": "6",
+    "pdfPage": 472,
+    "role": "textbook",
+    "page": "454",
+    "chapter": "22 - Endodontic Treatment Outcomes"
+   },
+   {
+    "book": "Ingle’s Endodontics",
+    "edition": "7",
+    "pdfPage": 262,
+    "role": "textbook",
+    "page": "237",
+    "chapter": "Chapter 8: Examination and Diagnosis of Pulp, Root Canal, and Periapical/Periradicular Conditions"
+   },
+   {
+    "book": "Endodontics: Principles and Practice",
+    "edition": "6",
+    "pdfPage": 128,
+    "role": "textbook",
+    "page": "118",
+    "chapter": "7 - Endodontic Armamentarium"
    }
   ],
   "textbookSupport": "Ingle 7e p.733 說明無症狀且穩定的根尖透光影可能為瘢痕癒合；Cohen’s Pathways 12e pp.69–70 不建議以 CBCT 常規篩檢。"
@@ -7048,6 +9837,16 @@
     "pdfPage": 40,
     "supplemental": true,
     "role": "supplement"
+   },
+   {
+    "book": "Seltzer and Bender’s Dental Pulp",
+    "edition": "2",
+    "year": 2012,
+    "chapter": "1 Development of the Pulpodentin Complex",
+    "page": "15",
+    "section": "Figure 1-16: Role of the enamel knot",
+    "url": "https://api.pageplace.de/preview/DT0400.9780867158717_A38511801/preview-9780867158717_A38511801.pdf#page=26",
+    "role": "textbook"
    }
   ]
  },
@@ -7089,6 +9888,14 @@
     "page": "548",
     "section": "Fig. 13.57 Age-related Changes in Apical Landmarks",
     "role": "textbook"
+   },
+   {
+    "book": "Cohen’s Pathways of the Pulp",
+    "edition": "12",
+    "pdfPage": 211,
+    "role": "textbook",
+    "page": "198",
+    "chapter": "7 Tooth Morphology and Pulpal Access Cavities"
    }
   ]
  },
@@ -7146,6 +9953,20 @@
     "url": "https://www.aeroc.org.tw/publications/magazine/2020061101/02.%E7%89%99%E6%A0%B9%E8%9E%8D%E5%90%88%E4%B9%8B%E4%B8%8A%E9%A1%8E%E5%A4%A7%E8%87%BC%E9%BD%92%E5%8F%8A%E5%85%B6%E6%A0%B9%E7%AE%A1%E7%B3%BB%E7%B5%B1.pdf",
     "role": "society",
     "supplemental": true
+   },
+   {
+    "title": "C-shaped canal system in mandibular second molars part IV: 3-D morphological analysis and transverse measurement",
+    "book": "Journal of Endodontics",
+    "year": 2006,
+    "volume": "32",
+    "issue": "11",
+    "page": "1064",
+    "section": "Table 1: Minimum wall thickness; Discussion: Danger zones",
+    "doi": "10.1016/j.joen.2006.05.014",
+    "pdfPage": 3,
+    "url": "https://doi.org/10.1016/j.joen.2006.05.014",
+    "role": "named",
+    "supplemental": true
    }
   ],
   "textbookSupport": "Cohen 12e p.233 圖 7.84 與 Principles and Practice 6e p.240 說明下顎第二 molar 的 C 形分類。"
@@ -7197,6 +10018,14 @@
     "page": "634",
     "role": "textbook",
     "chapter": "16 Pathobiology of Apical Periodontitis"
+   },
+   {
+    "book": "Endodontics: Principles and Practice",
+    "edition": "6",
+    "pdfPage": 79,
+    "role": "textbook",
+    "page": "71",
+    "chapter": "4 - Endodontic Diagnosis and Treatment Planning"
    }
   ]
  },
@@ -7213,6 +10042,22 @@
     "page": "128",
     "section": "Table 4-8 Examples of TLR Recognition of Microbial Components",
     "role": "textbook"
+   },
+   {
+    "book": "Endodontics: Principles and Practice",
+    "edition": "6",
+    "pdfPage": 11,
+    "role": "textbook",
+    "page": "5",
+    "chapter": "1 - Pathogenesis of Pulp and Periapical Diseases"
+   },
+   {
+    "book": "Cohen’s Pathways of the Pulp",
+    "edition": "12",
+    "pdfPage": 636,
+    "role": "textbook",
+    "page": "623",
+    "chapter": "16 Pathobiology of Apical Periodontitis"
    }
   ]
  },
@@ -7229,6 +10074,22 @@
     "page": "751",
     "section": "Analgesics",
     "role": "textbook"
+   },
+   {
+    "book": "Cohen’s Pathways of the Pulp",
+    "edition": "12",
+    "pdfPage": 191,
+    "role": "textbook",
+    "page": "178",
+    "chapter": "6 Pain Control"
+   },
+   {
+    "book": "Cohen’s Pathways of the Pulp",
+    "edition": "12",
+    "pdfPage": 196,
+    "role": "textbook",
+    "page": "183",
+    "chapter": "6 Pain Control"
    }
   ]
  },
@@ -7251,6 +10112,30 @@
     "pdfPage": 532,
     "page": "519",
     "role": "textbook",
+    "chapter": "13 Structure and Functions of the Dentin-Pulp Complex"
+   },
+   {
+    "book": "Cohen’s Pathways of the Pulp",
+    "edition": "12",
+    "pdfPage": 572,
+    "role": "textbook",
+    "page": "559",
+    "chapter": "14 Pulp Reactions to Caries and Dental Procedures"
+   },
+   {
+    "book": "Cohen’s Pathways of the Pulp",
+    "edition": "12",
+    "pdfPage": 917,
+    "role": "textbook",
+    "page": "904",
+    "chapter": "24 Vital Pulp Therapy"
+   },
+   {
+    "book": "Cohen’s Pathways of the Pulp",
+    "edition": "12",
+    "pdfPage": 556,
+    "role": "textbook",
+    "page": "543",
     "chapter": "13 Structure and Functions of the Dentin-Pulp Complex"
    }
   ]
@@ -7346,6 +10231,58 @@
     "page": "417",
     "section": "Wound Healing and Collagen Deposition",
     "role": "textbook"
+   },
+   {
+    "book": "Cohen’s Pathways of the Pulp",
+    "edition": "12",
+    "pdfPage": 431,
+    "role": "textbook",
+    "page": "418",
+    "chapter": "11 Periradicular Surgery"
+   },
+   {
+    "book": "Ingle’s Endodontics",
+    "edition": "7",
+    "pdfPage": 878,
+    "role": "textbook",
+    "page": "853",
+    "chapter": "Chapter 25: Intentional Replantation of Endodontically Treated Teeth"
+   },
+   {
+    "book": "Principles and Practice of Endodontics",
+    "edition": "3",
+    "year": 2002,
+    "chapter": "24 Endodontic Surgery",
+    "page": "436",
+    "section": "Hard Tissue",
+    "title": "第 3 版書目",
+    "url": "https://books.google.com/books/about/Principles_and_Practice_of_Endodontics.html?id=kpBqAAAAMAAJ",
+    "role": "supplement",
+    "supplemental": true
+   },
+   {
+    "book": "Cohen’s Pathways of the Pulp",
+    "edition": "12",
+    "year": 2021,
+    "chapter": "11 Periradicular Surgery",
+    "page": "418",
+    "section": "Osseous healing: excisional wound",
+    "pdfPage": 431,
+    "role": "textbook"
+   },
+   {
+    "title": "Wound Healing in the Tissues of the Periodontium following Periradicular Surgery. III. The Osseous Excisional Wound",
+    "book": "Journal of Endodontics",
+    "year": 1992,
+    "volume": "18",
+    "issue": "2",
+    "page": "79",
+    "section": "Figures 5–6: Maturing woven bone trabeculae at day 28",
+    "doi": "10.1016/S0099-2399(06)81375-0",
+    "pdfPage": 4,
+    "url": "https://doi.org/10.1016/S0099-2399(06)81375-0",
+    "role": "supplement",
+    "supplemental": true
    }
   ]
  },
@@ -7362,6 +10299,45 @@
     "page": "430",
     "section": "Local Anesthesia and Intraoperative Hemostasis",
     "role": "textbook"
+   },
+   {
+    "book": "Ingle’s Endodontics",
+    "edition": "7",
+    "pdfPage": 833,
+    "role": "textbook",
+    "page": "808",
+    "chapter": "Chapter 24: Surgical Endodontics"
+   },
+   {
+    "book": "Cohen’s Pathways of the Pulp",
+    "edition": "12",
+    "pdfPage": 447,
+    "role": "textbook",
+    "page": "434",
+    "chapter": "11 Periradicular Surgery"
+   },
+   {
+    "book": "Ingle’s Endodontics",
+    "edition": "7",
+    "pdfPage": 843,
+    "page": "818",
+    "chapter": "Chapter 24: Surgical Endodontics",
+    "section": "Root-end Resection",
+    "role": "textbook"
+   },
+   {
+    "title": "Micro-surgical endodontics",
+    "book": "British Dental Journal",
+    "year": 2014,
+    "volume": "216",
+    "issue": "4",
+    "page": "173",
+    "section": "Management of the Root End: Root end resection",
+    "doi": "10.1038/sj.bdj.2014.142",
+    "pdfPage": 5,
+    "url": "https://doi.org/10.1038/sj.bdj.2014.142",
+    "role": "supplement",
+    "supplemental": true
    }
   ]
  },
@@ -7378,6 +10354,14 @@
     "page": "462",
     "section": "Postoperative Complications: Sinus Exposure",
     "role": "textbook"
+   },
+   {
+    "book": "Cohen’s Pathways of the Pulp",
+    "edition": "12",
+    "pdfPage": 474,
+    "role": "textbook",
+    "page": "461",
+    "chapter": "11 Periradicular Surgery"
    }
   ]
  },
@@ -7404,6 +10388,14 @@
     "url": "https://www.aeroc.org.tw/publications/magazine/2024081502/1.%E8%A3%82%E9%BD%92%E8%AA%98%E7%99%BC%E4%B9%8B%E8%BD%89%E7%A7%BB%E6%80%A7%E7%96%BC%E7%97%9B%E7%9A%84%E8%A8%BA%E6%96%B7%E8%88%87%E6%B2%BB%E7%99%82-%E6%95%98%E8%BF%B0%E6%80%A7%E6%96%87%E7%8D%BB%E5%9B%9E%E9%A1%A7.pdf",
     "role": "supplement",
     "supplemental": true
+   },
+   {
+    "book": "Cohen’s Pathways of the Pulp",
+    "edition": "12",
+    "pdfPage": 362,
+    "role": "textbook",
+    "page": "349",
+    "chapter": "10 Nonsurgical Retreatment"
    }
   ],
   "textbookSupport": "Cohen 12e 書頁 350（PDF 363），治療後仍有感覺時應鑑別潛在來源；test cavity 的價值不能一概高於 thermal test。"
@@ -7421,6 +10413,22 @@
     "page": "1041",
     "section": "Summary of Factors Affecting Periapical Health",
     "role": "textbook"
+   },
+   {
+    "book": "Ingle’s Endodontics",
+    "edition": "7",
+    "pdfPage": 1061,
+    "role": "textbook",
+    "page": "1036",
+    "chapter": "Chapter 33: Outcomes of Endodontic Therapy"
+   },
+   {
+    "book": "Ingle’s Endodontics",
+    "edition": "7",
+    "pdfPage": 250,
+    "role": "textbook",
+    "page": "225",
+    "chapter": "Chapter 8: Examination and Diagnosis of Pulp, Root Canal, and Periapical/Periradicular Conditions"
    }
   ]
  },
@@ -7437,6 +10445,38 @@
     "page": "587",
     "section": "Periodontal Disease as a Route of Root Canal Infection",
     "role": "textbook"
+   },
+   {
+    "book": "Cohen’s Pathways of the Pulp",
+    "edition": "12",
+    "pdfPage": 558,
+    "role": "textbook",
+    "page": "545",
+    "chapter": "13 Structure and Functions of the Dentin-Pulp Complex"
+   },
+   {
+    "book": "Ingle’s Endodontics",
+    "edition": "7",
+    "pdfPage": 184,
+    "role": "textbook",
+    "page": "159",
+    "chapter": "Chapter 5: Pulpal Pathosis"
+   },
+   {
+    "book": "Cohen’s Pathways of the Pulp",
+    "edition": "12",
+    "pdfPage": 954,
+    "role": "textbook",
+    "page": "941",
+    "chapter": "25 Endo-Perio"
+   },
+   {
+    "book": "Ingle’s Endodontics",
+    "edition": "7",
+    "pdfPage": 1139,
+    "role": "textbook",
+    "page": "1114",
+    "chapter": "Chapter 36: Endodontic–Periodontal Interrelationships"
    }
   ]
  },
@@ -7462,6 +10502,14 @@
     "page": "67",
     "section": "CBCT and Vertical Root Fracture",
     "role": "textbook"
+   },
+   {
+    "book": "Cohen’s Pathways of the Pulp",
+    "edition": "12",
+    "pdfPage": 876,
+    "role": "textbook",
+    "page": "863",
+    "chapter": "22 Chronic Cracks and Fractures"
    }
   ]
  },
@@ -7530,6 +10578,38 @@
     "page": "168",
     "section": "Drainage Through the Tooth and Temporary Seal",
     "role": "textbook"
+   },
+   {
+    "book": "Cohen’s Pathways of the Pulp",
+    "edition": "12",
+    "pdfPage": 760,
+    "role": "textbook",
+    "page": "747",
+    "chapter": "19 Management of Endodontic Emergencies"
+   },
+   {
+    "book": "Cohen’s Pathways of the Pulp",
+    "edition": "12",
+    "pdfPage": 764,
+    "role": "textbook",
+    "page": "751",
+    "chapter": "19 Management of Endodontic Emergencies"
+   },
+   {
+    "book": "Endodontics: Principles and Practice",
+    "edition": "6",
+    "pdfPage": 11,
+    "role": "textbook",
+    "page": "5",
+    "chapter": "1 - Pathogenesis of Pulp and Periapical Diseases"
+   },
+   {
+    "book": "Ingle’s Endodontics",
+    "edition": "7",
+    "pdfPage": 991,
+    "role": "textbook",
+    "page": "966",
+    "chapter": "Chapter 30: Treatment of Endodontic Abscesses/Cellulitis, Cysts, and Flare-ups"
    }
   ]
  },
@@ -7561,6 +10641,14 @@
     "pdfPage": 120,
     "supplemental": true,
     "role": "supplement"
+   },
+   {
+    "book": "Cohen’s Pathways of the Pulp",
+    "edition": "12",
+    "pdfPage": 656,
+    "role": "textbook",
+    "page": "643",
+    "chapter": "16 Pathobiology of Apical Periodontitis"
    }
   ]
  },
@@ -7785,6 +10873,14 @@
     "url": "https://www.aeroc.org.tw/publications/magazine/2023021401/05.%E6%B0%B4%E5%B9%B3%E7%89%99%E6%A0%B9%E6%96%B7%E8%A3%82%E4%B9%8B%E6%B2%BB%E7%99%82%E8%99%95%E7%BD%AE-%E7%97%85%E4%BE%8B%E7%B3%BB%E5%88%97%E5%A0%B1%E5%91%8A.pdf",
     "role": "society",
     "supplemental": true
+   },
+   {
+    "book": "Ingle’s Endodontics",
+    "edition": "7",
+    "pdfPage": 298,
+    "role": "textbook",
+    "page": "273",
+    "chapter": "Chapter 9: Imaging Devices and Techniques"
    }
   ],
   "textbookSupport": "Ingle 7e pp.377–378 分述牙根斷裂預後、冠側牙髓壞死、固定及影像。"
@@ -7851,6 +10947,30 @@
     "pdfPage": 273,
     "page": "260",
     "role": "textbook"
+   },
+   {
+    "book": "Cohen’s Pathways of the Pulp",
+    "edition": "12",
+    "pdfPage": 398,
+    "role": "textbook",
+    "page": "385",
+    "chapter": "10 Nonsurgical Retreatment"
+   },
+   {
+    "book": "Cohen’s Pathways of the Pulp",
+    "edition": "12",
+    "pdfPage": 399,
+    "role": "textbook",
+    "page": "386",
+    "chapter": "10 Nonsurgical Retreatment"
+   },
+   {
+    "book": "Endodontics: Principles and Practice",
+    "edition": "6",
+    "pdfPage": 409,
+    "role": "textbook",
+    "page": "394",
+    "chapter": "18 - Procedural Accidents"
    }
   ]
  },
@@ -7926,6 +11046,22 @@
     "url": "https://www.aeroc.org.tw/publications/magazine/2025081602/3.%E5%9E%82%E7%9B%B4%E7%89%99%E6%A0%B9%E6%96%B7%E8%A3%82%E7%89%99%E9%BD%92%E6%8E%A5%E5%8F%97%E6%A0%B9%E5%B0%96%E5%91%A8%E5%9C%8D%E6%89%8B%E8%A1%93%E4%B9%8B%E9%A0%90%E5%BE%8C%E5%9B%A0%E7%B4%A0-%E5%9B%9E%E6%BA%AF%E6%80%A7%E7%A0%94%E7%A9%B6.pdf",
     "role": "supplement",
     "supplemental": true
+   },
+   {
+    "book": "Endodontics: Principles and Practice",
+    "edition": "6",
+    "pdfPage": 80,
+    "role": "textbook",
+    "page": "72",
+    "chapter": "4 - Endodontic Diagnosis and Treatment Planning"
+   },
+   {
+    "book": "Ingle’s Endodontics",
+    "edition": "7",
+    "pdfPage": 329,
+    "role": "textbook",
+    "page": "304",
+    "chapter": "Chapter 9: Imaging Devices and Techniques"
    }
   ],
   "textbookSupport": "Cohen 12e 書頁 25、851；Ingle 7e 書頁 401 列未治療牙 VRF 的 Chan 原研究。"
@@ -7959,6 +11095,14 @@
     "page": "211",
     "section": "Crown Color Changes",
     "role": "textbook"
+   },
+   {
+    "book": "Textbook and Color Atlas of Traumatic Injuries to the Teeth",
+    "edition": "5",
+    "pdfPage": 582,
+    "role": "textbook",
+    "page": "564",
+    "chapter": "Chapter 22 Injuries to the Primary Dentition"
    }
   ]
  },
@@ -7994,6 +11138,22 @@
     "page": "723",
     "support": "教材明寫 Heithersay 第 1、2 類病灶通常未侵犯牙髓，可由外部翻瓣取得治療通路並修復。因此 B 把預先根管治療說成通常必要，超出了教材建議。",
     "role": "textbook"
+   },
+   {
+    "book": "Endodontics: Principles and Practice",
+    "edition": "6",
+    "pdfPage": 83,
+    "role": "textbook",
+    "page": "75",
+    "chapter": "4 - Endodontic Diagnosis and Treatment Planning"
+   },
+   {
+    "book": "Cohen’s Pathways of the Pulp",
+    "edition": "12",
+    "pdfPage": 737,
+    "role": "textbook",
+    "page": "724",
+    "chapter": "18 Root Resorption"
    }
   ],
   "textbookSupport": "教材明寫 Heithersay 第 1、2 類病灶通常未侵犯牙髓，可由外部翻瓣取得治療通路並修復。因此 B 把預先根管治療說成通常必要，超出了教材建議。"
@@ -8020,6 +11180,22 @@
     "page": "73",
     "section": "Distribution of Pulpal Innervation",
     "role": "textbook"
+   },
+   {
+    "book": "Cohen’s Pathways of the Pulp",
+    "edition": "12",
+    "pdfPage": 537,
+    "role": "textbook",
+    "page": "524",
+    "chapter": "13 Structure and Functions of the Dentin-Pulp Complex"
+   },
+   {
+    "book": "Ingle’s Endodontics",
+    "edition": "7",
+    "pdfPage": 97,
+    "role": "textbook",
+    "page": "72",
+    "chapter": "Chapter 2: Structure and Function of the Pulp–Dentin Complex"
    }
   ]
  },
@@ -8036,6 +11212,49 @@
     "page": "1185",
     "section": "Blood Flow Changes During Orthodontic Tooth Movement",
     "role": "textbook"
+   },
+   {
+    "book": "Ingle’s Endodontics",
+    "edition": "7",
+    "pdfPage": 184,
+    "role": "textbook",
+    "page": "159",
+    "chapter": "Chapter 5: Pulpal Pathosis"
+   },
+   {
+    "title": "The Effect of Larger Orthodontic Forces and Movement Types over a Dental Pulp and Neuro-Vascular Bundle of Lower Premolars in Intact Periodontium—A Numerical Analysis",
+    "book": "Dentistry Journal",
+    "year": 2024,
+    "volume": "12",
+    "issue": "10",
+    "page": "328",
+    "section": "Results, Table 2: Rotation, stress distribution in pulp and neurovascular bundle",
+    "doi": "10.3390/dj12100328",
+    "pdfPage": 5,
+    "url": "https://doi.org/10.3390/dj12100328",
+    "role": "supplement",
+    "supplemental": true
+   },
+   {
+    "title": "Effect of experimental tooth movement on periodontal and pulpal blood flow. Blood flow related to fluorescent microspheres",
+    "book": "European Journal of Orthodontics",
+    "year": 1989,
+    "volume": "11",
+    "issue": "3",
+    "page": "200–205",
+    "section": "Abstract: Results of experimental mesial movement",
+    "doi": "10.1093/oxfordjournals.ejo.a035986",
+    "url": "https://doi.org/10.1093/oxfordjournals.ejo.a035986",
+    "role": "supplement",
+    "supplemental": true
+   },
+   {
+    "book": "Cohen’s Pathways of the Pulp",
+    "edition": "12",
+    "pdfPage": 589,
+    "role": "textbook",
+    "page": "576",
+    "chapter": "14 Pulp Reactions to Caries and Dental Procedures"
    }
   ]
  },
@@ -8052,6 +11271,30 @@
     "page": "116",
     "section": "Primary Afferent Neurons",
     "role": "textbook"
+   },
+   {
+    "book": "Cohen’s Pathways of the Pulp",
+    "edition": "12",
+    "pdfPage": 555,
+    "role": "textbook",
+    "page": "542",
+    "chapter": "13 Structure and Functions of the Dentin-Pulp Complex"
+   },
+   {
+    "book": "Ingle’s Endodontics",
+    "edition": "7",
+    "pdfPage": 911,
+    "role": "textbook",
+    "page": "886",
+    "chapter": "Chapter 27: Vital Pulp Therapy"
+   },
+   {
+    "book": "Cohen’s Pathways of the Pulp",
+    "edition": "12",
+    "pdfPage": 130,
+    "role": "textbook",
+    "page": "117",
+    "chapter": "4 Diagnosis of the Nonodontogenic Toothache"
    }
   ]
  },
@@ -8068,6 +11311,22 @@
     "page": "76",
     "section": "Neuropeptides and Their Receptors",
     "role": "textbook"
+   },
+   {
+    "book": "Cohen’s Pathways of the Pulp",
+    "edition": "12",
+    "pdfPage": 551,
+    "role": "textbook",
+    "page": "538",
+    "chapter": "13 Structure and Functions of the Dentin-Pulp Complex"
+   },
+   {
+    "book": "Cohen’s Pathways of the Pulp",
+    "edition": "12",
+    "pdfPage": 552,
+    "role": "textbook",
+    "page": "539",
+    "chapter": "13 Structure and Functions of the Dentin-Pulp Complex"
    }
   ]
  },
@@ -8102,6 +11361,22 @@
     "pdfPage": 387,
     "page": "374",
     "role": "textbook"
+   },
+   {
+    "book": "Cohen’s Pathways of the Pulp",
+    "edition": "12",
+    "pdfPage": 399,
+    "role": "textbook",
+    "page": "386",
+    "chapter": "10 Nonsurgical Retreatment"
+   },
+   {
+    "book": "Cohen’s Pathways of the Pulp",
+    "edition": "12",
+    "pdfPage": 400,
+    "role": "textbook",
+    "page": "387",
+    "chapter": "10 Nonsurgical Retreatment"
    }
   ]
  },
@@ -8276,6 +11551,14 @@
     "page": "70",
     "section": "Sensory and Autonomic Innervation",
     "role": "textbook"
+   },
+   {
+    "book": "Cohen’s Pathways of the Pulp",
+    "edition": "12",
+    "pdfPage": 535,
+    "role": "textbook",
+    "page": "522",
+    "chapter": "13 Structure and Functions of the Dentin-Pulp Complex"
    }
   ]
  },
@@ -8316,6 +11599,14 @@
     "page": "135",
     "role": "textbook",
     "chapter": "Chapter 4: Inflammation and Immunological Responses"
+   },
+   {
+    "book": "Cohen’s Pathways of the Pulp",
+    "edition": "12",
+    "pdfPage": 636,
+    "role": "textbook",
+    "page": "623",
+    "chapter": "16 Pathobiology of Apical Periodontitis"
    }
   ]
  },
@@ -8452,6 +11743,30 @@
     "page": "1044",
     "section": "Factors Affecting Tooth Survival",
     "role": "textbook"
+   },
+   {
+    "book": "Textbook and Color Atlas of Traumatic Injuries to the Teeth",
+    "edition": "5",
+    "pdfPage": 762,
+    "role": "textbook",
+    "page": "744",
+    "chapter": "Chapter 27 Reinforcing Endodontically Treated Teeth"
+   },
+   {
+    "book": "Ingle’s Endodontics",
+    "edition": "7",
+    "pdfPage": 1070,
+    "role": "textbook",
+    "page": "1045",
+    "chapter": "Chapter 33: Outcomes of Endodontic Therapy"
+   },
+   {
+    "book": "Cohen’s Pathways of the Pulp",
+    "edition": "12",
+    "pdfPage": 705,
+    "role": "textbook",
+    "page": "692",
+    "chapter": "17 Evaluation of Outcomes"
    }
   ]
  },
@@ -8484,6 +11799,14 @@
     "page": "66",
     "section": "Cold Testing",
     "role": "textbook"
+   },
+   {
+    "book": "Endodontics: Principles and Practice",
+    "edition": "6",
+    "pdfPage": 73,
+    "role": "textbook",
+    "page": "65",
+    "chapter": "4 - Endodontic Diagnosis and Treatment Planning"
    }
   ]
  },
@@ -8500,6 +11823,14 @@
     "page": "1041",
     "section": "Summary of Factors Affecting Periapical Health",
     "role": "textbook"
+   },
+   {
+    "book": "Cohen’s Pathways of the Pulp",
+    "edition": "12",
+    "pdfPage": 696,
+    "role": "textbook",
+    "page": "683",
+    "chapter": "17 Evaluation of Outcomes"
    }
   ]
  },
@@ -8531,6 +11862,14 @@
     "page": "1047",
     "role": "textbook",
     "chapter": "Chapter 33: Outcomes of Endodontic Therapy"
+   },
+   {
+    "book": "Cohen’s Pathways of the Pulp",
+    "edition": "12",
+    "pdfPage": 319,
+    "role": "textbook",
+    "page": "306",
+    "chapter": "9 Obturation of the Cleaned and Shaped Root Canal System"
    }
   ]
  },
@@ -8547,6 +11886,22 @@
     "page": "78",
     "section": "Pulp Zones and Odontoblast Morphology",
     "role": "textbook"
+   },
+   {
+    "book": "Cohen’s Pathways of the Pulp",
+    "edition": "12",
+    "pdfPage": 525,
+    "role": "textbook",
+    "page": "512",
+    "chapter": "13 Structure and Functions of the Dentin-Pulp Complex"
+   },
+   {
+    "book": "Cohen’s Pathways of the Pulp",
+    "edition": "12",
+    "pdfPage": 526,
+    "role": "textbook",
+    "page": "513",
+    "chapter": "13 Structure and Functions of the Dentin-Pulp Complex"
    }
   ]
  },
@@ -8588,6 +11943,22 @@
     "page": "179",
     "section": "Acetaminophen",
     "role": "textbook"
+   },
+   {
+    "book": "Cohen’s Pathways of the Pulp",
+    "edition": "12",
+    "pdfPage": 192,
+    "role": "textbook",
+    "page": "179",
+    "chapter": "6 Pain Control"
+   },
+   {
+    "book": "Cohen’s Pathways of the Pulp",
+    "edition": "12",
+    "pdfPage": 764,
+    "role": "textbook",
+    "page": "751",
+    "chapter": "19 Management of Endodontic Emergencies"
    }
   ]
  },
@@ -8666,6 +12037,40 @@
     "role": "textbook",
     "page": "739",
     "chapter": "Chapter 27 Reinforcing Endodontically Treated Teeth"
+   },
+   {
+    "book": "Seltzer and Bender’s Dental Pulp",
+    "edition": "2",
+    "year": 2012,
+    "chapter": "3 Pulpodentin Complex",
+    "page": "48",
+    "section": "Characteristics of Dentin Morphology",
+    "role": "textbook",
+    "verifiedPrint": true
+   },
+   {
+    "book": "Seltzer and Bender’s Dental Pulp",
+    "edition": "2002",
+    "year": 2002,
+    "chapter": "Pulpodentin Complex",
+    "page": "65",
+    "section": "Characteristics of Dentin Morphology",
+    "pdfPage": 75,
+    "role": "supplement",
+    "supplemental": true
+   },
+   {
+    "title": "Mantle dentine in man--a quantitative microradiographic study",
+    "book": "Journal de Biologie Buccale",
+    "year": 1986,
+    "volume": "14",
+    "issue": "2",
+    "page": "139–146",
+    "section": "Abstract: Microradiographic width and mineral density",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/3460990/",
+    "pmid": "3460990",
+    "role": "supplement",
+    "supplemental": true
    }
   ]
  },
@@ -8713,6 +12118,73 @@
     "url": "https://www.aeroc.org.tw/publications/magazine/2020061101/02.%E7%89%99%E6%A0%B9%E8%9E%8D%E5%90%88%E4%B9%8B%E4%B8%8A%E9%A1%8E%E5%A4%A7%E8%87%BC%E9%BD%92%E5%8F%8A%E5%85%B6%E6%A0%B9%E7%AE%A1%E7%B3%BB%E7%B5%B1.pdf",
     "role": "society",
     "supplemental": true
+   },
+   {
+    "book": "Endodontics: Principles and Practice",
+    "edition": "6",
+    "pdfPage": 261,
+    "page": "250",
+    "chapter": "12 - Root Canal Anatomy",
+    "section": "Molars，第一大臼齒雙近頰管及下顎牙形態",
+    "role": "textbook"
+   },
+   {
+    "book": "Endodontics: Principles and Practice",
+    "edition": "6",
+    "pdfPage": 292,
+    "page": "281",
+    "chapter": "13 - Isolation, Endodontic Access, and Length Determination",
+    "section": "Mandibular molar access，四根管變異",
+    "role": "textbook"
+   },
+   {
+    "book": "Endodontics: Principles and Practice",
+    "edition": "6",
+    "pdfPage": 257,
+    "page": "246",
+    "chapter": "12 - Root Canal Anatomy",
+    "section": "Mandibular incisors and canines",
+    "role": "textbook"
+   },
+   {
+    "book": "牙髓病科學雜誌（Journal of Endodontic Science）",
+    "title": "上顎雙牙根正中門齒之處理：病例報告",
+    "year": 2020,
+    "volume": "11",
+    "issue": "2",
+    "pdfPage": 4,
+    "section": "印刷頁 42／單篇 PDF 第 4 頁，圖四 B",
+    "page": "42",
+    "url": "https://www.aeroc.org.tw/publications/magazine/2020121102/04.%E4%B8%8A%E9%A1%8E%E9%9B%99%E7%89%99%E6%A0%B9%E6%AD%A3%E4%B8%AD%E9%96%80%E9%BD%92%E4%B9%8B%E8%99%95%E7%90%86-%E7%97%85%E4%BE%8B%E5%A0%B1%E5%91%8A.pdf",
+    "role": "society",
+    "supplemental": true
+   },
+   {
+    "book": "Ingle’s Endodontics",
+    "edition": "7",
+    "pdfPage": 55,
+    "page": "30",
+    "chapter": "Chapter 1: Anatomy and Morphology of Teeth and Their Root Canal Systems",
+    "section": "Mandibular Second Premolar，Table 1-38",
+    "role": "textbook"
+   },
+   {
+    "book": "Ingle’s Endodontics",
+    "edition": "7",
+    "pdfPage": 46,
+    "page": "21",
+    "chapter": "Chapter 1: Anatomy and Morphology of Teeth and Their Root Canal Systems",
+    "section": "Maxillary Second Molar，Canal System",
+    "role": "textbook"
+   },
+   {
+    "book": "Cohen’s Pathways of the Pulp",
+    "edition": "12",
+    "pdfPage": 236,
+    "page": "223",
+    "chapter": "7 Tooth Morphology and Pulpal Access Cavities",
+    "section": "Mandibular Second Molar，Table 7.26",
+    "role": "textbook"
    }
   ],
   "textbookSupport": "Ingle 7e p.37 與 Principles and Practice 6e p.261 有其他牙位的 C 形／根管型態記載。"
@@ -8757,6 +12229,22 @@
     "page": "21–26",
     "role": "named",
     "supplemental": true
+   },
+   {
+    "book": "Endodontics: Principles and Practice",
+    "edition": "6",
+    "pdfPage": 244,
+    "role": "textbook",
+    "page": "233",
+    "chapter": "12 - Root Canal Anatomy"
+   },
+   {
+    "book": "Cohen’s Pathways of the Pulp",
+    "edition": "12",
+    "pdfPage": 953,
+    "role": "textbook",
+    "page": "940",
+    "chapter": "25 Endo-Perio"
    }
   ],
   "textbookSupport": "Principles 6e p.234 把 De Deus 的三部位比率列為 17%、8.8%、1.6%，並把 73.5% 明列於另一段的 Vertucci 1984 資料。Cohen’s Pathways 12e p.940 表 25.1 核對 Gutmann 的 28.4%。"
@@ -8783,6 +12271,14 @@
     "page": "92",
     "role": "textbook",
     "chapter": "Chapter 3: Microbial and Nonmicrobial Etiologies of Endodontic Diseases"
+   },
+   {
+    "book": "Cohen’s Pathways of the Pulp",
+    "edition": "12",
+    "pdfPage": 603,
+    "role": "textbook",
+    "page": "590",
+    "chapter": "15 Microbiology of Endodontic Infections"
    }
   ]
  },
@@ -8815,6 +12311,30 @@
     "page": "91",
     "section": "Biofilm Structure and EPS Matrix",
     "role": "textbook"
+   },
+   {
+    "book": "Cohen’s Pathways of the Pulp",
+    "edition": "12",
+    "pdfPage": 611,
+    "role": "textbook",
+    "page": "598",
+    "chapter": "15 Microbiology of Endodontic Infections"
+   },
+   {
+    "book": "Ingle’s Endodontics",
+    "edition": "7",
+    "pdfPage": 119,
+    "role": "textbook",
+    "page": "94",
+    "chapter": "Chapter 3: Microbial and Nonmicrobial Etiologies of Endodontic Diseases"
+   },
+   {
+    "book": "Cohen’s Pathways of the Pulp",
+    "edition": "12",
+    "pdfPage": 621,
+    "role": "textbook",
+    "page": "608",
+    "chapter": "15 Microbiology of Endodontic Infections"
    }
   ]
  },
@@ -8936,6 +12456,14 @@
     "page": "6–17",
     "role": "society",
     "supplemental": true
+   },
+   {
+    "book": "Textbook and Color Atlas of Traumatic Injuries to the Teeth",
+    "edition": "5",
+    "pdfPage": 162,
+    "role": "textbook",
+    "page": "144",
+    "chapter": "Chapter 5 Characteristics of Oral Stem Cells and Their Role in Dental Tissue Regeneration"
    }
   ],
   "textbookSupport": "Cohen’s Pathways 12e 再生牙髓章提供齒源細胞與支架的背景；三種細胞的題目列舉以柳等原篇第 8–9 頁為準。"
@@ -8953,6 +12481,14 @@
     "page": "146",
     "section": "Intraligamentary Injection Technique, Mechanism, Success and Duration",
     "role": "textbook"
+   },
+   {
+    "book": "Endodontics: Principles and Practice",
+    "edition": "6",
+    "pdfPage": 158,
+    "role": "textbook",
+    "page": "148",
+    "chapter": "8 - Local Anesthesia"
    }
   ]
  },
@@ -9027,6 +12563,14 @@
     "page": "24–36",
     "role": "society",
     "supplemental": true
+   },
+   {
+    "book": "Cohen’s Pathways of the Pulp",
+    "edition": "12",
+    "pdfPage": 876,
+    "role": "textbook",
+    "page": "863",
+    "chapter": "22 Chronic Cracks and Fractures"
    }
   ],
   "textbookSupport": "Cohen’s Pathways 12e pp.44、67、69 說明體素大小、垂直牙根斷裂的材料假影與小 FOV 選擇。陳等原篇明確討論 A–D。"
@@ -9054,6 +12598,22 @@
     "page": "149",
     "support": "教材說明發炎部位 pH 降低，會減少能穿過神經膜的游離鹼型局麻藥，支持 A。它也指出下齒槽神經阻斷注射位置遠離發炎牙時，局部酸化不足以解釋失敗。本頁未證明 B 所稱的局麻藥代謝加速。",
     "role": "textbook"
+   },
+   {
+    "book": "Ingle’s Endodontics",
+    "edition": "7",
+    "pdfPage": 971,
+    "role": "textbook",
+    "page": "946",
+    "chapter": "Chapter 29: Regenerative Endodontics"
+   },
+   {
+    "book": "Cohen’s Pathways of the Pulp",
+    "edition": "12",
+    "pdfPage": 544,
+    "role": "textbook",
+    "page": "531",
+    "chapter": "13 Structure and Functions of the Dentin-Pulp Complex"
    }
   ],
   "textbookSupport": "教材說明發炎部位 pH 降低，會減少能穿過神經膜的游離鹼型局麻藥，支持 A。它也指出下齒槽神經阻斷注射位置遠離發炎牙時，局部酸化不足以解釋失敗。本頁未證明 B 所稱的局麻藥代謝加速。"
@@ -9089,6 +12649,22 @@
     "pdfPage": 287,
     "page": "274",
     "role": "textbook"
+   },
+   {
+    "book": "Ingle’s Endodontics",
+    "edition": "7",
+    "pdfPage": 669,
+    "role": "textbook",
+    "page": "644",
+    "chapter": "Chapter 21: Irrigants and Intracanal Medicaments"
+   },
+   {
+    "book": "Ingle’s Endodontics",
+    "edition": "7",
+    "pdfPage": 667,
+    "role": "textbook",
+    "page": "642",
+    "chapter": "Chapter 21: Irrigants and Intracanal Medicaments"
    }
   ]
  },
@@ -9222,6 +12798,14 @@
     "pdfPage": 190,
     "page": "177",
     "role": "textbook"
+   },
+   {
+    "book": "Cohen’s Pathways of the Pulp",
+    "edition": "12",
+    "pdfPage": 193,
+    "role": "textbook",
+    "page": "180",
+    "chapter": "6 Pain Control"
    }
   ]
  },
@@ -9256,6 +12840,14 @@
     "page": "548",
     "section": "Calcific Metamorphosis",
     "role": "textbook"
+   },
+   {
+    "book": "Cohen’s Pathways of the Pulp",
+    "edition": "12",
+    "pdfPage": 559,
+    "role": "textbook",
+    "page": "546",
+    "chapter": "13 Structure and Functions of the Dentin-Pulp Complex"
    }
   ]
  },
@@ -9329,6 +12921,22 @@
     "section": "Late Bell Stage",
     "role": "supplement",
     "supplemental": true
+   },
+   {
+    "book": "Ingle’s Endodontics",
+    "edition": "7",
+    "pdfPage": 84,
+    "role": "textbook",
+    "page": "59",
+    "chapter": "Chapter 2: Structure and Function of the Pulp–Dentin Complex"
+   },
+   {
+    "book": "Endodontics: Principles and Practice",
+    "edition": "6",
+    "pdfPage": 250,
+    "role": "textbook",
+    "page": "239",
+    "chapter": "12 - Root Canal Anatomy"
    }
   ]
  },
@@ -9452,6 +13060,14 @@
     "page": "60",
     "section": "Fig. 2-1 Primary and Secondary Enamel Knots",
     "role": "textbook"
+   },
+   {
+    "book": "Ingle’s Endodontics",
+    "edition": "7",
+    "pdfPage": 84,
+    "role": "textbook",
+    "page": "59",
+    "chapter": "Chapter 2: Structure and Function of the Pulp–Dentin Complex"
    }
   ]
  },
@@ -9547,6 +13163,14 @@
     "url": "https://www.aeroc.org.tw/publications/magazine/2025081602/5.%E4%B8%8A%E9%A1%8E%E5%81%B4%E9%96%80%E9%BD%92%E9%9B%99%E7%89%99%E4%B8%AD%E7%89%99%E7%9A%84%E5%BE%AE%E5%89%B5%E6%B2%BB%E7%99%82-%E7%97%85%E4%BE%8B%E5%A0%B1%E5%91%8A.pdf",
     "role": "supplement",
     "supplemental": true
+   },
+   {
+    "book": "Ingle’s Endodontics",
+    "edition": "7",
+    "pdfPage": 34,
+    "role": "textbook",
+    "page": "9",
+    "chapter": "Chapter 1: Anatomy and Morphology of Teeth and Their Root Canal Systems"
    }
   ],
   "textbookSupport": "Ingle 7e 書頁 7，Cohen 12e 書頁 214，側門齒的常見解剖和牙中牙變異；牙根凹陷不是每牙必有。"
@@ -9659,6 +13283,14 @@
     "page": "201",
     "section": "Pulpal Sensory Fiber Types and Thresholds",
     "role": "textbook"
+   },
+   {
+    "book": "Cohen’s Pathways of the Pulp",
+    "edition": "12",
+    "pdfPage": 536,
+    "role": "textbook",
+    "page": "523",
+    "chapter": "13 Structure and Functions of the Dentin-Pulp Complex"
    }
   ]
  },
@@ -9734,6 +13366,14 @@
     "pmid": "2654230",
     "role": "named",
     "supplemental": true
+   },
+   {
+    "book": "Cohen’s Pathways of the Pulp",
+    "edition": "12",
+    "pdfPage": 552,
+    "role": "textbook",
+    "page": "539",
+    "chapter": "13 Structure and Functions of the Dentin-Pulp Complex"
    }
   ],
   "textbookSupport": "Ingle 7e pp.66–67 的牙髓血流段說明感覺神經擴張、局部血管擴張劑不保證血流持續上升，並轉述 Sasano 的全身血壓結果。"
@@ -9760,6 +13400,22 @@
     "page": "886",
     "section": "Dentinal and Pulpal Response to Caries",
     "role": "textbook"
+   },
+   {
+    "book": "Cohen’s Pathways of the Pulp",
+    "edition": "12",
+    "pdfPage": 571,
+    "role": "textbook",
+    "page": "558",
+    "chapter": "14 Pulp Reactions to Caries and Dental Procedures"
+   },
+   {
+    "book": "Cohen’s Pathways of the Pulp",
+    "edition": "12",
+    "pdfPage": 572,
+    "role": "textbook",
+    "page": "559",
+    "chapter": "14 Pulp Reactions to Caries and Dental Procedures"
    }
   ]
  },
@@ -9776,6 +13432,30 @@
     "page": "197",
     "section": "T-regulatory Cells and Lesion Expansion",
     "role": "textbook"
+   },
+   {
+    "book": "Endodontics: Principles and Practice",
+    "edition": "6",
+    "pdfPage": 18,
+    "role": "textbook",
+    "page": "12",
+    "chapter": "1 - Pathogenesis of Pulp and Periapical Diseases"
+   },
+   {
+    "book": "Ingle’s Endodontics",
+    "edition": "7",
+    "pdfPage": 221,
+    "role": "textbook",
+    "page": "196",
+    "chapter": "Chapter 6: Periradicular Disease"
+   },
+   {
+    "book": "Ingle’s Endodontics",
+    "edition": "7",
+    "pdfPage": 157,
+    "role": "textbook",
+    "page": "132",
+    "chapter": "Chapter 4: Inflammation and Immunological Responses"
    }
   ]
  },
@@ -9804,6 +13484,14 @@
     "pmid": "11693840",
     "supplemental": true,
     "role": "supplement"
+   },
+   {
+    "book": "Ingle’s Endodontics",
+    "edition": "7",
+    "pdfPage": 171,
+    "role": "textbook",
+    "page": "146",
+    "chapter": "Chapter 5: Pulpal Pathosis"
    }
   ]
  },
@@ -9829,6 +13517,22 @@
     "page": "189",
     "section": "True Cysts and Pocket Cysts",
     "role": "textbook"
+   },
+   {
+    "book": "Ingle’s Endodontics",
+    "edition": "7",
+    "pdfPage": 208,
+    "role": "textbook",
+    "page": "183",
+    "chapter": "Chapter 6: Periradicular Disease"
+   },
+   {
+    "book": "Cohen’s Pathways of the Pulp",
+    "edition": "12",
+    "pdfPage": 650,
+    "role": "textbook",
+    "page": "637",
+    "chapter": "16 Pathobiology of Apical Periodontitis"
    }
   ]
  },
@@ -9854,6 +13558,30 @@
     "page": "519",
     "section": "Fig. 13.9 Class II Antigen-Expressing Dendritic Cells",
     "role": "textbook"
+   },
+   {
+    "book": "Cohen’s Pathways of the Pulp",
+    "edition": "12",
+    "pdfPage": 527,
+    "role": "textbook",
+    "page": "514",
+    "chapter": "13 Structure and Functions of the Dentin-Pulp Complex"
+   },
+   {
+    "book": "Ingle’s Endodontics",
+    "edition": "7",
+    "pdfPage": 169,
+    "role": "textbook",
+    "page": "144",
+    "chapter": "Chapter 5: Pulpal Pathosis"
+   },
+   {
+    "book": "Cohen’s Pathways of the Pulp",
+    "edition": "12",
+    "pdfPage": 642,
+    "role": "textbook",
+    "page": "629",
+    "chapter": "16 Pathobiology of Apical Periodontitis"
    }
   ]
  },
@@ -9885,6 +13613,14 @@
     "page": "92",
     "role": "textbook",
     "chapter": "Chapter 3: Microbial and Nonmicrobial Etiologies of Endodontic Diseases"
+   },
+   {
+    "book": "Cohen’s Pathways of the Pulp",
+    "edition": "12",
+    "pdfPage": 615,
+    "role": "textbook",
+    "page": "602",
+    "chapter": "15 Microbiology of Endodontic Infections"
    }
   ]
  },
@@ -9919,6 +13655,14 @@
     "pdfPage": 296,
     "page": "283",
     "role": "textbook"
+   },
+   {
+    "book": "Ingle’s Endodontics",
+    "edition": "7",
+    "pdfPage": 1025,
+    "role": "textbook",
+    "page": "1000",
+    "chapter": "Chapter 31: Management Considerations for the Medically Complex Endodontic Patient"
    }
   ]
  },
@@ -9950,6 +13694,14 @@
     "page": "92",
     "role": "textbook",
     "chapter": "Chapter 3: Microbial and Nonmicrobial Etiologies of Endodontic Diseases"
+   },
+   {
+    "book": "Cohen’s Pathways of the Pulp",
+    "edition": "12",
+    "pdfPage": 612,
+    "role": "textbook",
+    "page": "599",
+    "chapter": "15 Microbiology of Endodontic Infections"
    }
   ]
  },
@@ -9975,6 +13727,14 @@
     "page": "95",
     "section": "Nutritional Factors in Root Canal Infections",
     "role": "textbook"
+   },
+   {
+    "book": "Cohen’s Pathways of the Pulp",
+    "edition": "12",
+    "pdfPage": 616,
+    "role": "textbook",
+    "page": "603",
+    "chapter": "15 Microbiology of Endodontic Infections"
    }
   ]
  },
@@ -10074,6 +13834,15 @@
     "page": "59",
     "role": "textbook",
     "chapter": "2 Radiographic Interpretation"
+   },
+   {
+    "book": "Cohen’s Pathways of the Pulp",
+    "edition": "12",
+    "pdfPage": 439,
+    "page": "426",
+    "chapter": "11 Periradicular Surgery",
+    "section": "Cone-beam Computed Tomography，scan time 與 exposure time",
+    "role": "textbook"
    }
   ]
  },
@@ -10099,6 +13868,22 @@
     "page": "17",
     "section": "Fig. 1.18 Large Cotton Pellet for Refrigerant Sprays",
     "role": "textbook"
+   },
+   {
+    "book": "Cohen’s Pathways of the Pulp",
+    "edition": "12",
+    "pdfPage": 32,
+    "role": "textbook",
+    "page": "19",
+    "chapter": "1 Diagnosis"
+   },
+   {
+    "book": "Endodontics: Principles and Practice",
+    "edition": "6",
+    "pdfPage": 174,
+    "role": "textbook",
+    "page": "163",
+    "chapter": "9 - Endodontic Emergencies and Therapeutics"
    }
   ]
  },
@@ -10131,6 +13916,30 @@
     "page": "274",
     "section": "Effect of Heating NaOCl on Pulp Dissolution",
     "role": "textbook"
+   },
+   {
+    "book": "Cohen’s Pathways of the Pulp",
+    "edition": "12",
+    "pdfPage": 285,
+    "role": "textbook",
+    "page": "272",
+    "chapter": "8 Cleaning and Shaping of the Root Canal System"
+   },
+   {
+    "book": "Ingle’s Endodontics",
+    "edition": "7",
+    "pdfPage": 669,
+    "role": "textbook",
+    "page": "644",
+    "chapter": "Chapter 21: Irrigants and Intracanal Medicaments"
+   },
+   {
+    "book": "Cohen’s Pathways of the Pulp",
+    "edition": "12",
+    "pdfPage": 288,
+    "role": "textbook",
+    "page": "275",
+    "chapter": "8 Cleaning and Shaping of the Root Canal System"
    }
   ]
  },
@@ -10147,6 +13956,14 @@
     "page": "246",
     "section": "Nickel-Titanium Metallurgy and Phase Transformation",
     "role": "textbook"
+   },
+   {
+    "book": "Ingle’s Endodontics",
+    "edition": "7",
+    "pdfPage": 611,
+    "role": "textbook",
+    "page": "586",
+    "chapter": "Chapter 20: Preparation of the Coronal and Radicular Spaces"
    }
   ]
  },
@@ -10172,6 +13989,14 @@
     "page": "315",
     "section": "Resin Sealers",
     "role": "textbook"
+   },
+   {
+    "book": "Cohen’s Pathways of the Pulp",
+    "edition": "12",
+    "pdfPage": 332,
+    "role": "textbook",
+    "page": "319",
+    "chapter": "9 Obturation of the Cleaned and Shaped Root Canal System"
    }
   ]
  },
@@ -10211,6 +14036,30 @@
     "page": "433",
     "section": "Vertical Incision",
     "role": "textbook"
+   },
+   {
+    "book": "Ingle’s Endodontics",
+    "edition": "7",
+    "pdfPage": 836,
+    "role": "textbook",
+    "page": "811",
+    "chapter": "Chapter 24: Surgical Endodontics"
+   },
+   {
+    "book": "Cohen’s Pathways of the Pulp",
+    "edition": "12",
+    "pdfPage": 447,
+    "role": "textbook",
+    "page": "434",
+    "chapter": "11 Periradicular Surgery"
+   },
+   {
+    "book": "Endodontics: Principles and Practice",
+    "edition": "6",
+    "pdfPage": 448,
+    "role": "textbook",
+    "page": "431",
+    "chapter": "20 - Apical Microsurgery"
    }
   ]
  },
@@ -10227,6 +14076,14 @@
     "page": "434",
     "section": "Submarginal or Ochsenbein-Luebke Flap",
     "role": "textbook"
+   },
+   {
+    "book": "Cohen’s Pathways of the Pulp",
+    "edition": "12",
+    "pdfPage": 448,
+    "role": "textbook",
+    "page": "435",
+    "chapter": "11 Periradicular Surgery"
    }
   ]
  },
@@ -10293,6 +14150,35 @@
     "url": "https://www.aeroc.org.tw/publications/magazine/2025081602/2.%E5%A4%A7%E8%87%BC%E9%BD%92%E6%A0%B9%E5%B0%96%E6%89%8B%E8%A1%93%E4%B9%8B%E9%A0%90%E5%BE%8C%E5%9B%A0%E5%AD%90-%E5%9B%9E%E6%BA%AF%E6%80%A7%E7%A0%94%E7%A9%B6.pdf",
     "role": "supplement",
     "supplemental": true
+   },
+   {
+    "book": "Endodontics: Principles and Practice",
+    "edition": "6",
+    "pdfPage": 468,
+    "page": "450",
+    "chapter": "21 - Adjunctive Procedures",
+    "section": "Guided Tissue Regeneration，Indications",
+    "role": "textbook"
+   },
+   {
+    "book": "Cohen’s Pathways of the Pulp",
+    "edition": "12",
+    "pdfPage": 467,
+    "page": "454",
+    "chapter": "11 Periradicular Surgery",
+    "section": "Large periradicular defects",
+    "role": "textbook"
+   },
+   {
+    "title": "2D and 3D radiographic outcome assessment of the effect of guided tissue regeneration using resorbable collagen membrane in the healing of through-and-through periapical lesions – a randomized controlled trial",
+    "book": "International Endodontic Journal",
+    "year": 2019,
+    "page": "935–948",
+    "section": "Abstract, methodology and results",
+    "doi": "10.1111/iej.13098",
+    "url": "https://doi.org/10.1111/iej.13098",
+    "role": "supplement",
+    "supplemental": true
    }
   ],
   "textbookSupport": "Cohen 12e 書頁 452、454：依缺損型態選擇 GTR；例示大型缺損研究的膜材與原題不同。"
@@ -10326,6 +14212,14 @@
     "page": "1041",
     "section": "Summary of Factors Affecting Periapical Health",
     "role": "textbook"
+   },
+   {
+    "book": "Cohen’s Pathways of the Pulp",
+    "edition": "12",
+    "pdfPage": 696,
+    "role": "textbook",
+    "page": "683",
+    "chapter": "17 Evaluation of Outcomes"
    }
   ]
  },
@@ -10350,6 +14244,22 @@
     "pdfPage": 12,
     "section": "內文",
     "role": "review"
+   },
+   {
+    "book": "Cohen’s Pathways of the Pulp",
+    "edition": "12",
+    "pdfPage": 937,
+    "role": "textbook",
+    "page": "924",
+    "chapter": "24 Vital Pulp Therapy"
+   },
+   {
+    "book": "Ingle’s Endodontics",
+    "edition": "7",
+    "pdfPage": 1053,
+    "role": "textbook",
+    "page": "1028",
+    "chapter": "Chapter 33: Outcomes of Endodontic Therapy"
    }
   ]
  },
@@ -10414,6 +14324,14 @@
     "page": "493–503",
     "role": "named",
     "supplemental": true
+   },
+   {
+    "book": "Cohen’s Pathways of the Pulp",
+    "edition": "12",
+    "pdfPage": 671,
+    "role": "textbook",
+    "page": "658",
+    "chapter": "17 Evaluation of Outcomes"
    }
   ],
   "textbookSupport": "Ingle 7e p.1023 對照非手術成功標準及手術癒合分類：正常牙周韌帶寬度與「少於兩倍」出現在不同判準。Cohen’s Pathways 12e 的評估章亦區分影像癒合與功能。"
@@ -10431,6 +14349,22 @@
     "page": "1041",
     "section": "Summary of Factors Affecting Periapical Health",
     "role": "textbook"
+   },
+   {
+    "book": "Cohen’s Pathways of the Pulp",
+    "edition": "12",
+    "pdfPage": 690,
+    "role": "textbook",
+    "page": "677",
+    "chapter": "17 Evaluation of Outcomes"
+   },
+   {
+    "book": "Ingle’s Endodontics",
+    "edition": "7",
+    "pdfPage": 1061,
+    "role": "textbook",
+    "page": "1036",
+    "chapter": "Chapter 33: Outcomes of Endodontic Therapy"
    }
   ]
  },
@@ -10554,6 +14488,30 @@
     "page": "909",
     "role": "textbook",
     "chapter": "24 Vital Pulp Therapy"
+   },
+   {
+    "book": "Cohen’s Pathways of the Pulp",
+    "edition": "12",
+    "pdfPage": 935,
+    "role": "textbook",
+    "page": "922",
+    "chapter": "24 Vital Pulp Therapy"
+   },
+   {
+    "book": "Cohen’s Pathways of the Pulp",
+    "edition": "12",
+    "pdfPage": 939,
+    "role": "textbook",
+    "page": "926",
+    "chapter": "24 Vital Pulp Therapy"
+   },
+   {
+    "book": "Ingle’s Endodontics",
+    "edition": "7",
+    "pdfPage": 926,
+    "role": "textbook",
+    "page": "901",
+    "chapter": "Chapter 27: Vital Pulp Therapy"
    }
   ]
  },
@@ -10607,6 +14565,14 @@
     "support": "較淺窩洞即使切到造牙本質細胞突起，約 85% 以上仍存活並分泌；課文並列材料、酸蝕與基質結合生長因子等影響因素。",
     "url": "https://api.pageplace.de/preview/DT0400.9780867158717_A38511801/preview-9780867158717_A38511801.pdf#page=49",
     "role": "textbook"
+   },
+   {
+    "book": "Cohen’s Pathways of the Pulp",
+    "edition": "12",
+    "pdfPage": 918,
+    "role": "textbook",
+    "page": "905",
+    "chapter": "24 Vital Pulp Therapy"
    }
   ],
   "textbookSupport": "紙頁 37：<0.25 mm 時的分泌及造牙本質細胞存活下降是局部組織學發現；不能推出 A 的 0.6 mm 門檻或 C 所稱主要因果。 紙頁 38：較淺窩洞即使切到造牙本質細胞突起，約 85% 以上仍存活並分泌；課文並列材料、酸蝕與基質結合生長因子等影響因素。"
@@ -10624,6 +14590,30 @@
     "page": "116",
     "section": "Dendritic Cells and MHC Class II Expression",
     "role": "textbook"
+   },
+   {
+    "book": "Cohen’s Pathways of the Pulp",
+    "edition": "12",
+    "pdfPage": 637,
+    "role": "textbook",
+    "page": "624",
+    "chapter": "16 Pathobiology of Apical Periodontitis"
+   },
+   {
+    "book": "Cohen’s Pathways of the Pulp",
+    "edition": "12",
+    "pdfPage": 645,
+    "role": "textbook",
+    "page": "632",
+    "chapter": "16 Pathobiology of Apical Periodontitis"
+   },
+   {
+    "book": "Ingle’s Endodontics",
+    "edition": "7",
+    "pdfPage": 144,
+    "role": "textbook",
+    "page": "119",
+    "chapter": "Chapter 4: Inflammation and Immunological Responses"
    }
   ]
  },
@@ -10721,6 +14711,14 @@
     "page": "127",
     "role": "textbook",
     "chapter": "Chapter 4: Inflammation and Immunological Responses"
+   },
+   {
+    "book": "Ingle’s Endodontics",
+    "edition": "7",
+    "pdfPage": 229,
+    "role": "textbook",
+    "page": "204",
+    "chapter": "Chapter 7: Dental Innervations and Pain of Pulpal Origin"
    }
   ]
  },
@@ -10752,6 +14750,30 @@
     "page": "519",
     "role": "textbook",
     "chapter": "13 Structure and Functions of the Dentin-Pulp Complex"
+   },
+   {
+    "book": "Cohen’s Pathways of the Pulp",
+    "edition": "12",
+    "pdfPage": 527,
+    "role": "textbook",
+    "page": "514",
+    "chapter": "13 Structure and Functions of the Dentin-Pulp Complex"
+   },
+   {
+    "book": "Cohen’s Pathways of the Pulp",
+    "edition": "12",
+    "pdfPage": 530,
+    "role": "textbook",
+    "page": "517",
+    "chapter": "13 Structure and Functions of the Dentin-Pulp Complex"
+   },
+   {
+    "book": "Cohen’s Pathways of the Pulp",
+    "edition": "12",
+    "pdfPage": 531,
+    "role": "textbook",
+    "page": "518",
+    "chapter": "13 Structure and Functions of the Dentin-Pulp Complex"
    }
   ]
  },
@@ -10777,6 +14799,14 @@
     "page": "15",
     "section": "Condensing Osteitis and Nonendodontic Pathosis",
     "role": "textbook"
+   },
+   {
+    "book": "Endodontics: Principles and Practice",
+    "edition": "6",
+    "pdfPage": 19,
+    "role": "textbook",
+    "page": "13",
+    "chapter": "1 - Pathogenesis of Pulp and Periapical Diseases"
    }
   ]
  },
@@ -10896,6 +14926,14 @@
     "page": "514",
     "role": "textbook",
     "chapter": "13 Structure and Functions of the Dentin-Pulp Complex"
+   },
+   {
+    "book": "Textbook and Color Atlas of Traumatic Injuries to the Teeth",
+    "edition": "5",
+    "pdfPage": 112,
+    "role": "textbook",
+    "page": "94",
+    "chapter": "Chapter 2 Response of Oral Tissues to Trauma"
    }
   ]
  },
@@ -10990,6 +15028,28 @@
     "url": "https://www.aeroc.org.tw/publications/magazine/2026021701/3.%E4%BB%A5%E9%8C%90%E7%8B%80%E5%B0%84%E6%9D%9F%E9%9B%BB%E8%85%A6%E6%96%B7%E5%B1%A4%E5%88%86%E6%9E%90%E5%9C%8B%E4%BA%BA%E4%B8%8B%E9%A1%8E%E7%AC%AC%E4%B8%80%E5%A4%A7%E8%87%BC%E9%BD%92%E4%B9%8B%E9%81%A0%E5%BF%83%E8%88%8C%E5%81%B4%E7%89%99%E6%A0%B9%E5%8F%8A%E6%A0%B9%E7%AE%A1.pdf",
     "role": "society",
     "supplemental": true
+   },
+   {
+    "book": "Ingle’s Endodontics",
+    "edition": "7",
+    "pdfPage": 1153,
+    "role": "textbook",
+    "page": "1128",
+    "chapter": "Chapter 36: Endodontic–Periodontal Interrelationships"
+   },
+   {
+    "title": "Evaluation of x-ray projection angulation for successful radix entomolaris diagnosis in mandibular first molars in vitro",
+    "book": "Journal of Endodontics",
+    "year": 2011,
+    "volume": "37",
+    "issue": "8",
+    "page": "1063",
+    "section": "Abstract: Results and conclusions",
+    "doi": "10.1016/j.joen.2011.05.017",
+    "pdfPage": 1,
+    "url": "https://doi.org/10.1016/j.joen.2011.05.017",
+    "role": "supplement",
+    "supplemental": true
    }
   ],
   "textbookSupport": "Cohen 12e 書頁 221、230（PDF 234、243），下顎第一大臼齒常見族群變異及第三近心管；分叉側支難以機械清潔。"
@@ -11005,6 +15065,14 @@
     "pdfPage": 58,
     "page": "33",
     "role": "textbook",
+    "chapter": "Chapter 1: Anatomy and Morphology of Teeth and Their Root Canal Systems"
+   },
+   {
+    "book": "Ingle’s Endodontics",
+    "edition": "7",
+    "pdfPage": 57,
+    "role": "textbook",
+    "page": "32",
     "chapter": "Chapter 1: Anatomy and Morphology of Teeth and Their Root Canal Systems"
    }
   ]
@@ -11072,6 +15140,33 @@
     "section": "2026;17(2)，書頁 36–37、41–42，緒論與 Oehlers 分型",
     "support": "直接反駁 C 的「此根管與主根管相通」一般化：第三型是連至側方或根尖牙周膜，通常無主牙髓交通。本文文獻盛行範圍約 0.3%–10%，與 B 大體同量級，未提供 0.25% 的下限。",
     "url": "https://www.aeroc.org.tw/publications/magazine/2026081702/4.3D%E6%95%B8%E4%BD%8D%E5%BD%B1%E5%83%8F%E5%BB%BA%E6%A8%A1%E5%8D%94%E5%8A%A9%E5%8F%B3%E5%81%B4%E4%B8%8B%E9%A1%8E%E7%AC%AC%E4%B8%80%E5%B0%8F%E8%87%BC%E9%BD%92%E7%AC%AC%E4%B8%89%E5%9E%8B%E7%89%99%E4%B8%AD%E7%89%99%E6%A0%B9%E7%AE%A1%E6%B2%BB%E7%99%82-%E7%97%85%E4%BE%8B%E5%A0%B1%E5%91%8A.pdf",
+    "role": "society",
+    "supplemental": true
+   },
+   {
+    "title": "Elements of morphology: Standard terminology for the teeth and classifying genetic dental disorders",
+    "book": "American Journal of Medical Genetics Part A",
+    "year": 2019,
+    "volume": "179A",
+    "issue": "10",
+    "page": "1965",
+    "section": "§4.24.2: Dens in dente",
+    "doi": "10.1002/ajmg.a.61316",
+    "pdfPage": 53,
+    "url": "https://doi.org/10.1002/ajmg.a.61316",
+    "role": "supplement",
+    "supplemental": true
+   },
+   {
+    "book": "牙髓病科學雜誌（Journal of Endodontic Science）",
+    "title": "上顎側門齒牙中牙治療：三個病例報告",
+    "year": 2020,
+    "volume": "11",
+    "issue": "2",
+    "pdfPage": 1,
+    "section": "前言：牙中牙發生率",
+    "page": "73",
+    "url": "https://www.aeroc.org.tw/publications/magazine/2020121102/08.%E4%B8%8A%E9%A1%8E%E5%81%B4%E9%96%80%E9%BD%92%E7%89%99%E4%B8%AD%E7%89%99%E6%B2%BB%E7%99%82-%E4%B8%89%E5%80%8B%E7%97%85%E4%BE%8B%E5%A0%B1%E5%91%8A.pdf",
     "role": "society",
     "supplemental": true
    }
@@ -11176,6 +15271,22 @@
     "url": "https://www.aeroc.org.tw/publications/magazine/2013120402/Functions%20of%20the%20Odontoblasts.pdf",
     "role": "society",
     "supplemental": true
+   },
+   {
+    "book": "Cohen’s Pathways of the Pulp",
+    "edition": "12",
+    "pdfPage": 540,
+    "role": "textbook",
+    "page": "527",
+    "chapter": "13 Structure and Functions of the Dentin-Pulp Complex"
+   },
+   {
+    "book": "Ingle’s Endodontics",
+    "edition": "7",
+    "pdfPage": 911,
+    "role": "textbook",
+    "page": "886",
+    "chapter": "Chapter 27: Vital Pulp Therapy"
    }
   ],
   "textbookSupport": "Ingle 7e pp.203、207 支持流體移動刺激牙髓神經與相關發炎機轉。"
@@ -11192,6 +15303,14 @@
     "page": "67",
     "role": "textbook",
     "chapter": "Chapter 2: Structure and Function of the Pulp–Dentin Complex"
+   },
+   {
+    "book": "Ingle’s Endodontics",
+    "edition": "7",
+    "pdfPage": 180,
+    "role": "textbook",
+    "page": "155",
+    "chapter": "Chapter 5: Pulpal Pathosis"
    }
   ]
  },
@@ -11248,6 +15367,22 @@
     "page": "176",
     "role": "textbook",
     "chapter": "Chapter 7 Bone-Resorbing Osteoclasts"
+   },
+   {
+    "book": "Ingle’s Endodontics",
+    "edition": "7",
+    "pdfPage": 447,
+    "role": "textbook",
+    "page": "422",
+    "chapter": "Chapter 15: Pathologic Tooth Resorption"
+   },
+   {
+    "book": "Textbook and Color Atlas of Traumatic Injuries to the Teeth",
+    "edition": "5",
+    "pdfPage": 196,
+    "role": "textbook",
+    "page": "178",
+    "chapter": "Chapter 7 Bone-Resorbing Osteoclasts"
    }
   ]
  },
@@ -11271,6 +15406,30 @@
     "page": "405",
     "role": "textbook",
     "chapter": "19 - Nonsurgical Retreatment"
+   },
+   {
+    "book": "Cohen’s Pathways of the Pulp",
+    "edition": "12",
+    "pdfPage": 618,
+    "role": "textbook",
+    "page": "605",
+    "chapter": "15 Microbiology of Endodontic Infections"
+   },
+   {
+    "book": "Endodontics: Principles and Practice",
+    "edition": "6",
+    "pdfPage": 423,
+    "role": "textbook",
+    "page": "407",
+    "chapter": "19 - Nonsurgical Retreatment"
+   },
+   {
+    "book": "Ingle’s Endodontics",
+    "edition": "7",
+    "pdfPage": 1100,
+    "role": "textbook",
+    "page": "1075",
+    "chapter": "Chapter 34: Achieving Long-Term Success with Endodontic Therapy"
    }
   ]
  },
@@ -11287,6 +15446,32 @@
     "pdfPage": 616,
     "page": "603",
     "role": "textbook"
+   },
+   {
+    "book": "International Endodontic Journal",
+    "title": "A critical analysis of research methods and experimental models to study intracanal medicaments",
+    "doi": "10.1111/iej.13694",
+    "year": "2022",
+    "pdfPage": 6,
+    "section": "The biofilm growth medium: Coronal nutrient sources",
+    "page": "335",
+    "url": "https://doi.org/10.1111/iej.13694",
+    "pmid": "35100452",
+    "role": "review"
+   },
+   {
+    "title": "Microbial status of apical root canal system of human mandibular first molars with primary apical periodontitis after “one-visit” endodontic treatment",
+    "book": "Oral Surgery, Oral Medicine, Oral Pathology, Oral Radiology, and Endodontics",
+    "year": 2005,
+    "volume": "99",
+    "issue": "2",
+    "page": "231",
+    "section": "Abstract: Results",
+    "doi": "10.1016/j.tripleo.2004.10.005",
+    "pdfPage": 1,
+    "url": "https://doi.org/10.1016/j.tripleo.2004.10.005",
+    "role": "supplement",
+    "supplemental": true
    }
   ]
  },
@@ -11606,6 +15791,19 @@
     "page": "279",
     "role": "textbook",
     "chapter": "8 Cleaning and Shaping of the Root Canal System"
+   },
+   {
+    "title": "Efficacy of Er:YAG laser irradiation in removing debris and smear layer on root canal walls",
+    "book": "Journal of Endodontics",
+    "year": 1998,
+    "volume": "24",
+    "issue": "8",
+    "page": "548–551",
+    "section": "Abstract: SEM results",
+    "doi": "10.1016/S0099-2399(98)80075-7",
+    "url": "https://doi.org/10.1016/S0099-2399(98)80075-7",
+    "role": "supplement",
+    "supplemental": true
    }
   ]
  },
@@ -11773,6 +15971,14 @@
     "doi": "10.1111/j.1365-2591.2011.01873.x",
     "role": "supplement",
     "supplemental": true
+   },
+   {
+    "book": "Ingle’s Endodontics",
+    "edition": "7",
+    "pdfPage": 1071,
+    "role": "textbook",
+    "page": "1046",
+    "chapter": "Chapter 33: Outcomes of Endodontic Therapy"
    }
   ],
   "textbookSupport": "Cohen’s Pathways 12e 評估章與 Ingle 7e pp.1026、1035 等整理根尖癒合及牙齒存活的不同證據，不能把細胞實驗外推成根尖手術預後，亦不能將世代研究的追加沖洗當成固定因果流程。"
@@ -11890,6 +16096,14 @@
     "page": "1032",
     "role": "textbook",
     "chapter": "Chapter 33: Outcomes of Endodontic Therapy"
+   },
+   {
+    "book": "Ingle’s Endodontics",
+    "edition": "7",
+    "pdfPage": 1060,
+    "role": "textbook",
+    "page": "1035",
+    "chapter": "Chapter 33: Outcomes of Endodontic Therapy"
    }
   ]
  },
@@ -11913,6 +16127,33 @@
     "page": "681",
     "role": "textbook",
     "chapter": "17 Evaluation of Outcomes"
+   },
+   {
+    "title": "A prospective study of the factors affecting outcomes of nonsurgical root canal treatment: part 1: periapical health",
+    "book": "International Endodontic Journal",
+    "year": 2011,
+    "volume": "44",
+    "issue": "7",
+    "page": "600",
+    "section": "Table 12: Multiple logistic regression model",
+    "doi": "10.1111/j.1365-2591.2011.01872.x",
+    "pdfPage": 18,
+    "url": "https://doi.org/10.1111/j.1365-2591.2011.01872.x",
+    "role": "supplement",
+    "supplemental": true
+   },
+   {
+    "title": "Outcome of primary root canal treatment: systematic review of the literature – Part 2. Influence of clinical factors",
+    "book": "International Endodontic Journal",
+    "year": 2008,
+    "volume": "41",
+    "issue": "1",
+    "page": "6–31",
+    "section": "Results and discussion: clinical factors",
+    "doi": "10.1111/j.1365-2591.2007.01323.x",
+    "url": "https://doi.org/10.1111/j.1365-2591.2007.01323.x",
+    "role": "supplement",
+    "supplemental": true
    }
   ]
  },
@@ -11966,6 +16207,20 @@
     "page": "207–220",
     "role": "named",
     "supplemental": true
+   },
+   {
+    "title": "Prognosis of luxated permanent teeth – the development of pulp necrosis",
+    "book": "Endodontics & Dental Traumatology",
+    "year": 1985,
+    "volume": "1",
+    "issue": "6",
+    "page": "216",
+    "section": "Figure 3B: Pulp survival with completed root formation",
+    "doi": "10.1111/j.1600-9657.1985.tb00583.x",
+    "pdfPage": 10,
+    "url": "https://doi.org/10.1111/j.1600-9657.1985.tb00583.x",
+    "role": "supplement",
+    "supplemental": true
    }
   ],
   "textbookSupport": "Andreasen 第五版外傷章多個表分列外傷類型及根尖閉合程度；PDF p.481 的閉合根尖挫出為 55%，PDF p.482 的閉合根尖側向脫位為 77%，逆於 B。"
@@ -12001,6 +16256,14 @@
     "pdfPage": 1235,
     "page": "1210",
     "role": "textbook"
+   },
+   {
+    "book": "Ingle’s Endodontics",
+    "edition": "7",
+    "pdfPage": 1228,
+    "role": "textbook",
+    "page": "1203",
+    "chapter": "Chapter 40: Tooth Discoloration and Bleaching of Non-Vital Teeth"
    }
   ]
  },
@@ -12077,6 +16340,14 @@
     "page": "248",
     "section": "Pulp Testing and Interpretation",
     "role": "textbook"
+   },
+   {
+    "book": "Endodontics: Principles and Practice",
+    "edition": "6",
+    "pdfPage": 209,
+    "role": "textbook",
+    "page": "198",
+    "chapter": "11 - Management of Traumatic Dental Injuries"
    }
   ]
  },
@@ -12125,6 +16396,14 @@
     "page": "144",
     "role": "textbook",
     "chapter": "Chapter 5: Pulpal Pathosis"
+   },
+   {
+    "book": "Ingle’s Endodontics",
+    "edition": "7",
+    "pdfPage": 104,
+    "role": "textbook",
+    "page": "79",
+    "chapter": "Chapter 2: Structure and Function of the Pulp–Dentin Complex"
    }
   ]
  },
@@ -12178,6 +16457,14 @@
     "url": "https://www.aeroc.org.tw/publications/magazine/2026021701/1.%E6%A0%B9%E7%AE%A1%E6%B2%BB%E7%99%82%E8%88%87%E7%9F%AF%E6%AD%A3%E6%B2%BB%E7%99%82%E9%96%93%E7%9A%84%E7%9B%B8%E4%BA%92%E9%97%9C%E4%BF%82-%E6%96%87%E7%8D%BB%E5%9B%9E%E9%A1%A7.pdf",
     "role": "society",
     "supplemental": true
+   },
+   {
+    "book": "Ingle’s Endodontics",
+    "edition": "7",
+    "pdfPage": 179,
+    "role": "textbook",
+    "page": "154",
+    "chapter": "Chapter 5: Pulpal Pathosis"
    }
   ],
   "textbookSupport": "Cohen 12e 書頁 174、569 分別提供韌帶注射及無冷卻備牙；Ingle 7e 書頁 1185 書述矯正與血流。"
@@ -12335,6 +16622,22 @@
     "page": "29",
     "section": "Pulp Necrosis and Relief by Cold",
     "role": "textbook"
+   },
+   {
+    "book": "Ingle’s Endodontics",
+    "edition": "7",
+    "pdfPage": 271,
+    "role": "textbook",
+    "page": "246",
+    "chapter": "Chapter 8: Examination and Diagnosis of Pulp, Root Canal, and Periapical/Periradicular Conditions"
+   },
+   {
+    "book": "Cohen’s Pathways of the Pulp",
+    "edition": "12",
+    "pdfPage": 30,
+    "role": "textbook",
+    "page": "17",
+    "chapter": "1 Diagnosis"
    }
   ]
  },
@@ -12381,6 +16684,14 @@
     "page": "95",
     "role": "textbook",
     "chapter": "Chapter 2 Response of Oral Tissues to Trauma"
+   },
+   {
+    "book": "Textbook and Color Atlas of Traumatic Injuries to the Teeth",
+    "edition": "5",
+    "pdfPage": 112,
+    "role": "textbook",
+    "page": "94",
+    "chapter": "Chapter 2 Response of Oral Tissues to Trauma"
    }
   ]
  },
@@ -12409,6 +16720,15 @@
     "page": "11",
     "support": "本頁明列牙上皮的 FGF-2、FGF-4 可誘導下方間葉表現 Msx1，並列出 BMP-2、BMP-4 的相關作用。",
     "url": "https://api.pageplace.de/preview/DT0400.9780867158717_A38511801/preview-9780867158717_A38511801.pdf#page=22",
+    "role": "textbook"
+   },
+   {
+    "book": "Cohen’s Pathways of the Pulp",
+    "edition": "12",
+    "pdfPage": 495,
+    "page": "482",
+    "chapter": "12 Regenerative Endodontics",
+    "section": "Growth factors and transcription factors in odontogenesis",
     "role": "textbook"
    }
   ]
@@ -12440,6 +16760,30 @@
     "pdfPage": 91,
     "page": "73",
     "role": "textbook",
+    "chapter": "Chapter 2 Response of Oral Tissues to Trauma"
+   },
+   {
+    "book": "Cohen’s Pathways of the Pulp",
+    "edition": "12",
+    "pdfPage": 559,
+    "role": "textbook",
+    "page": "546",
+    "chapter": "13 Structure and Functions of the Dentin-Pulp Complex"
+   },
+   {
+    "book": "Cohen’s Pathways of the Pulp",
+    "edition": "12",
+    "pdfPage": 656,
+    "role": "textbook",
+    "page": "643",
+    "chapter": "16 Pathobiology of Apical Periodontitis"
+   },
+   {
+    "book": "Textbook and Color Atlas of Traumatic Injuries to the Teeth",
+    "edition": "5",
+    "pdfPage": 90,
+    "role": "textbook",
+    "page": "72",
     "chapter": "Chapter 2 Response of Oral Tissues to Trauma"
    }
   ]
@@ -12482,6 +16826,14 @@
     "doi": "10.1016/j.joen.2008.08.006",
     "role": "supplement",
     "supplemental": true
+   },
+   {
+    "book": "Endodontics: Principles and Practice",
+    "edition": "6",
+    "pdfPage": 250,
+    "role": "textbook",
+    "page": "239",
+    "chapter": "12 - Root Canal Anatomy"
    }
   ],
   "textbookSupport": "Principles 6e p.240、Ingle 7e p.873 同樣把 Melton 第二類描述為分號狀，並說明 C 形下顎第一小臼齒的根面溝多偏舌側。"
@@ -12506,6 +16858,14 @@
     "page": "946",
     "role": "textbook",
     "chapter": "25 Endo-Perio"
+   },
+   {
+    "book": "Ingle’s Endodontics",
+    "edition": "7",
+    "pdfPage": 63,
+    "role": "textbook",
+    "page": "38",
+    "chapter": "Chapter 1: Anatomy and Morphology of Teeth and Their Root Canal Systems"
    }
   ]
  },
@@ -12557,7 +16917,7 @@
     "book": "Journal of Periodontology",
     "year": "1978",
     "section": "Furcation prevalence",
-    "support": "下顎 molar 約 27.4%、上顎約 28.4% 有根叉副管，提供 D 所問的量級。",
+    "support": "102 顆恆 molar 中，28.4% 有可通的根叉副管。分顎為下顎 29.4%、上顎 27.4%，解讀 D 時須區分分母。",
     "url": "https://doi.org/10.1902/jop.1978.49.1.21",
     "doi": "10.1902/jop.1978.49.1.21",
     "volume": "49",
@@ -12751,6 +17111,33 @@
     "pdfPage": 527,
     "page": "514",
     "role": "textbook"
+   },
+   {
+    "title": "Intercellular Junctions Between Human Odontoblasts: A Freeze-Fracture Study after Demineralization",
+    "book": "Acta Anatomica",
+    "year": 1985,
+    "volume": "122",
+    "issue": "3",
+    "page": "138–144",
+    "section": "Abstract: Human odontoblast cell bodies",
+    "doi": "10.1159/000145995",
+    "url": "https://doi.org/10.1159/000145995",
+    "role": "supplement",
+    "supplemental": true
+   },
+   {
+    "title": "Immunomodulation Stimulates the Innervation of Engineered Tooth Organ",
+    "book": "PLOS ONE",
+    "year": 2014,
+    "volume": "9",
+    "issue": "1",
+    "page": "8",
+    "section": "Figure 6B–C: Odontoblast junctions by transmission electron microscopy",
+    "doi": "10.1371/journal.pone.0086011",
+    "pdfPage": 8,
+    "url": "https://doi.org/10.1371/journal.pone.0086011",
+    "role": "supplement",
+    "supplemental": true
    }
   ]
  },
@@ -12789,6 +17176,14 @@
     "page": "4",
     "role": "textbook",
     "chapter": "1 - Pathogenesis of Pulp and Periapical Diseases"
+   },
+   {
+    "book": "Endodontics: Principles and Practice",
+    "edition": "6",
+    "pdfPage": 478,
+    "role": "textbook",
+    "page": "460",
+    "chapter": "22 - Endodontic Treatment Outcomes"
    }
   ]
  },
@@ -12891,6 +17286,35 @@
     "url": "https://www.aeroc.org.tw/publications/magazine/2019121002/04.%E7%89%99%E6%A0%B9%E5%B0%96%E5%91%A8%E5%9C%8D%E6%94%BE%E7%B7%9A%E8%8F%8C%E7%97%85-%E4%BA%8C%E5%80%8B%E7%97%85%E4%BE%8B%E5%A0%B1%E5%91%8A.pdf",
     "role": "society",
     "supplemental": true
+   },
+   {
+    "book": "Endodontics: Principles and Practice",
+    "edition": "6",
+    "pdfPage": 11,
+    "role": "textbook",
+    "page": "5",
+    "chapter": "1 - Pathogenesis of Pulp and Periapical Diseases"
+   },
+   {
+    "book": "牙髓病科學雜誌（Journal of Endodontic Science）",
+    "title": "抗生素混合液治療根尖外感染",
+    "year": 2010,
+    "volume": "1",
+    "issue": "1",
+    "pdfPage": 2,
+    "section": "單篇 PDF 第 2 頁",
+    "page": "72",
+    "url": "https://www.aeroc.org.tw/publications/magazine/2010080101/Treating%20an%20Extraradicular%20Infection%20with%20Combined%20Antibiotic%20Irrigant%20-%20A%20Case%20Report.pdf",
+    "role": "society",
+    "supplemental": true
+   },
+   {
+    "book": "Ingle’s Endodontics",
+    "edition": "7",
+    "pdfPage": 991,
+    "role": "textbook",
+    "page": "966",
+    "chapter": "Chapter 30: Treatment of Endodontic Abscesses/Cellulitis, Cysts, and Flare-ups"
    }
   ],
   "textbookSupport": "Principles and Practice 6e p.16 與 Cohen 12e pp.608–609 支持頑固根尖外感染有時需外科移除。"
@@ -13067,6 +17491,14 @@
     "page": "39",
     "role": "textbook",
     "chapter": "2 Radiographic Interpretation"
+   },
+   {
+    "book": "Cohen’s Pathways of the Pulp",
+    "edition": "12",
+    "pdfPage": 38,
+    "role": "textbook",
+    "page": "25",
+    "chapter": "1 Diagnosis"
    }
   ]
  },
@@ -13181,6 +17613,14 @@
     "url": "https://www.aeroc.org.tw/publications/magazine/2024021501/2.%E5%88%86%E6%9E%90%E4%B8%8B%E9%A1%8E%E7%AC%AC%E4%BA%8C%E5%A4%A7%E8%87%BC%E9%BD%92C%E5%BD%A2%E6%A0%B9%E7%AE%A1%E5%86%8D%E6%B2%BB%E7%99%82%E7%9A%84%E5%8E%9F%E5%9B%A0.pdf",
     "role": "society",
     "supplemental": true
+   },
+   {
+    "book": "Cohen’s Pathways of the Pulp",
+    "edition": "12",
+    "pdfPage": 278,
+    "role": "textbook",
+    "page": "265",
+    "chapter": "8 Cleaning and Shaping of the Root Canal System"
    }
   ],
   "textbookSupport": "Cohen 12e 將 ledge、transportation 及 apical zip 放在根管修形；第 20 章另述充填材料擠出。"
@@ -13213,6 +17653,14 @@
     "page": "400",
     "role": "textbook",
     "chapter": "18 - Procedural Accidents"
+   },
+   {
+    "book": "Endodontics: Principles and Practice",
+    "edition": "6",
+    "pdfPage": 317,
+    "role": "textbook",
+    "page": "305",
+    "chapter": "14 - Cleaning and Shaping"
    }
   ]
  },
@@ -13244,6 +17692,14 @@
     "page": "284",
     "role": "textbook",
     "chapter": "13 - Isolation, Endodontic Access, and Length Determination"
+   },
+   {
+    "book": "Cohen’s Pathways of the Pulp",
+    "edition": "12",
+    "pdfPage": 276,
+    "role": "textbook",
+    "page": "263",
+    "chapter": "8 Cleaning and Shaping of the Root Canal System"
    }
   ]
  },
@@ -13337,6 +17793,14 @@
     "url": "https://www.aeroc.org.tw/publications/magazine/2025081602/2.%E5%A4%A7%E8%87%BC%E9%BD%92%E6%A0%B9%E5%B0%96%E6%89%8B%E8%A1%93%E4%B9%8B%E9%A0%90%E5%BE%8C%E5%9B%A0%E5%AD%90-%E5%9B%9E%E6%BA%AF%E6%80%A7%E7%A0%94%E7%A9%B6.pdf",
     "role": "supplement",
     "supplemental": true
+   },
+   {
+    "book": "Endodontics: Principles and Practice",
+    "edition": "6",
+    "pdfPage": 468,
+    "role": "textbook",
+    "page": "450",
+    "chapter": "21 - Adjunctive Procedures"
    }
   ],
   "textbookSupport": "Cohen 12e 書頁 454、459：常規根尖骨開窗且其餘頰側骨完整的病例，加入可吸收膜沒有已確認的普遍效益；置膜技術按缺損選擇。"
@@ -13415,6 +17879,27 @@
     "page": "1040",
     "role": "textbook",
     "chapter": "Chapter 33: Outcomes of Endodontic Therapy"
+   },
+   {
+    "book": "Ingle’s Endodontics",
+    "edition": "7",
+    "pdfPage": 1064,
+    "role": "textbook",
+    "page": "1039",
+    "chapter": "Chapter 33: Outcomes of Endodontic Therapy"
+   },
+   {
+    "title": "Single versus multiple visits for endodontic treatment of permanent teeth",
+    "book": "Cochrane Database of Systematic Reviews",
+    "year": 2022,
+    "volume": "2022",
+    "issue": "12",
+    "page": "CD005296",
+    "section": "Main results: Radiological failure",
+    "doi": "10.1002/14651858.CD005296.pub4",
+    "url": "https://doi.org/10.1002/14651858.CD005296.pub4",
+    "role": "supplement",
+    "supplemental": true
    }
   ]
  },
@@ -13430,6 +17915,42 @@
     "page": "1041",
     "role": "textbook",
     "chapter": "Chapter 33: Outcomes of Endodontic Therapy"
+   },
+   {
+    "book": "Ingle’s Endodontics",
+    "edition": "7",
+    "pdfPage": 1164,
+    "role": "textbook",
+    "page": "1139",
+    "chapter": "Chapter 37: Endodontic Therapy in the Elderly Patient"
+   },
+   {
+    "title": "A prospective study of the factors affecting outcomes of nonsurgical root canal treatment: part 1: periapical health",
+    "book": "International Endodontic Journal",
+    "year": 2011,
+    "volume": "44",
+    "issue": "7",
+    "page": "601",
+    "section": "Table 13: Final multiple logistic regression model",
+    "doi": "10.1111/j.1365-2591.2011.01872.x",
+    "pdfPage": 19,
+    "url": "https://doi.org/10.1111/j.1365-2591.2011.01872.x",
+    "role": "supplement",
+    "supplemental": true
+   },
+   {
+    "title": "A prospective study of the factors affecting outcomes of nonsurgical root canal treatment: part 1: periapical health",
+    "book": "International Endodontic Journal",
+    "year": 2011,
+    "volume": "44",
+    "issue": "7",
+    "page": "593",
+    "section": "Table 4: Unadjusted effects of patient characteristics, tooth and root type",
+    "doi": "10.1111/j.1365-2591.2011.01872.x",
+    "pdfPage": 11,
+    "url": "https://doi.org/10.1111/j.1365-2591.2011.01872.x",
+    "role": "supplement",
+    "supplemental": true
    }
   ]
  },
@@ -13524,6 +18045,22 @@
     "pdfPage": 416,
     "page": "401",
     "role": "textbook",
+    "chapter": "18 - Procedural Accidents"
+   },
+   {
+    "book": "Endodontics: Principles and Practice",
+    "edition": "6",
+    "pdfPage": 401,
+    "role": "textbook",
+    "page": "386",
+    "chapter": "18 - Procedural Accidents"
+   },
+   {
+    "book": "Endodontics: Principles and Practice",
+    "edition": "6",
+    "pdfPage": 409,
+    "role": "textbook",
+    "page": "394",
     "chapter": "18 - Procedural Accidents"
    }
   ]
@@ -13640,6 +18177,20 @@
     "url": "https://www.aeroc.org.tw/publications/magazine/2024081502/4.%E5%86%8D%E7%94%9F%E7%89%99%E9%AB%93%E6%B2%BB%E7%99%82%E6%87%89%E7%94%A8%E6%96%BC%E6%9C%AA%E6%88%90%E7%86%9F%E7%89%99%E6%A0%B9%E4%B9%8B%E5%A4%96%E5%82%B7%E6%81%86%E7%89%99-%E7%97%85%E4%BE%8B%E5%A0%B1%E5%91%8A.pdf",
     "role": "supplement",
     "supplemental": true
+   },
+   {
+    "title": "Mahidol study 1: Comparison of radiographic and survival outcomes of immature teeth treated with either regenerative endodontic or apexification methods: A retrospective study",
+    "book": "Journal of Endodontics",
+    "year": 2012,
+    "volume": "38",
+    "issue": "10",
+    "page": "1335",
+    "section": "Tables 2–3: Survival and success",
+    "doi": "10.1016/j.joen.2012.06.028",
+    "pdfPage": 6,
+    "url": "https://doi.org/10.1016/j.joen.2012.06.028",
+    "role": "supplement",
+    "supplemental": true
    }
   ],
   "textbookSupport": "Ingle 7e 書頁 928，Principles 6e 書頁 214：REP 可促進牙根成熟，治療選擇依齒質與狀況，不以氫氧化鈣根尖成形術一律較成功為原則。"
@@ -13657,6 +18208,14 @@
     "page": "633",
     "section": "Epithelial Cell Rests of Malassez",
     "role": "textbook"
+   },
+   {
+    "book": "Ingle’s Endodontics",
+    "edition": "7",
+    "pdfPage": 149,
+    "role": "textbook",
+    "page": "124",
+    "chapter": "Chapter 4: Inflammation and Immunological Responses"
    }
   ]
  },
@@ -13697,6 +18256,22 @@
     "page": "628",
     "role": "textbook",
     "chapter": "16 Pathobiology of Apical Periodontitis"
+   },
+   {
+    "book": "Cohen’s Pathways of the Pulp",
+    "edition": "12",
+    "pdfPage": 637,
+    "role": "textbook",
+    "page": "624",
+    "chapter": "16 Pathobiology of Apical Periodontitis"
+   },
+   {
+    "book": "Ingle’s Endodontics",
+    "edition": "7",
+    "pdfPage": 141,
+    "role": "textbook",
+    "page": "116",
+    "chapter": "Chapter 4: Inflammation and Immunological Responses"
    }
   ]
  },
@@ -13866,6 +18441,14 @@
     "page": "14",
     "section": "Symptomatic Apical Periodontitis",
     "role": "textbook"
+   },
+   {
+    "book": "Cohen’s Pathways of the Pulp",
+    "edition": "12",
+    "pdfPage": 97,
+    "role": "textbook",
+    "page": "84",
+    "chapter": "3 Lesions That Mimic Endodontic Pathosis"
    }
   ]
  },
@@ -13980,9 +18563,9 @@
   ]
  },
  "115-50": {
-  "status": "verified",
+  "status": "partial",
   "formalStatus": "verified",
-  "explanation": "正確選項為 B、C、D。乾燥超過 60 分鐘且根尖未閉合的脫位牙，若決定再植，可先在口外完成根管治療，較容易封閉寬大的根尖。乾燥少於 60 分鐘的根尖已閉合牙不會再血管化，應於 1–2 週內開始根管治療；根尖未閉合牙則可能再血管化，應每 3–4 週追蹤，確認牙髓壞死或出現病變徵象時開始治療。",
+  "explanation": "原卷複選 B、C、D。指定教材提到 B 的植入前口外治療做法。IADT 2020 對根尖未閉合恆牙另有建議，即使口外時間超過 60 分鐘，仍再植並追蹤再血管化，確認牙髓壞死及感染後才介入。根尖已閉合者則建議再植後兩週內開始根管治療。D 的追蹤間隔也須按所採指引分辨。",
   "references": [
    {
     "book": "Cohen’s Pathways of the Pulp",
@@ -14010,6 +18593,20 @@
     "page": "214",
     "section": "Replantation Protocols",
     "role": "textbook"
+   },
+   {
+    "book": "Dental Traumatology",
+    "title": "International Association of Dental Traumatology guidelines for the management of traumatic dental injuries: 2. Avulsion of permanent teeth",
+    "year": 2020,
+    "volume": "36",
+    "issue": "4",
+    "page": "331–342",
+    "section": "§3.1、§3.2.3、§10、§11.1 · Replantation, endodontic considerations and follow-up",
+    "doi": "10.1111/edt.12573",
+    "support": "根尖未閉合的恆牙即使口外時間超過 60 分鐘，指引仍安排再植後追蹤再血管化；若確認牙髓壞死及感染則介入。根尖已閉合的再植牙應在兩週內開始根管治療。",
+    "url": "https://www.aapd.org/globalassets/media/policies_guidelines/e_iadt-avulsion.pdf",
+    "role": "society",
+    "supplemental": true
    }
   ]
  }

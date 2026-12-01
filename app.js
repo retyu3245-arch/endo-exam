@@ -9,7 +9,13 @@ const clean = () => ({ version: 1, active: "", sessions: {}, wrong: {}, favorite
 let questions = new Map();
 let years = [];
 let evidence = {};
-let evidenceStatus = "pending";
+let optionReviews = {};
+const supportingData = {
+  evidence: { status: "pending", request: null },
+  "option-reviews": { status: "pending", request: null },
+};
+let exportingNotes = false;
+const markdownLoadError = "詳解暫時無法載入。請連線後再次點選匯出 Markdown。";
 let data = clean();
 let reviewFilter = "wrong";
 let resultFilter = "all";
@@ -418,7 +424,7 @@ function referenceURL(reference) {
 function referenceEntries(id) {
   const refs = evidence[id]?.references;
   if (!Array.isArray(refs)) return [];
-  const seen = new Set();
+  const seen = new Map();
   const unique = [];
   refs.forEach((reference, index) => {
     if (!record(reference)) return;
@@ -426,9 +432,14 @@ function referenceEntries(id) {
       referenceRole(reference), reference.book, reference.title, referenceURL(reference),
       reference.support, ...referenceFragments(reference),
     ]);
-    if (seen.has(key)) return;
-    seen.add(key);
-    unique.push({ reference, index });
+    const existing = seen.get(key);
+    if (existing) {
+      existing.indexes.push(index);
+      return;
+    }
+    const entry = { reference, index, indexes: [index] };
+    seen.set(key, entry);
+    unique.push(entry);
   });
   return unique;
 }
@@ -439,6 +450,52 @@ function referenceGroups(id) {
     groups.get(referenceRole(entry.reference)).push(entry);
   }
   return [...groups].filter(([role, entries]) => entries.length || (role === "textbook" && evidence[id]?.textbookSupport));
+}
+
+function sourceAnchor(id, index) {
+  return `endo-source-${id}-${index}`;
+}
+
+function optionReviewRows(id) {
+  const sourceIndexes = new Map(referenceEntries(id).flatMap(({index, indexes}) =>
+    indexes.map(original => [original, index])));
+  return letters.map(letter => {
+    const item = optionReviews[id]?.[letter];
+    if (!record(item) || typeof item.text !== "string" || !item.text.trim()) {
+      return { letter, text: "本選項尚待核對。", status: "missing", indexes: [] };
+    }
+    const indexes = Array.isArray(item.refs)
+      ? [...new Set(item.refs.map(index => sourceIndexes.get(index)).filter(Number.isInteger))]
+      : [];
+    return { letter, text: item.text, status: item.status, indexes };
+  });
+}
+
+function supportingNotice(name, label) {
+  const status = supportingData[name].status;
+  if (status === "pending") return `<p class="source-note" role="status">正在載入${label}…</p>`;
+  if (status === "failed") return `<div class="supporting-notice">
+    <p class="source-note" role="status">${label}暫時無法載入。</p>
+    ${button("重試載入" + label, "retry-support", "text small", `data-name="${name}"`)}
+  </div>`;
+  return "";
+}
+
+function optionReviewContent(id) {
+  const notice = supportingNotice("option-reviews", "逐選項詳解");
+  return `<h3 id="option-review-heading" tabindex="-1">逐選項詳解</h3>
+    ${notice || `<ul class="option-reviews" aria-labelledby="option-review-heading">
+      ${optionReviewRows(id).map(({letter, text, status, indexes}) => `<li class="option-review">
+        <strong class="option-review-letter">${letter}</strong>
+        <div class="option-review-body">
+          ${status === "limited" ? '<span class="option-review-limit">證據有限</span>' : ""}
+          <p class="option-review-copy">${escape(text)}</p>
+          ${indexes.length ? `<div class="option-review-sources">${indexes.map(index =>
+            `<button type="button" class="option-source" data-action="option-source" data-target="${sourceAnchor(id, index)}" aria-controls="${sourceAnchor(id, index)}">來源 ${index + 1}</button>`
+          ).join("")}</div>` : ""}
+        </div>
+      </li>`).join("")}
+    </ul>`}`;
 }
 
 function referenceCard(reference, questionId, index) {
@@ -454,7 +511,8 @@ function referenceCard(reference, questionId, index) {
   if (!book && !publication) return "";
   const openBook = reference.pdfPage && window.EndoBooks?.supports(reference)
     ? button("開啟我的課本", "book", "secondary small", `data-id="${questionId}" data-index="${index}"`) : "";
-  return `<li>${book ? `<strong>${escape(book)}</strong>` : ""}${fragments.length ? `<div>${escape(fragments.join(" · "))}</div>` : ""}
+  return `<li id="${sourceAnchor(questionId, index)}" tabindex="-1">
+    <span class="source-number">來源 ${index + 1}</span>${book ? `<strong>${escape(book)}</strong>` : ""}${fragments.length ? `<div>${escape(fragments.join(" · "))}</div>` : ""}
     ${publication ? `<div>${publication}</div>` : ""}
     ${reference.support ? `<p class="source-support">${escape(reference.support)}</p>` : ""}${openBook}</li>`;
 }
@@ -470,30 +528,51 @@ function questionSources(id) {
   }).join("");
 }
 
-function explanation(question, session) {
-  const entry = evidence[question.id] || {};
-  const outcome = session ? assess(question, selected(session, question.id)) : "";
-  const labels = { correct: "答對", wrong: "答錯", blank: "未作答" };
+function evidenceContent(id) {
+  const entry = evidence[id] || {};
   const status = evidenceLabels[entry.status];
   const formalStatus = formalStatusLabel(entry);
-  let source = "";
-  if (entry.explanation) source = `<p class="explanation-copy">${escape(entry.explanation)}</p>`;
-  if (!source) {
-    const messages = { pending: "正在載入詳解…", failed: "詳解暫時無法載入。", ready: "這題的詳解尚待核對。" };
-    source += `<p class="explanation-copy">${messages[evidenceStatus]}</p>`;
-  }
-  return `<section class="explanation" aria-label="官方答案與詳解">
+  const copy = entry.explanation ? `<p class="explanation-copy">${escape(entry.explanation)}</p>`
+    : supportingNotice("evidence", "詳解") || '<p class="explanation-copy">這題的詳解尚待核對。</p>';
+  return `<h3 id="evidence-heading" tabindex="-1">詳解 ${status ? `<span class="evidence-status">${formalStatus ? "綜合查證 · " : ""}${status}</span>` : ""}</h3>
+    ${formalStatus ? `<p class="source-note formal-status">指定書目查證 · ${formalStatus}</p>` : ""}
+    ${copy}`;
+}
+
+function explanation(question, session) {
+  const outcome = session ? assess(question, selected(session, question.id)) : "";
+  const labels = { correct: "答對", wrong: "答錯", blank: "未作答" };
+  return `<section class="explanation" data-question-id="${question.id}" tabindex="-1" aria-label="官方答案與詳解">
     <p class="answer-line"><strong>${question.creditAll ? offered(question) : `正解 ${escape(offered(question))}`}</strong>
       ${outcome ? `<span class="outcome ${outcome}">${labels[outcome]}</span>` : ""}
       ${!session && data.wrong[question.id]?.lastChoice ? `<span>上次誤選 ${data.wrong[question.id].lastChoice.join("、")}</span>` : ""}</p>
     ${question.sourceNote ? `<p class="source-note">${escape(question.sourceNote)}</p>` : ""}
-    <div data-live-explanation><h3>詳解 ${status ? `<span class="evidence-status">${formalStatus ? "綜合查證 · " : ""}${status}</span>` : ""}</h3>
-      ${formalStatus ? `<p class="source-note formal-status">指定書目查證 · ${formalStatus}</p>` : ""}
-      ${source}
-      ${questionSources(question.id)}
-    </div>
+    <div data-live-evidence>${evidenceContent(question.id)}</div>
+    <section class="option-review-section" data-live-option-reviews aria-labelledby="option-review-heading">${optionReviewContent(question.id)}</section>
+    <div data-live-sources>${questionSources(question.id)}</div>
     <p class="source-note">原卷第 ${question.printedPage || question.pdfPage} 頁</p>
   </section>`;
+}
+
+function refreshSupportingContent(name) {
+  const panel = main.querySelector(".explanation");
+  if (!panel) return;
+  const id = panel.dataset.questionId;
+  const update = (selector, content) => {
+    const region = panel.querySelector(selector);
+    const active = document.activeElement;
+    const previousId = region.contains(active) ? active.id : null;
+    region.innerHTML = content;
+    if (previousId !== null) {
+      const next = (previousId && document.getElementById(previousId)) || region.querySelector("h3");
+      (next || panel).focus({ preventScroll: true });
+    }
+  };
+  if (name === "evidence") {
+    update("[data-live-evidence]", evidenceContent(id));
+    update("[data-live-sources]", questionSources(id));
+  }
+  update("[data-live-option-reviews]", optionReviewContent(id));
 }
 
 function renderQuestion(question, session, inspection = false) {
@@ -734,19 +813,35 @@ function download(filename, body, type) {
   window.setTimeout(() => URL.revokeObjectURL(url), 1000);
 }
 
-async function exportNotes(ids, title) {
-  if (!ids.length) return;
-  if (evidenceStatus !== "ready") {
-    try {
-      const payload = await readJson("evidence");
-      if (!record(payload)) throw new Error();
-      evidence = payload;
-      evidenceStatus = "ready";
-    } catch {
-      storageError("詳解尚未載入。請連線後再匯出 Markdown，或到「我的」備份個人紀錄。");
-      return;
-    }
+function markdownOptionReviews(id) {
+  return [
+    "### 逐選項詳解",
+    optionReviewRows(id).map(({letter, text, status, indexes}) => {
+      const sources = indexes.map(index => `[來源 ${index + 1}](#${sourceAnchor(id, index)})`).join("、");
+      return [`- **${letter}**${status === "limited" ? "（證據有限）" : ""} ${text.replace(/\r?\n/g, "\n  ")}`, sources]
+        .filter(Boolean).join(" · ");
+    }).join("\n"),
+  ].join("\n\n");
+}
+
+async function exportNotes(ids, title, control) {
+  if (!ids.length || exportingNotes) return;
+  exportingNotes = true;
+  const label = control.textContent;
+  control.disabled = true;
+  if (Object.values(supportingData).some(resource => resource.status !== "ready")) {
+    control.textContent = "正在準備 Markdown…";
+    announce("正在載入匯出所需的詳解…");
   }
+  const available = await Promise.all(Object.keys(supportingData).map(loadSupportingData));
+  exportingNotes = false;
+  control.disabled = false;
+  control.textContent = label;
+  if (!available.every(Boolean)) {
+    storageError(markdownLoadError);
+    return;
+  }
+  if (document.querySelector("#storage-warning").textContent === markdownLoadError) storageError();
   const blocks = sortIds(ids).map(id => {
     const question = questions.get(id);
     const entry = evidence[id];
@@ -754,12 +849,13 @@ async function exportNotes(ids, title) {
     const assessment = formalStatus ? `綜合查證 · ${evidenceLabels[entry.status]}／指定書目查證 · ${formalStatus}` : evidenceLabels[entry.status];
     const citations = referenceGroups(id).map(([role, entries]) => {
       const support = role === "textbook" && evidence[id]?.textbookSupport;
-      const sources = entries.map(({ reference }) => {
+      const sources = entries.map(({ reference, index }) => {
         const url = referenceURL(reference);
         const title = reference.title && reference.title !== reference.book ? reference.title : "";
         const locator = [reference.book || (url ? "" : reference.title), ...referenceFragments(reference)].filter(Boolean).join(" · ");
         const link = url ? `[${(title || "原文").replace(/[\[\]]/g, "\\$&")}](<${url}>)` : title;
-        return [locator, link, reference.support].filter(Boolean).join(" · ");
+        const details = [locator, link, reference.support].filter(Boolean).join(" · ");
+        return `<a id="${sourceAnchor(id, index)}"></a>**來源 ${index + 1}** ${details}`;
       }).filter(Boolean);
       return [`### ${sourceLabels[role]}`, support, sources.map(source => `- ${source}`).join("\n")].filter(Boolean).join("\n\n");
     }).map(section => `\n\n${section}`).join("");
@@ -770,7 +866,7 @@ async function exportNotes(ids, title) {
     return [
       `## ${questionNumber(question)}`, question.stem, ...images, choices,
       previous && `上次誤選 ${previous.join("、")}`, `官方答案 ${offered(question)}`,
-      entry.explanation, assessment, note && `### 我的筆記\n\n${note}`, citations.trim(),
+      entry.explanation, assessment, markdownOptionReviews(id), note && `### 我的筆記\n\n${note}`, citations.trim(),
     ].filter(Boolean).join("\n\n");
   });
   download(`Endo-${title}.md`, `# Endo ${title}\n\n${blocks.join("\n\n---\n\n")}\n`, "text/markdown;charset=utf-8");
@@ -945,6 +1041,16 @@ const actions = {
     const reference = evidence[element.dataset.id]?.references?.[Number(element.dataset.index)];
     if (reference && window.EndoBooks?.supports(reference)) window.EndoBooks.open(reference);
   },
+  "option-source": element => {
+    const source = document.getElementById(element.dataset.target);
+    if (source) {
+      source.focus({ preventScroll: true });
+      source.scrollIntoView({ block: "start" });
+    }
+  },
+  "retry-support": element => {
+    if (Object.hasOwn(supportingData, element.dataset.name)) loadSupportingData(element.dataset.name);
+  },
   "retry-wrong": retryWrong,
   "result-filter": element => {
     resultFilter = element.dataset.filter;
@@ -956,11 +1062,11 @@ const actions = {
     render();
     document.querySelector(`[data-action="review-filter"][data-filter="${reviewFilter}"]`)?.focus();
   },
-  "export-notes": () => exportNotes(Object.keys(data.notes), "個人筆記"),
-  "export-wrong": () => {
+  "export-notes": element => exportNotes(Object.keys(data.notes), "個人筆記", element),
+  "export-wrong": element => {
     const resolved = reviewFilter === "resolved";
     const ids = Object.keys(data.wrong).filter(id => !!data.wrong[id].resolved === resolved);
-    return exportNotes(ids, resolved ? "已訂正錯題" : "待複習錯題");
+    return exportNotes(ids, resolved ? "已訂正錯題" : "待複習錯題", element);
   },
   "download-backup": () => {
     download(`Endo-備份-${timestamp().slice(0, 10)}.json`, JSON.stringify(data, null, 2), "application/json;charset=utf-8");
@@ -1021,9 +1127,39 @@ window.addEventListener("hashchange", () => {
 });
 
 async function readJson(name) {
-  const response = await fetch(`./data/${name}.json`, { cache: "no-cache" });
-  if (!response.ok) throw new Error(`${name}: ${response.status}`);
-  return response.json();
+  const controller = new AbortController();
+  const timeout = window.setTimeout(() => controller.abort(), 30000);
+  try {
+    const url = new URL(`./data/${name}.json`, import.meta.url);
+    url.search = new URL(import.meta.url).search;
+    const response = await fetch(url, { cache: "no-cache", signal: controller.signal });
+    if (!response.ok) throw new Error(`${name}: ${response.status}`);
+    return await response.json();
+  } finally {
+    window.clearTimeout(timeout);
+  }
+}
+
+function loadSupportingData(name) {
+  const resource = supportingData[name];
+  if (resource.status === "ready") return Promise.resolve(true);
+  if (resource.request) return resource.request;
+  resource.status = "pending";
+  resource.request = readJson(name).then(payload => {
+    if (!record(payload)) throw new Error(`${name}: invalid format`);
+    if (name === "evidence") evidence = payload;
+    else optionReviews = payload;
+    resource.status = "ready";
+    return true;
+  }).catch(() => {
+    resource.status = "failed";
+    return false;
+  }).finally(() => {
+    resource.request = null;
+    refreshSupportingContent(name);
+  });
+  refreshSupportingContent(name);
+  return resource.request;
 }
 
 async function boot() {
@@ -1064,21 +1200,7 @@ async function boot() {
     document.querySelector("#retry-loading").addEventListener("click", () => location.reload());
     return;
   }
-  try {
-    const payload = await readJson("evidence");
-    if (!record(payload)) throw new Error("詳解格式錯誤");
-    evidence = payload;
-    evidenceStatus = "ready";
-  } catch {
-    evidenceStatus = "failed";
-  }
-  const currentExplanation = main.querySelector(".explanation");
-  if (currentExplanation) {
-    const route = location.hash.slice(1);
-    const session = route.startsWith("question/") ? null : current();
-    const question = questions.get(session ? session.ids[session.index] : route.slice(9));
-    if (question) currentExplanation.outerHTML = explanation(question, session);
-  }
+  await Promise.all(Object.keys(supportingData).map(loadSupportingData));
 }
 
 boot();

@@ -8,7 +8,7 @@
     if (/seltzer|bender/.test(name) && /2002/.test(String(ref.edition || ""))) return "dentalpulp2002";
     if (/pathways/.test(name)) return "pathways";
     if (/ingle/.test(name)) return "ingle";
-    if (/principles.*practice/.test(name)) return "principles";
+    if (/principles.*practice/.test(name) && String(ref.edition || "6").match(/\d+/)?.[0] === "6") return "principles";
     if (/atlas.*traumatic|traumatic.*atlas/.test(name)) return "trauma";
     return "";
   }
