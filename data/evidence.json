@@ -1726,6 +1726,7 @@
    {
     "book": "Advanced Endodontics",
     "title": "Advanced Endodontics",
+    "edition": "1",
     "year": 2009,
     "page": "110",
     "pdfPage": 122,
@@ -2389,6 +2390,8 @@
    {
     "book": "Textbook of Endodontology",
     "title": "The Vital Pulp",
+    "edition": "2",
+    "pdfPage": 34,
     "year": 2010,
     "page": "18",
     "section": "Figure 2.14, primary and secondary antigen exposures",
@@ -2644,6 +2647,7 @@
    {
     "book": "Advanced Endodontics",
     "title": "Advanced Endodontics",
+    "edition": "1",
     "year": 2009,
     "page": "110",
     "pdfPage": 122,
@@ -4319,6 +4323,7 @@
    {
     "book": "Advanced Endodontics",
     "title": "Advanced Endodontics",
+    "edition": "1",
     "year": 2009,
     "page": "231",
     "pdfPage": 243,
@@ -4835,6 +4840,7 @@
    {
     "book": "Advanced Endodontics",
     "title": "Advanced Endodontics",
+    "edition": "1",
     "year": 2009,
     "page": "110",
     "pdfPage": 122,

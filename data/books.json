@@ -3,48 +3,77 @@
     "title": "Cohen’s Pathways of the Pulp",
     "edition": "12",
     "size": 228267319,
-    "signature": "6ec5b1c6b3d37b58660b17f39dc0ad64495c1ed27f5dbccbf6074538cb0d42a9"
+    "signature": "6ec5b1c6b3d37b58660b17f39dc0ad64495c1ed27f5dbccbf6074538cb0d42a9",
+    "pages": 992
   },
   "principles": {
     "title": "Endodontics: Principles and Practice",
     "edition": "6",
     "size": 193194758,
-    "signature": "c48d479192734972d01eba4d75dc5338466279ff1746c3f80feb9d78d81b6df9"
+    "signature": "c48d479192734972d01eba4d75dc5338466279ff1746c3f80feb9d78d81b6df9",
+    "pages": 511
   },
   "ingle": {
     "title": "Ingle’s Endodontics",
     "edition": "7",
     "size": 71743956,
-    "signature": "0c6d945511fbcb6e069441c42a3011379b0d54eb4bc1b8b7653a909b987eb7b8"
+    "signature": "0c6d945511fbcb6e069441c42a3011379b0d54eb4bc1b8b7653a909b987eb7b8",
+    "pages": 1271
   },
   "trauma": {
     "title": "Textbook and Color Atlas of Traumatic Injuries to the Teeth",
     "edition": "5",
     "size": 504725137,
-    "signature": "19d877091630f6c85c49a8f46dce550956debff92d6caf2838c458652db75cfd"
+    "signature": "19d877091630f6c85c49a8f46dce550956debff92d6caf2838c458652db75cfd",
+    "pages": 1062
   },
   "dentalpulp2002": {
     "title": "Seltzer and Bender’s Dental Pulp",
     "edition": "2002",
     "size": 297173964,
-    "signature": "c78ed35abfe9d26393985a569c7ee147f631dd1d500bbcd4a5381a729dea2182"
+    "signature": "c78ed35abfe9d26393985a569c7ee147f631dd1d500bbcd4a5381a729dea2182",
+    "pages": 504
   },
   "pathways10": {
     "title": "Cohen’s Pathways of the Pulp",
     "edition": "10",
     "size": 103662569,
-    "signature": "9aaf5ef464ac96376789fdd5cf6ac965d93ef64b430db28beb244ff8ac6660ca"
+    "signature": "9aaf5ef464ac96376789fdd5cf6ac965d93ef64b430db28beb244ff8ac6660ca",
+    "pages": 1079
   },
   "pathways11": {
     "title": "Cohen’s Pathways of the Pulp",
     "edition": "11",
     "size": 214085773,
-    "signature": "89f770208ceeaf8a905a8680d57e6ebaa345cf0d5a9bbb1b24a8bc9b02b625ef"
+    "signature": "89f770208ceeaf8a905a8680d57e6ebaa345cf0d5a9bbb1b24a8bc9b02b625ef",
+    "pages": 1143
   },
   "ingle6ch6": {
     "title": "Ingle’s Endodontics · Chapter 6",
     "edition": "6",
     "size": 13997534,
-    "signature": "0748885e0af7abe2d2891c4fd831288b898c18bc18807b245af5f2fdc404c012"
+    "signature": "0748885e0af7abe2d2891c4fd831288b898c18bc18807b245af5f2fdc404c012",
+    "pages": 70
+  },
+  "endodontology2": {
+    "title": "Textbook of Endodontology",
+    "edition": "2",
+    "size": 16672019,
+    "signature": "03ef2323e61611d10579a06b201a1d1fb67b555ca3ed66967c8937063ae65932",
+    "pages": 402
+  },
+  "rhodes2006": {
+    "title": "Advanced Endodontics: Clinical Retreatment and Surgery",
+    "edition": "1",
+    "size": 9630674,
+    "signature": "3e9cadbeca7c45235aa83ddef196e1a5d893ee1bc72c4fd2283b4749a1f73ece",
+    "pages": 218
+  },
+  "rao2009": {
+    "title": "Advanced Endodontics",
+    "edition": "1",
+    "size": 11064584,
+    "signature": "07bc69ae448a0ed7273500094554d1c884ed943f9e0f3ab99f265851f60528bb",
+    "pages": 375
   }
 }

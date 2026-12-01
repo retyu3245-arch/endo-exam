@@ -1,21 +1,24 @@
 (() => {
   "use strict";
+  const editions = new Map([
+    ["cohen's pathways of the pulp", { 10: "pathways10", 11: "pathways11", 12: "pathways" }],
+    ["ingle's endodontics", { 6: "ingle6ch6", 7: "ingle" }],
+    ["endodontics: principles and practice", { 6: "principles" }],
+    ["textbook and color atlas of traumatic injuries to the teeth", { 5: "trauma" }],
+    ["seltzer and bender's dental pulp", { 2002: "dentalpulp2002" }],
+    ["textbook of endodontology", { 2: "endodontology2" }],
+    ["advanced endodontics: clinical retreatment and surgery", { 1: "rhodes2006" }],
+    ["advanced endodontics", { 1: "rao2009" }],
+  ]);
+
   function keyFor(ref) {
-    const name = String(ref.book || "").toLowerCase();
-    if (/seltzer|bender/.test(name) && /2002/.test(String(ref.edition || ""))) return "dentalpulp2002";
-    if (/pathways/.test(name)) {
-      const edition = String(ref.edition || "12").match(/\d+/)?.[0];
-      if (edition === "12") return "pathways";
-      return ["10", "11"].includes(edition) ? "pathways" + edition : "";
-    }
-    if (/ingle/.test(name)) {
-      const edition = String(ref.edition || "7").match(/\d+/)?.[0];
-      if (edition === "7") return "ingle";
-      return edition === "6" && /^Chapter 6:/.test(ref.chapter || "") ? "ingle6ch6" : "";
-    }
-    if (/principles.*practice/.test(name) && String(ref.edition || "6").match(/\d+/)?.[0] === "6") return "principles";
-    if (/atlas.*traumatic|traumatic.*atlas/.test(name)) return "trauma";
-    return "";
+    const name = String(ref.book || "").trim().toLowerCase().replace(/[‘’]/g, "'");
+    const versions = editions.get(name);
+    const edition = String(ref.edition || "");
+    if (!versions || !Object.hasOwn(versions, edition)) return "";
+    const key = versions[edition];
+    if (key === "ingle6ch6" && !/^Chapter 6:/i.test(ref.chapter || "")) return "";
+    return key;
   }
 
   function pageLink(ref) {
@@ -75,7 +78,7 @@
     const response = await fetch("./data/books.json", { cache: "no-cache" });
     if (!response.ok) throw Error("Book catalog unavailable");
     const catalog = await response.json();
-    if (!Object.hasOwn(catalog, key) || !Number.isSafeInteger(page) || page < 1) {
+    if (!Object.hasOwn(catalog, key) || !Number.isSafeInteger(page) || page < 1 || page > catalog[key].pages) {
       status.textContent = "引用連結不完整。請回到題目重新開啟。";
       return;
     }
@@ -89,11 +92,12 @@
     ].filter(Boolean).join(" · ");
     document.title = book.title + " · PDF " + page;
 
-    if (key === "ingle" && ["localhost", "127.0.0.1"].includes(location.hostname)) {
-      const local = new URL("./local-books/ingle.pdf", location.href);
+    if (["localhost", "127.0.0.1"].includes(location.hostname)) {
+      const path = "./local-books/" + encodeURIComponent(key) + ".pdf";
+      const local = new URL(path, location.href);
       const candidates = [local];
       // Keep the original preview origin and its exam progress usable.
-      if (location.port === "8763") candidates.push(new URL("http://127.0.0.1:8764/local-books/ingle.pdf"));
+      if (location.port === "8763") candidates.push(new URL(path, "http://" + location.hostname + ":8764/"));
       for (const candidate of candidates) {
         try {
           const check = await fetch(candidate, { method: "HEAD", cache: "no-store" });
@@ -119,7 +123,8 @@
       }
     } catch { /* File picking also works with browser storage disabled. */ }
 
-    status.textContent = "選擇與引用版本相符的 PDF。檔案只在本機開啟。";
+    const fileHint = book.pages ? "（共 " + book.pages + " 頁）" : "";
+    status.textContent = "請選擇與引用相符的 PDF" + fileHint + "。檔案只在本機開啟。";
     picker.hidden = false;
     input.addEventListener("change", async () => {
       const file = input.files[0];
@@ -130,7 +135,7 @@
       status.textContent = "正在核對版本…";
       try {
         if (!await matches(file)) {
-          status.textContent = "PDF 與引用版本不同。請重新選檔，或依書頁翻閱。";
+          status.textContent = "PDF 檔案版本不同。請選擇本站引用的 PDF" + fileHint + "，或依書頁翻閱。";
           return;
         }
         const url = pdfURL(file);
