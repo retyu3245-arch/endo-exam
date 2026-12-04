@@ -553,6 +553,15 @@ function evidenceContent(id) {
       ${copy}`;
 }
 
+function feedbackUrl(question) {
+  const form = new URL("https://docs.google.com/forms/d/e/1FAIpQLSeHtCOAziXePk0G5fgNT291evq4yXTxp4BH1VHo0NRV42T9ZA/viewform");
+  const permalink = `https://retyu3245-arch.github.io/endo-exam/#question/${question.id}`;
+  form.searchParams.set("usp", "pp_url");
+  form.searchParams.set("entry.2044550060", `${question.year} 年第 ${question.number} 題｜${permalink}`);
+  form.searchParams.set("entry.611431596", "整題");
+  return form.href;
+}
+
 function explanation(question, session) {
   const outcome = session ? assess(question, selected(session, question.id)) : "";
   const labels = { correct: "答對", wrong: "答錯", blank: "未作答" };
@@ -564,7 +573,10 @@ function explanation(question, session) {
     <div data-live-evidence>${evidenceContent(question.id)}</div>
     <section class="option-review-section" data-live-option-reviews aria-labelledby="option-review-heading">${optionReviewContent(question.id)}</section>
     <div data-live-sources>${questionSources(question.id)}</div>
-    <p class="source-note">原卷第 ${question.printedPage || question.pdfPage} 頁</p>
+    <footer class="actions source-note">
+      <span>原卷第 ${question.printedPage || question.pdfPage} 頁</span>
+      <a class="button text small" href="${attr(feedbackUrl(question))}" target="_blank" rel="noopener noreferrer">回報這題</a>
+    </footer>
   </section>`;
 }
 
