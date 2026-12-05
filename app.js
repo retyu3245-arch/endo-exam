@@ -8,6 +8,8 @@ const clean = () => ({ version: 1, active: "", sessions: {}, wrong: {}, favorite
 
 let questions = new Map();
 let years = [];
+let classification = null;
+const decks = { topic: new Map(), tag: new Map() };
 let evidence = {};
 let optionReviews = {};
 const supportingData = {
@@ -98,7 +100,7 @@ function validateBackup(value) {
         !session.ids.every(id => questions.has(id)) || !record(session.choices) || !record(session.revealed) ||
         !Number.isInteger(session.index) || session.index < 0 || session.index >= session.ids.length ||
         !dateValue(session.updated) || typeof session.finished !== "boolean" ||
-        !["year", "mix", "wrong"].includes(session.kind)) invalid();
+        !["year", "mix", "wrong", "topic", "tag"].includes(session.kind)) invalid();
     const ids = [...session.ids];
     const actualYears = [...new Set(ids.map(id => questions.get(id).year))].sort((a, b) => a - b);
     let deckYears = actualYears;
@@ -113,6 +115,9 @@ function validateBackup(value) {
       deckYears = [...session.years];
     }
     if (session.kind === "wrong" && (key !== "wrong:practice" || session.mode !== "practice")) invalid();
+    if (isThemed(session) && (session.mode !== "practice" || typeof session.scope !== "string" ||
+        !session.scope.trim() || session.scope.length > 100 || /[\uD800-\uDFFF]/u.test(session.scope) ||
+        key !== `${session.kind}:${session.scope}`)) invalid();
     const choices = {};
     const revealed = {};
     for (const [id, answer] of Object.entries(session.choices)) {
@@ -125,6 +130,7 @@ function validateBackup(value) {
     }
     rebuilt.sessions[key] = {
       kind: session.kind, mode: session.mode, years: deckYears, ids, choices, revealed,
+      ...(isThemed(session) ? { scope: session.scope } : {}),
       index: session.index, updated: session.updated, finished: session.finished,
     };
   }
@@ -143,6 +149,7 @@ function loadStorage() {
 }
 
 function nameOf(session) {
+  if (isThemed(session)) return escape(decks[session.kind].get(session.scope)?.label || session.scope);
   if (session.kind === "year") return `${session.years[0]} 年度`;
   if (session.kind === "mix") return "歷屆混卷";
   return "錯題重練";
@@ -204,16 +211,20 @@ function activate(key, view) {
   resultFilter = "all";
   noteOpen = "";
   save();
-  goto(view || (session.finished ? "result" : "session"));
+  goto(sessionRoute(session, view || (session.finished ? "result" : "session")));
+}
+
+function newSession(kind, mode, ids, years, scope) {
+  return {
+    kind, mode, ids, years, ...(scope ? { scope } : {}), index: 0, updated: timestamp(),
+    choices: {}, revealed: {}, finished: false,
+  };
 }
 
 function start(kind, settings) {
   const { key, mode, deckYears, ids } = settings;
   const create = () => {
-    data.sessions[key] = {
-      kind, mode, years: deckYears, ids, index: 0, updated: timestamp(),
-      choices: {}, revealed: {}, finished: false,
-    };
+    data.sessions[key] = newSession(kind, mode, ids, deckYears, settings.scope);
     activate(key, "session");
   };
   const previous = data.sessions[key];
@@ -265,6 +276,73 @@ function resumeOrStart(key, launch) {
     ${button(existing ? (existing.finished ? "再做一次" : "重新開始") : "開始作答", launch, existing ? "secondary" : "primary")}`;
 }
 
+function isThemed(session) {
+  return session.kind === "topic" || session.kind === "tag";
+}
+
+function indexTopics(catalog) {
+  const topics = new Map(Object.entries(catalog.topics).map(([scope, label]) => [scope, { label, ids: [] }]));
+  const tags = new Map();
+  for (const id of questions.keys()) {
+    const item = catalog.questions[id];
+    topics.get(item.topic).ids.push(id);
+    for (const tag of item.tags) {
+      if (!tags.has(tag)) tags.set(tag, { label: tag, ids: [] });
+      tags.get(tag).ids.push(id);
+    }
+  }
+  decks.topic = topics;
+  decks.tag = tags;
+  classification = catalog.questions;
+}
+
+function sessionRoute(session, view) {
+  if (!isThemed(session)) return view;
+  return `${session.kind}/${encodeURIComponent(session.scope)}${view === "result" ? "/result" : ""}`;
+}
+
+function deckLink(kind, scope) {
+  const session = data.sessions[`${kind}:${scope}`];
+  return "#" + sessionRoute({ kind, scope }, session?.finished ? "result" : "session");
+}
+
+function renderTopics() {
+  const cards = [...decks.topic].map(([scope, deck]) => {
+    const session = data.sessions[`topic:${scope}`];
+    const progress = session ? (session.finished ? "已完成" : `已答 ${progressCount(session)} 題`) : "";
+    return `<a class="panel topic-card" href="${attr(deckLink("topic", scope))}">
+      <strong>${escape(deck.label)}</strong><span>${progress ? progress + " · " : ""}${deck.ids.length} 題</span>
+    </a>`;
+  }).join("");
+  return `<header class="page-title"><a class="back-link" href="#home">‹ 題庫</a><h1>依主題練習</h1></header>
+    ${classification ? `<div class="topic-grid">${cards}</div>` : topicLoadError()}`;
+}
+
+function topicLoadError() {
+  return `<section class="panel empty" role="alert"><p>主題資料暫時無法載入。</p>
+    ${button("重新載入", "reload-topics", "secondary")}</section>`;
+}
+
+function relatedPractice(id) {
+  const item = classification?.[id];
+  if (!item) return "";
+  const link = (kind, scope, label) =>
+    `<a class="study-chip ${kind}" href="${attr(deckLink(kind, scope))}">${escape(label)}</a>`;
+  return `<nav class="study-links" aria-label="依主題或標籤練習">
+    ${link("topic", item.topic, decks.topic.get(item.topic).label)}
+    ${item.tags.map(tag => link("tag", tag, tag)).join("")}
+  </nav>`;
+}
+
+function startDeck(kind, scope) {
+  const deck = decks[kind].get(scope);
+  const ids = shuffle([...deck.ids]);
+  const origin = main.querySelector(".explanation")?.dataset.questionId;
+  if (ids.length > 1 && ids[0] === origin) ids.push(ids.shift());
+  const deckYears = [...new Set(ids.map(id => questions.get(id).year))].sort((a, b) => a - b);
+  return newSession(kind, "practice", ids, deckYears, scope);
+}
+
 function renderHome() {
   const active = Object.entries(data.sessions).filter(([, session]) => !session.finished)
     .sort((a, b) => b[1].updated.localeCompare(a[1].updated))[0];
@@ -281,6 +359,7 @@ function renderHome() {
     <div><strong>${nameOf(active[1])}</strong> <span>${modeName[active[1].mode]} · 第 ${active[1].index + 1} / ${active[1].ids.length} 題</span></div>
     ${button("繼續上次作答 <span aria-hidden='true'>→</span>", "resume", "primary", `data-key="${attr(active[0])}"`)}
   </section>` : ""}
+  <a class="panel topic-entry" href="#topics"><h2>依主題練習</h2><span>${classification ? decks.topic.size + " 個主題 " : ""}<span aria-hidden="true">→</span></span></a>
   <div class="exam-grid">
     <section class="panel exam-card">
       <div class="card-title"><h2>歷屆試卷</h2><span>50 題</span></div>
@@ -571,6 +650,7 @@ function explanation(question, session) {
       ${!session && data.wrong[question.id]?.lastChoice ? `<span>上次誤選 ${data.wrong[question.id].lastChoice.join("、")}</span>` : ""}</p>
     ${question.sourceNote ? `<p class="source-note">${escape(question.sourceNote)}</p>` : ""}
     <div data-live-evidence>${evidenceContent(question.id)}</div>
+    ${relatedPractice(question.id)}
     <section class="option-review-section" data-live-option-reviews aria-labelledby="option-review-heading">${optionReviewContent(question.id)}</section>
     <div data-live-sources>${questionSources(question.id)}</div>
     <footer class="actions source-note">
@@ -656,10 +736,10 @@ function renderSession(session) {
   const question = questions.get(session.ids[session.index]);
   const count = session.ids.length;
   const primaryAction = session.finished
-    ? '<a class="button primary" href="#result">回到成績</a>'
+    ? `<a class="button primary" href="#${attr(sessionRoute(session, "result"))}">回到成績</a>`
     : button("交卷", "finish", "secondary");
   return `<div class="session-bar">
-    <div class="session-name"><a href="#home" aria-label="回到題庫">‹</a><span>${nameOf(session)}</span><span class="session-mode">${session.finished ? "逐題檢討" : modeName[session.mode]}</span></div>
+    <div class="session-name"><a href="${isThemed(session) ? "#topics" : "#home"}" aria-label="${isThemed(session) ? "回到依主題練習" : "回到題庫"}">‹</a><span>${nameOf(session)}</span><span class="session-mode">${session.finished ? "逐題檢討" : modeName[session.mode]}</span></div>
     ${primaryAction}
   </div>
   <div class="session-layout">
@@ -669,7 +749,7 @@ function renderSession(session) {
         ${button("‹ 上一題", "jump", "secondary", `data-index="${session.index - 1}" ${session.index === 0 ? "disabled" : ""}`)}
         <span><strong>${session.index + 1}</strong> / ${count}</span>
         ${session.index + 1 < count ? button("下一題 ›", "jump", "primary", `data-index="${session.index + 1}"`)
-          : session.finished ? '<a class="button primary" href="#result">成績總覽</a>'
+          : session.finished ? `<a class="button primary" href="#${attr(sessionRoute(session, "result"))}">成績總覽</a>`
             : button("交卷", "finish", "primary")}
       </nav>
     </div>
@@ -684,13 +764,14 @@ function renderResult(session) {
     .filter(row => resultFilter === "all" || resultFilter === row.outcome);
   const statusLabel = { correct: "答對", wrong: "答錯", blank: "未作答" };
   return `<section class="page-title">
-    <a class="back-link" href="#home">‹ 題庫</a>
+    ${isThemed(session) ? '<a class="back-link" href="#topics">‹ 依主題練習</a>' : '<a class="back-link" href="#home">‹ 題庫</a>'}
     <h1>${nameOf(session)}成績</h1>
   </section>
   <section class="panel score-card">
     <div class="score"><span>得分</span><strong>${summary.correct}<small> / ${session.ids.length}</small></strong></div>
     <dl><div><dt>答錯</dt><dd>${summary.wrong}</dd></div><div><dt>未作答</dt><dd>${summary.blank}</dd></div></dl>
     ${button("逐題檢討", "result-jump", "primary", 'data-index="0"')}
+    ${isThemed(session) && decks[session.kind].has(session.scope) ? button("再練一次", "restart-deck") : ""}
   </section>
   <section class="result-list">
     <div class="list-header"><h2>作答結果</h2>
@@ -836,17 +917,44 @@ function renderAbout() {
     </section>`;
 }
 
+function resolveStudyRoute(path) {
+  const [kind, encoded, suffix, extra] = path.split("/");
+  let scope;
+  try { scope = decodeURIComponent(encoded || ""); } catch { return "missing-deck"; }
+  if (!scope || extra !== undefined || (suffix !== undefined && suffix !== "result")) return "missing-deck";
+  if (!classification) return "topics";
+  const key = `${kind}:${scope}`;
+  if (!data.sessions[key]) {
+    if (!decks[kind].has(scope)) return "missing-deck";
+    data.sessions[key] = startDeck(kind, scope);
+  }
+  if (data.active !== key) {
+    data.active = key;
+    current().updated = timestamp();
+    resultFilter = "all";
+    save();
+  }
+  return suffix === "result" && current().finished ? "result" : "session";
+}
+
 function render(focus = false) {
-  const route = location.hash.slice(1) || "home";
+  const path = location.hash.slice(1) || "home";
+  const themed = /^(topic|tag)\//.test(path);
+  const route = themed ? resolveStudyRoute(path) : path;
   const session = current();
+  if (!themed && session && ["session", "result"].includes(route) && history.state?.sessionKey !== data.active) {
+    history.replaceState({ sessionKey: data.active }, "");
+  }
   const nav = route.startsWith("question/") ? (["wrong", "resolved"].includes(reviewFilter) ? "review" : "mine")
-    : ({ session: "home", result: "home" }[route] || route);
+    : ({ session: "home", result: "home", topics: "home", "missing-deck": "home" }[route] || route);
   for (const link of document.querySelectorAll("[data-nav]")) {
     if (link.dataset.nav === nav) link.setAttribute("aria-current", "page");
     else link.removeAttribute("aria-current");
   }
   const views = {
     home: renderHome, review: renderWrong, mine: renderMine, about: renderAbout, disputes: renderDisputes,
+    topics: renderTopics,
+    "missing-deck": () => '<section class="panel empty"><p>找不到這個主題或標籤。</p><a class="button secondary" href="#topics">選擇主題</a></section>',
     session: () => session ? renderSession(session) : renderHome(),
     result: () => session?.finished ? renderResult(session) : session
       ? '<section class="panel empty"><p>這份試卷仍在作答中。</p><a class="button primary" href="#session">繼續作答</a></section>'
@@ -948,7 +1056,7 @@ function submitSession(session) {
       noteOpen = "";
       resultFilter = "all";
       save();
-      goto("result");
+      goto(sessionRoute(session, "result"));
     });
 }
 
@@ -991,7 +1099,7 @@ function jump(session, index) {
   session.updated = timestamp();
   noteOpen = "";
   save();
-  goto("session");
+  goto(sessionRoute(session, "session"));
 }
 
 function retryWrong() {
@@ -1006,7 +1114,7 @@ function retryWrong() {
 
 function editChoice(input) {
   const session = current();
-  if (!session || session.finished || location.hash !== "#session") return;
+  if (!session || session.finished || !main.querySelector(".session-layout")) return;
   const question = questions.get(session.ids[session.index]);
   if (session.revealed[question.id]) return;
   const choice = [...document.querySelectorAll('input[name="answer"]:checked')].map(item => item.value);
@@ -1078,6 +1186,13 @@ restore.addEventListener("change", async () => {
 });
 
 const actions = {
+  "reload-topics": () => location.reload(),
+  "restart-deck": () => {
+    const session = current();
+    if (!session?.finished || !isThemed(session) || !decks[session.kind].has(session.scope)) return;
+    data.sessions[data.active] = startDeck(session.kind, session.scope);
+    activate(data.active, "session");
+  },
   "start-annual": () => start("year", annualSettings()),
   "start-mix": () => { const settings = mixSettings(true); if (settings.valid) start("mix", settings); },
   "toggle-years": () => { prefs.mixYears = prefs.mixYears.length === years.length ? [] : [...years]; render(); },
@@ -1184,8 +1299,17 @@ document.querySelector(".skip").addEventListener("click", event => {
   main.focus();
 });
 
+function restoreHistorySession() {
+  const previous = history.state?.sessionKey;
+  if (["#session", "#result"].includes(location.hash) && previous && Object.hasOwn(data.sessions, previous) && previous !== data.active) {
+    data.active = previous;
+    save();
+  }
+}
+
 window.addEventListener("hashchange", () => {
   noteOpen = "";
+  restoreHistorySession();
   if (location.hash === "#review" && !["wrong", "resolved"].includes(reviewFilter)) reviewFilter = "wrong";
   if (location.hash === "#mine" && !["favorites", "notes", "history"].includes(reviewFilter)) reviewFilter = "favorites";
   if (questions.size) render(true);
@@ -1229,7 +1353,7 @@ function loadSupportingData(name) {
 
 async function boot() {
   try {
-    const rows = await readJson("questions");
+    const [rows, catalog] = await Promise.all([readJson("questions"), readJson("topics").catch(() => null)]);
     if (!Array.isArray(rows) || !rows.length) throw new Error("題庫格式錯誤");
     for (const row of rows) {
       if (!record(row) || !/^\d{3}-\d{2}$/.test(row.id) || questions.has(row.id) ||
@@ -1244,9 +1368,13 @@ async function boot() {
       questions.set(row.id, row);
     }
     years = [...new Set(rows.map(row => row.year))].sort((a, b) => a - b);
+    if (catalog) {
+      try { indexTopics(catalog); } catch { classification = null; }
+    }
     prefs.year = years.at(-1);
     prefs.mixYears = [...years];
     loadStorage();
+    restoreHistorySession();
     const active = current();
     if (active?.kind === "year") {
       prefs.year = active.years[0];

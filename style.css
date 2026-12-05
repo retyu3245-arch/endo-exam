@@ -83,6 +83,17 @@ main:focus, .stem:focus, .explanation:focus { outline: none; }
 .panel { background: var(--paper); border: 1px solid var(--border); border-radius: var(--radius); min-width: 0; }
 .exam-grid { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 22px; }
 .exam-card { display: flex; flex-direction: column; gap: 20px; padding: clamp(20px, 3vw, 32px); }
+.topic-entry { display: flex; align-items: center; justify-content: space-between; gap: 12px; margin-bottom: 18px; padding: 17px clamp(17px, 3vw, 32px); color: var(--primary-dark); background: var(--primary-soft); }
+.topic-entry > span { font-size: .9rem; white-space: nowrap; }
+.topic-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 290px), 1fr)); gap: 12px; }
+.topic-card { display: flex; align-items: center; justify-content: space-between; gap: 12px; padding: 16px 20px; min-height: 72px; }
+.topic-card strong { color: var(--ink); line-height: 1.45; }
+.topic-card span { color: var(--muted); font-size: .84rem; text-align: right; flex-shrink: 0; }
+.topic-entry:hover, .topic-card:hover { border-color: var(--primary); }
+.study-links { display: flex; flex-wrap: wrap; align-items: center; gap: 6px; }
+.study-chip { display: inline-flex; align-items: center; min-height: 32px; padding: 2px 10px; border: 1px solid var(--border); border-radius: 16px; background: var(--paper); font-size: .84rem; }
+.study-chip.topic { background: var(--primary-soft); font-weight: 650; }
+.study-chip:hover { border-color: var(--primary); text-decoration: underline; }
 .card-title { display: flex; align-items: center; justify-content: space-between; gap: 10px; min-height: 36px; }
 .card-title h2 { color: #20313c; }
 .card-title > span { color: var(--muted); font-weight: 600; font-size: .9rem; white-space: nowrap; }
@@ -136,6 +147,7 @@ main:focus, .stem:focus, .explanation:focus { outline: none; }
 .session-bar { display: flex; justify-content: space-between; align-items: center; gap: 12px; margin-bottom: 17px; }
 .session-name { display: flex; align-items: center; gap: .6em; font-weight: 700; color: #20313c; white-space: nowrap; }
 .session-name a { display: grid; border: 1px solid var(--border); background: #fff; border-radius: 9px; place-items: center; min-width: 36px; min-height: 40px; font-size: 1.3rem; line-height: 1; }
+.session-name > span:first-of-type, .resume-panel strong { white-space: normal; overflow-wrap: anywhere; }
 .session-mode { font-size: .83rem; color: var(--muted); font-weight: 500; border-left: 1px solid var(--border); padding-left: 9px; }
 .session-layout { display: grid; align-items: start; grid-template-columns: minmax(0, 1fr) minmax(227px, 280px); gap: 18px; }
 .session-main { min-width: 0; }
