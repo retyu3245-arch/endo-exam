@@ -1531,7 +1531,7 @@
  "105-26": {
   "status": "partial",
   "formalStatus": "partial",
-  "explanation": "官方選 D。下顎第一 molar 近心根可有中近心根管。臺灣同一 CBCT 研究裡，只有該根在這四組出現三條自入口至出口皆獨立的根管（3/1,001）。這支持 D 的方向。若把途中匯合的第三管也算入，研究表格便不能直接比較全部第三管的發生率。",
+  "explanation": "選 D，下顎第一大臼齒近心根可有中近心根管。臺灣同一批 CBCT 資料中，四個選項只有這一組出現三條自開口至出口皆獨立的根管（3/1,001）。會在途中匯合的第三管不屬於這項計數，不能用 3/1,001 代表所有中近心根管的盛行率。",
   "references": [
    {
     "book": "Cohen’s Pathways of the Pulp",
@@ -2571,7 +2571,7 @@
   ]
  },
  "105-39": {
-  "status": "partial",
+  "status": "verified",
   "formalStatus": "verified",
   "explanation": "選 B。被覆牙本質是靠近牙釉質、最先形成的一層初級牙本質。2012 年《Seltzer and Bender’s Dental Pulp》第 31 頁說明，造牙本質細胞在這個階段正在完成終末分化，因此 B 的「已完全分化」說得太早。早期礦化與造牙本質細胞出芽釋放的膜包覆基質小泡有關，可對照圖 2-9。",
   "references": [
@@ -2639,15 +2639,7 @@
     "supplemental": true
    }
   ],
-  "textbookSupport": "2012 年 Dental Pulp 2e，書頁 31 與 Fig. 2-9：形成被覆牙本質時，odontoblast 正在完成終末分化，早期礦化依靠膜包覆基質小泡。",
-  "dispute": {
-   "type": "condition",
-   "note": "官答 B 關於分化時機。D 的「緊鄰牙釉質」適用於牙冠；牙根也有被覆牙本質，位置介於牙骨質與 Tomes 顆粒層之間。讀 D 時需先界定部位。",
-   "refs": [
-    0,
-    5
-   ]
-  }
+  "textbookSupport": "2012 年 Dental Pulp 2e，書頁 31 與 Fig. 2-9：形成被覆牙本質時，odontoblast 正在完成終末分化，早期礦化依靠膜包覆基質小泡。"
  },
  "105-40": {
   "status": "verified",
@@ -2718,7 +2710,7 @@
   ]
  },
  "105-43": {
-  "status": "partial",
+  "status": "verified",
   "formalStatus": "verified",
   "explanation": "自發性疼痛是急性不可逆性牙髓炎的徵象；可逆性牙髓炎不以自發痛為典型表現，因此「可能會有自發性疼痛」是本題錯誤選項。",
   "references": [
@@ -2781,16 +2773,7 @@
     "role": "society",
     "supplemental": true
    }
-  ],
-  "dispute": {
-   "type": "condition",
-   "note": "官答 D，自發痛不屬典型可逆性牙髓炎表現。B 的「不會有敲痛」也須留意牙髓與根尖周診斷不同。教材第 13 頁記載，修復後咬合過高，牙髓仍正常反應的牙齒也可有敲痛。",
-   "refs": [
-    3,
-    5,
-    4
-   ]
-  }
+  ]
  },
  "105-44": {
   "status": "partial",
@@ -5617,9 +5600,9 @@
   ]
  },
  "106-35": {
-  "status": "partial",
+  "status": "verified",
   "formalStatus": "verified",
-  "explanation": "選 B。根尖病灶若未與牙周相通，通常可在不加骨移植或再生膜的情況下癒合；根尖邊緣相通缺損及完全穿通骨缺損則有使用引導組織再生術的依據。",
+  "explanation": "選 B。題目問哪些骨缺損可以考慮合併引導組織再生術（GTR）。根尖與牙周邊緣相通、骨缺損完全穿通，或病灶範圍很大，都是可評估使用 GTR 的情境。B 只描述 J 形外觀，且明說未與牙周相通，沒有交代其他需要再生處理的缺損特徵。",
   "references": [
    {
     "book": "Cohen’s Pathways of the Pulp",
@@ -5666,18 +5649,43 @@
     "doi": "10.1016/j.sdentj.2023.12.005",
     "role": "supplement",
     "supplemental": true
+   },
+   {
+    "book": "Endodontics: Principles and Practice",
+    "edition": "6",
+    "pdfPage": 468,
+    "page": "450",
+    "role": "textbook",
+    "chapter": "21 - Adjunctive Procedures",
+    "section": "Indications — 大型根尖病灶與穿通型缺損"
+   },
+   {
+    "title": "The guided tissue regeneration principle in endodontic surgery: one-year postoperative results of large periapical lesions",
+    "book": "International Endodontic Journal",
+    "year": 1995,
+    "volume": "28",
+    "issue": "1",
+    "page": "41–46",
+    "section": "Abstract／有無 e-PTFE 與分期放射線評估",
+    "doi": "10.1111/j.1365-2591.1995.tb00155.x",
+    "pmid": "7642328",
+    "supplemental": true,
+    "url": "https://pubmed.ncbi.nlm.nih.gov/7642328/",
+    "role": "supplement"
+   },
+   {
+    "book": "Journal of Oral and Maxillofacial Surgery",
+    "title": "Efficacy of xenogeneic bone grafting with guided tissue regeneration in the management of bone defects after surgical endodontics",
+    "year": 2007,
+    "page": "1121–1127",
+    "section": "摘要 Methods 與 Results：直徑至少 10 mm，術後一年比較",
+    "doi": "10.1016/j.joms.2006.10.022",
+    "pmid": "17517295",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/17517295/",
+    "role": "supplement",
+    "supplemental": true
    }
-  ],
-  "dispute": {
-   "type": "condition",
-   "note": "官答 B。C 的「大於 15 mm」是較差預後的線索，尚未證實單憑這個直徑就須合併再生術。能否與牙周相通、是否為穿通缺損，以及影像量的是直徑、深度或高度，都影響判讀。",
-   "refs": [
-    3,
-    4,
-    1,
-    2
-   ]
-  }
+  ]
  },
  "106-36": {
   "status": "partial",
@@ -7157,6 +7165,18 @@
     "doi": "10.1111/iej.13993",
     "role": "supplement",
     "supplemental": true
+   },
+   {
+    "book": "Endodontics: Principles and Practice",
+    "title": "Geriatric Endodontics",
+    "edition": "4",
+    "year": 2009,
+    "page": "408",
+    "pdfPage": 427,
+    "chapter": "Chapter 23: Geriatric Endodontics",
+    "section": "Periradicular Response; Healing",
+    "role": "textbook",
+    "supplemental": true
    }
   ]
  },
@@ -7778,9 +7798,9 @@
   }
  },
  "107-11": {
-  "status": "partial",
+  "status": "verified",
   "formalStatus": "partial",
-  "explanation": "官方答案 B 的主要機轉有據：根管治療造成的穿孔可傷害牙周組織，影響長期預後。側根管可讓壞死牙髓的病變通往分叉區，因此 C、D 的絕對說法不成立；牙髓來源的竇道也可能模仿牙周囊袋，須與由牙周致病菌引起的邊緣性牙周炎區分。不過，資料沒有證實 B 所稱穿孔是「常見」的人為因素，故只能部分支持官方答案。",
+  "explanation": "選 B。醫源性根穿孔可使根管與牙周組織相通，造成局部牙周破壞。Tsesis 等的臨床系列中，116 顆有穿孔的牙有 81 顆伴鄰近牙周異常。側根管也可能讓牙髓病變波及分叉區，牙髓來源的竇道則可能模仿牙周囊袋。",
   "references": [
    {
     "book": "Endodontics: Principles and Practice",
@@ -8394,9 +8414,9 @@
   "textbookSupport": "Cohen 12e 書頁 864–866（PDF 877–879），說明根管治療牙與橢圓截面的易感性及微裂痕研究。對特定旋轉器械的裂紋比較和垂直根折因果仍應分開。"
  },
  "107-20": {
-  "status": "partial",
+  "status": "verified",
   "formalStatus": "partial",
-  "explanation": "官方選 D。牙膠再治療溶劑的資料明列 Eucalyptol、Halothane 與 Rectified turpentine，因此 A、B、C 都能溶解牙膠；其中 Eucalyptol 溶解較慢。資料沒有直接證明 Vinyl chloride 不能溶解牙膠，且所列溶劑並非宣稱完整清單，所以仍缺 D 項的直接反證，無法完整確立官方答案。",
+  "explanation": "選 D。題目考的是根管再治療使用的牙膠溶劑。桉油醇、氟烷及精製松節油都有溶解牙膠的試驗資料。氯乙烯在室溫、常壓下是氣體，與文獻用來溶解牙膠的三氯乙烯是兩種化合物。",
   "references": [
    {
     "book": "Cohen’s Pathways of the Pulp",
@@ -11427,9 +11447,11 @@
   ],
   "dispute": {
    "type": "alternative",
-   "note": "官答 B。A 也把百分比的分母寫反：80% 指 64 個未治療的病變牙根中，有 51 個在根尖段檢出生物膜。原研究未量測全部生物膜有幾成位於根尖段。",
+   "note": "官答 B。A 把 80% 的分母倒置：原文是未治療病變牙根中，51／64 在根尖段檢出生物膜，未量測全部生物膜有多少位於根尖三分之一。D 的 6% 是一組 106 根標本中根尖外「生物膜」檢出率，並非各種根尖外感染的通用發生率；有瘻管的另一組病例檢出率不同。",
    "refs": [
-    1
+    1,
+    3,
+    5
    ]
   }
  },
@@ -13624,7 +13646,7 @@
  "108-37": {
   "status": "partial",
   "formalStatus": "partial",
-  "explanation": "官答 D。無症狀後牙初次牙周韌帶注射的資料約為 75% 成功，髓麻醉約 10–15 分鐘。附加注射研究約 23 分鐘，兩者都無法支持固定 60 分鐘。A 的 50–70% 須指定牙位，C 的壓力有助藥液輸送，但缺乏成功所需的最低壓力比較。",
+  "explanation": "選 D。教材的主要牙周韌帶注射資料中，無症狀後牙成功率約 75%，牙髓麻醉約維持 10–15 分鐘。附加注射的研究曾報告約 23 分鐘，都不支持 D 所說的 60 分鐘。A 的成功率隨牙位和用途而異。C 描述注射時維持回壓，使藥液經篩狀板進入齒槽骨。",
   "references": [
    {
     "book": "Endodontics: Principles and Practice",
@@ -16135,7 +16157,15 @@
     "supplemental": true
    }
   ],
-  "textbookSupport": "Cohen 12e 書頁 631、634（PDF 644、647）區隔發炎組織與根尖膿瘍：根管內可有菌，病變進展為急性膿瘍時才較典型向根管外侵犯。"
+  "textbookSupport": "Cohen 12e 書頁 631、634（PDF 644、647）區隔發炎組織與根尖膿瘍：根管內可有菌，病變進展為急性膿瘍時才較典型向根管外侵犯。",
+  "dispute": {
+   "type": "condition",
+   "note": "官答 D。題幹問無症狀根尖周圍炎，D 卻談有症狀病灶；然而題目點名的 Nair 1987 原研究在五個有症狀病例都檢出根尖外細菌，Nair 2004 綜論亦將急性惡化、膿腫或瘻管列為根尖外可有微生物的情況。若把 D 當成 Nair 的原主張，不能簡單判為與其研究相反。樣本小，亦不能推成所有有症狀病灶都如此。",
+   "refs": [
+    3,
+    5
+   ]
+  }
  },
  "109-26": {
   "status": "verified",
@@ -18525,7 +18555,7 @@
  "111-14": {
   "status": "verified",
   "formalStatus": "verified",
-  "explanation": "官答 B。冷測與電測反應有助區分根尖影像相似、牙髓狀態不同的病灶。原病例的判斷合併了鄰牙測試、病史及追蹤影像。這些案例支持牙髓測試的價值，但沒有直接比較四項線索在所有情境的順位。",
+  "explanation": "選 B。題目要判斷根尖放射線不透區是否與牙髓病變相關，四項中以患牙及相關牙齒的牙髓測試最直接。病史與影像可以協助辨別病因。冷測及電測反映感覺神經反應，仍需結合其他臨床發現判讀。",
   "references": [
    {
     "book": "Cohen’s Pathways of the Pulp",
@@ -21258,7 +21288,14 @@
     "role": "supplement",
     "supplemental": true
    }
-  ]
+  ],
+  "dispute": {
+   "type": "alternative",
+   "note": "官答 D；B 的「容易因發炎而受損」若作為一般病理敘述，人體不可逆性牙髓炎切片已有完整神經纖維下降及退化纖維增加的依據。此處的「容易」不代表已量得所有牙髓炎病例的神經損傷率。",
+   "refs": [
+    6
+   ]
+  }
  },
  "112-05": {
   "status": "verified",
@@ -23337,7 +23374,7 @@
  "112-42": {
   "status": "verified",
   "formalStatus": "verified",
-  "explanation": "官答 A、B、C。無症狀後牙作主要麻醉時曾報告約 75% 成功，髓麻醉約 10–15 分鐘，因此不選 D 的 60 分鐘。背壓有助藥液進入齒槽骨；這和最低成功壓力是否已知，分屬兩個問題。",
+  "explanation": "官答 A、B、C。約 75% 成功率見於無症狀後牙作主要麻醉的資料。操作時維持回壓，藥液可經篩狀板進入齒槽骨，因此 B 和 C 都符合教材描述。牙髓麻醉約維持 10–15 分鐘，D 的 60 分鐘過長。",
   "references": [
    {
     "book": "Endodontics: Principles and Practice",
@@ -29048,7 +29085,7 @@
   ]
  },
  "114-18": {
-  "status": "partial",
+  "status": "verified",
   "formalStatus": "verified",
   "explanation": "官答 B。原研究的根管內生物膜盛行率依序為囊腫 95%、膿瘍 83%、肉芽腫 69.5%，B 的排序有誤。D 的「病灶越久越可能形成囊腫」可追到 Ricucci 與 Siqueira 第 1286 頁討論，作者明列為合理推測。這是不同病灶的組織觀察，沒有追蹤同一病灶何時形成囊腫。",
   "references": [
@@ -29144,17 +29181,7 @@
     "supplemental": true
    }
   ],
-  "textbookSupport": "Cohen’s Pathways 12e p.595 轉錄囊腫 95%、膿瘍 83%、肉芽腫 69.5%，並解釋部分肉芽腫的上皮增生可能使長期病灶有較高囊腫比例。",
-  "dispute": {
-   "type": "condition",
-   "note": "官答 B。題目點名的 Ricucci 與 Siqueira 在第 1286 頁確實提出 D 所說的病程推論，但這項研究沒有量測病程，也沒有追蹤同一病灶由肉芽腫變為囊腫。",
-   "refs": [
-    5,
-    6,
-    7,
-    1
-   ]
-  }
+  "textbookSupport": "Cohen’s Pathways 12e p.595 轉錄囊腫 95%、膿瘍 83%、肉芽腫 69.5%，並解釋部分肉芽腫的上皮增生可能使長期病灶有較高囊腫比例。"
  },
  "114-19": {
   "status": "partial",
@@ -32006,7 +32033,7 @@
  "115-18": {
   "status": "partial",
   "formalStatus": "partial",
-  "explanation": "原卷選 B。Ricucci 等病例一在根尖囊腔內看到生物膜，而兩顆相關牙的根尖切片未檢出細菌，手術後一年癒合。這說明根尖外感染有獨立維持的可能，但該切片沒有鑑定出 B 指定的兩種細菌，也不能證明所有患者都必須手術。學會期刊的病例二接受非手術性再治療，五年後沒有症狀、影像病灶縮小，仍殘留陰影。A 所稱「自行消退」和處置後改善，判斷條件不同。",
+  "explanation": "原卷選 B。A. israelii 與 P. propionicum 可在根尖外細菌群落中出現，Happonen 等的七份病灶切片中有三份檢出這兩種菌，另一份還同時檢出第三種菌。這種獨立維持的感染可能在根管清創後持續，對持續不癒的病灶可考慮手術去除。題句的「與」可指兩種菌各自具此能力，無須先證明每一個生物膜均同時含兩菌。少數非手術處置後改善的病例則提醒，是否手術仍須看病灶反應；A 所稱「自行消退」也不同於處置後改善。",
   "references": [
    {
     "book": "Endodontics: Principles and Practice",
@@ -32185,18 +32212,51 @@
     "url": "https://doi.org/10.1016/j.joen.2020.05.025",
     "role": "supplement",
     "supplemental": true
+   },
+   {
+    "book": "Journal of Oral Pathology",
+    "title": "Immunocytochemical demonstration of Actinomyces species and Arachnia propionica in periapical infections",
+    "year": 1985,
+    "volume": "14",
+    "issue": "5",
+    "page": "405–413",
+    "section": "Abstract, seven periapical biopsies; both A. israelii and A. propionica in three specimens",
+    "doi": "10.1111/j.1600-0714.1985.tb00512.x",
+    "pmid": "3925106",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/3925106/",
+    "role": "supplement",
+    "supplemental": true
+   },
+   {
+    "book": "Endodontic Topics",
+    "title": "Periapical Actinomycosis and infection with Propionibacterium Propionicum",
+    "year": 2003,
+    "volume": "6",
+    "issue": "1",
+    "page": "79",
+    "pdfPage": 2,
+    "section": "Independent extraradicular infection; main implicated species, Actinomyces and P. propionicum",
+    "doi": "10.1111/j.1601-1546.2003.00037.x",
+    "url": "https://doi.org/10.1111/j.1601-1546.2003.00037.x",
+    "role": "supplement",
+    "supplemental": true
+   },
+   {
+    "book": "Endodontic Topics",
+    "title": "Periapical Actinomycosis and infection with Propionibacterium Propionicum",
+    "year": 2003,
+    "volume": "6",
+    "issue": "1",
+    "page": "92",
+    "pdfPage": 15,
+    "section": "Conclusions and treatment discussion: independent persistence and surgical removal",
+    "doi": "10.1111/j.1601-1546.2003.00037.x",
+    "url": "https://doi.org/10.1111/j.1601-1546.2003.00037.x",
+    "role": "supplement",
+    "supplemental": true
    }
   ],
-  "textbookSupport": "Principles and Practice 6e p.16 與 Cohen 12e pp.608–609 支持頑固根尖外感染有時需外科移除。",
-  "dispute": {
-   "type": "condition",
-   "note": "官答 B。早期手術病例分別檢出 A. israelii 或 P. propionicum。另有病例在囊腔見生物膜、根尖根管內未檢出細菌，但未鑑定菌種。這些報告合起來仍無法證實兩種菌的每一例感染都必須手術。",
-   "refs": [
-    11,
-    12,
-    13
-   ]
-  }
+  "textbookSupport": "Principles and Practice 6e p.16 與 Cohen 12e pp.608–609 支持頑固根尖外感染有時需外科移除。"
  },
  "115-19": {
   "status": "verified",
@@ -32639,9 +32699,9 @@
   ]
  },
  "115-26": {
-  "status": "partial",
+  "status": "verified",
   "formalStatus": "partial",
-  "explanation": "官方選 D。Cohen 將 ledge、根管偏移與 apical zip 列為修形時改變原管道的錯誤，充填材料擠出則另列為封填併發狀況。臺灣再治療研究也把充填物超出根尖分類為過度充填，與根管偏移分開。如果 D 的 radicular extrusion 指充填材料，官方作法有依據；原卷省略擠出物，仍可能被讀成修形時推出根尖的碎屑。",
+  "explanation": "選 D。Apical zip、ledge 和 canal transportation 都會在修形時改變根管壁或原有路徑。與這三項並列時，over extrusion 通常指封填材料超出根尖，歸在封填併發狀況。若談的是修形碎屑，應另指明推出的是 debris。",
   "references": [
    {
     "book": "Cohen’s Pathways of the Pulp",
@@ -33859,6 +33919,17 @@
     "url": "https://www.scribd.com/document/648403177/Regenerative-Endodontics-Versus-Apexification-in-Immature-Permanent-Teeth-with-Apical-Periodontitis-A-Prospective-Randomized-Controlled-Study",
     "role": "supplement",
     "supplemental": true
+   },
+   {
+    "book": "American Association of Endodontists",
+    "title": "AAE Position Statement: Scope of Endodontics — Regenerative Endodontics",
+    "year": 2018,
+    "page": "1–2",
+    "pdfPage": 2,
+    "section": "開放根尖、牙髓壞死與優先考慮 REP，第 2 頁首段",
+    "role": "supplement",
+    "supplemental": true,
+    "url": "https://www.aae.org/specialty/wp-content/uploads/sites/2/2018/07/2018AAE_Scope_of_Endo_Regenerative_Endodontics.pdf#page=2"
    }
   ],
   "textbookSupport": "Ingle 7e 書頁 928，Principles 6e 書頁 214：REP 可促進牙根成熟，治療選擇依齒質與狀況，不以氫氧化鈣根尖成形術一律較成功為原則。"
