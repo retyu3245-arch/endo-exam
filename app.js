@@ -634,7 +634,7 @@ function evidenceContent(id) {
 
 function feedbackUrl(question) {
   const form = new URL("https://docs.google.com/forms/d/e/1FAIpQLSeHtCOAziXePk0G5fgNT291evq4yXTxp4BH1VHo0NRV42T9ZA/viewform");
-  const permalink = `https://retyu3245-arch.github.io/endo-exam/#question/${question.id}`;
+  const permalink = `https://endo.drchiaopa.com/#question/${question.id}`;
   form.searchParams.set("usp", "pp_url");
   form.searchParams.set("entry.2044550060", `${question.year} 年第 ${question.number} 題｜${permalink}`);
   form.searchParams.set("entry.611431596", "整題");
