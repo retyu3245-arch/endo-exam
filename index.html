@@ -10,8 +10,8 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Noto+Sans+TC:wght@400;500;600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="./style.css?v=4">
-  <script defer src="./book-reader.js?v=5"></script>
+  <link rel="stylesheet" href="./style.css?v=5">
+  <script defer src="./book-reader.js?v=6"></script>
   <script type="module" src="./app.js?v=14"></script>
 </head>
 <body>
@@ -26,6 +26,7 @@
         <a href="#home" data-nav="home">練習</a>
         <a href="#review" data-nav="review">錯題本</a>
         <a href="#mine" data-nav="mine">我的</a>
+        <button type="button" id="import-books" aria-haspopup="dialog">匯入參考書籍</button>
       </nav>
     </div>
   </header>
@@ -55,6 +56,19 @@
     <img alt="原卷附圖">
   </dialog>
   <input id="restore-file" type="file" accept=".json,application/json" hidden>
+  <dialog id="book-import" aria-labelledby="book-import-title" class="dialog-body">
+    <h2 id="book-import-title">匯入參考書籍</h2>
+    <p>可多選 PDF，或選取含分章的資料夾。課本只存在這個瀏覽器。</p>
+    <div class="actions book-import-actions">
+      <button type="button" class="button primary" id="choose-books">選擇 PDF</button>
+      <button type="button" class="button secondary" id="choose-book-folder" hidden>選擇資料夾</button>
+    </div>
+    <input id="book-files" type="file" accept=".pdf,application/pdf" multiple hidden>
+    <input id="book-folder" type="file" webkitdirectory multiple hidden>
+    <p id="book-import-status" role="status"></p>
+    <ul id="book-import-issues" hidden></ul>
+    <form method="dialog" class="dialog-actions"><button class="button secondary">關閉</button></form>
+  </dialog>
   <div id="announcement" class="sr-only" role="status" aria-live="polite"></div>
 </body>
 </html>

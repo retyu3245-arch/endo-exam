@@ -32,7 +32,14 @@
     return "./book.html?" + params;
   }
   window.EndoBooks = { pageLink };
-  if (!document.getElementById("book-reader")) return;
+
+  async function readCatalog() {
+    const response = await fetch("./data/books.json", { cache: "no-cache" });
+    if (!response.ok) throw Error("Book catalog unavailable");
+    return response.json();
+  }
+
+  const storageKeyFor = (key, book) => key + ":" + book.signature;
 
   async function signature(file) {
     const bytes = 65536;
@@ -49,7 +56,7 @@
   }
 
   // Wait for transaction completion before leaving the reader page.
-  async function storedBook(key, file) {
+  async function bookRequest(mode, operation) {
     const db = await new Promise((resolve, reject) => {
       const open = indexedDB.open("endo-exam-book-library", 1);
       open.onupgradeneeded = () => open.result.createObjectStore("books");
@@ -58,9 +65,8 @@
     });
     try {
       return await new Promise((resolve, reject) => {
-        const tx = db.transaction("books", file ? "readwrite" : "readonly");
-        const store = tx.objectStore("books");
-        const request = file ? store.put(file, key) : store.get(key);
+        const tx = db.transaction("books", mode);
+        const request = operation(tx.objectStore("books"));
         tx.oncomplete = () => resolve(request.result);
         tx.onabort = () => reject(tx.error || new Error("Storage unavailable"));
       });
@@ -68,6 +74,105 @@
       db.close();
     }
   }
+
+  function enableBookImport(dialog) {
+    const files = document.getElementById("book-files");
+    const folder = document.getElementById("book-folder");
+    const pickFiles = document.getElementById("choose-books");
+    const pickFolder = document.getElementById("choose-book-folder");
+    const message = document.getElementById("book-import-status");
+    const issues = document.getElementById("book-import-issues");
+    let busy = false;
+
+    function setBusy(value) {
+      busy = value;
+      pickFiles.disabled = pickFolder.disabled = value;
+    }
+
+    document.getElementById("import-books").addEventListener("click", async () => {
+      dialog.showModal();
+      if (busy) return;
+      issues.replaceChildren();
+      issues.hidden = true;
+      message.textContent = "正在讀取本機書庫…";
+      setBusy(true);
+      try {
+        const [catalog, keys] = await Promise.all([readCatalog(), bookRequest("readonly", store => store.getAllKeys())]);
+        const saved = Object.entries(catalog).filter(([id, book]) => keys.includes(storageKeyFor(id, book)));
+        message.textContent = `本機已匯入 ${saved.length}／${Object.keys(catalog).length} 份參考書檔。`;
+      } catch {
+        message.textContent = "暫時無法讀取書庫，可重新選檔匯入。";
+      } finally {
+        setBusy(false);
+      }
+    });
+
+    pickFolder.hidden = !("webkitdirectory" in folder);
+    pickFiles.addEventListener("click", () => files.click());
+    pickFolder.addEventListener("click", () => folder.click());
+    files.addEventListener("change", () => importSelected(files));
+    folder.addEventListener("change", () => importSelected(folder));
+
+    async function importSelected(input) {
+      if (busy || !input.files.length) return;
+      const selected = Array.from(input.files).filter(file =>
+        input === files || /\.pdf$/i.test(file.name) || file.type === "application/pdf");
+      input.value = "";
+      issues.replaceChildren();
+      issues.hidden = true;
+      if (!selected.length) {
+        message.textContent = "這個資料夾裡找不到 PDF。";
+        return;
+      }
+      setBusy(true);
+      let added = 0;
+      let existing = 0;
+      try {
+        message.textContent = "正在讀取參考書目…";
+        const entries = Object.entries(await readCatalog());
+        const savedKeys = new Set(await bookRequest("readonly", store => store.getAllKeys()));
+        for (const [index, file] of selected.entries()) {
+          message.textContent = `正在核對 ${index + 1}／${selected.length}：${file.name}`;
+          let problem = "";
+          try {
+            const candidates = entries.filter(([, book]) => book.size === file.size);
+            const hash = candidates.length ? await signature(file) : "";
+            const match = candidates.find(([, book]) => book.signature === hash);
+            if (match) {
+              const key = storageKeyFor(...match);
+              if (savedKeys.has(key)) {
+                existing++;
+              } else {
+                await bookRequest("readwrite", store => store.add(file.slice(0, file.size, "application/pdf"), key));
+                savedKeys.add(key);
+                added++;
+              }
+            } else {
+              problem = "與題庫引用的 PDF 版本不符";
+            }
+          } catch (error) {
+            if (error.name === "ConstraintError") existing++;
+            else problem = error.name === "QuotaExceededError" ? "空間不足，請用一般視窗或釋放空間後重試" : "讀取或儲存失敗，請重新選檔";
+          }
+          if (problem) {
+            const row = document.createElement("li");
+            row.textContent = file.name + "：" + problem;
+            issues.append(row);
+            issues.hidden = false;
+          }
+        }
+        message.textContent = `新匯入 ${added} 份，已匯入過 ${existing} 份，未匯入 ${issues.childElementCount} 份。`;
+      } catch {
+        message.textContent = "無法讀取書庫。請確認網路連線，並允許瀏覽器儲存網站資料後再試。";
+      } finally {
+        setBusy(false);
+      }
+    }
+  }
+
+  const importDialog = document.getElementById("book-import");
+  if (importDialog) enableBookImport(importDialog);
+  if (!document.getElementById("book-reader")) return;
 
   const status = document.getElementById("book-status");
   const picker = document.getElementById("book-picker");
@@ -77,9 +182,7 @@
     const params = new URLSearchParams(location.search);
     const key = params.get("book");
     const page = Number(params.get("page"));
-    const response = await fetch("./data/books.json", { cache: "no-cache" });
-    if (!response.ok) throw Error("Book catalog unavailable");
-    const catalog = await response.json();
+    const catalog = await readCatalog();
     if (!Object.hasOwn(catalog, key) || !Number.isSafeInteger(page) || page < 1 || page > catalog[key].pages) {
       status.textContent = "引用連結不完整。請回到題目重新開啟。";
       return;
@@ -115,10 +218,10 @@
       return file instanceof Blob && file.size === book.size && await signature(file) === book.signature;
     }
     // Changing the catalog edition automatically invalidates the previous copy.
-    const storageKey = key + ":" + book.signature;
+    const storageKey = storageKeyFor(key, book);
     const pdfURL = file => URL.createObjectURL(file.slice(0, file.size, "application/pdf")) + fragment;
     try {
-      const saved = await storedBook(storageKey);
+      const saved = await bookRequest("readonly", store => store.get(storageKey));
       if (await matches(saved)) {
         location.replace(pdfURL(saved));
         return;
@@ -144,7 +247,7 @@
         if (remember.checked) {
           status.textContent = "正在將課本存入這個瀏覽器…";
           try {
-            await storedBook(storageKey, file.slice(0, file.size, "application/pdf"));
+            await bookRequest("readwrite", store => store.put(file.slice(0, file.size, "application/pdf"), storageKey));
           } catch {
             status.textContent = "瀏覽器未能保存這本書。這次仍可開啟，下次需重新選檔。";
             picker.hidden = true;
