@@ -291,7 +291,22 @@ dialog::backdrop { background: rgb(26 38 48 / .67); }
 .dialog-body p { color: var(--muted); margin-top: 10px; }
 .dialog-actions { display: flex; gap: 8px; justify-content: flex-end; margin-top: 19px; }
 .book-import-actions { margin-top: 1rem; }
-#book-import-issues { padding-inline-start: 1.3rem; max-height: 28vh; overflow: auto; overflow-wrap: anywhere; }
+#book-import { width: min(calc(100% - 28px), 570px); max-height: 90dvh; overflow-y: auto; }
+.book-list-heading, #extra-book-list, #personal-reader, #confirm-edition { margin-top: 1rem; }
+.book-list-heading { display: flex; align-items: baseline; justify-content: space-between; gap: .6rem; flex-wrap: wrap; }
+.book-list-heading a { font-size: .85rem; }
+.shelf-list { padding: 0; margin: .4rem 0; list-style: none; }
+.shelf-list li { display: grid; grid-template-columns: minmax(0, 1fr) auto; align-items: center; gap: .7rem; padding: .42rem 0; border-bottom: 1px solid var(--border); }
+.shelf-list small { color: var(--muted); white-space: nowrap; }
+.shelf-unlink { border: 0; padding: .25rem; background: transparent; color: var(--primary-dark); text-decoration: underline; }
+#extra-book-list summary { cursor: pointer; color: var(--primary-dark); }
+#book-import-issues { padding-inline-start: 1.2rem; overflow-wrap: anywhere; }
+#book-import-issues li { margin: .6rem 0; }
+#book-import-issues select { max-width: 100%; font: inherit; }
+.shelf-match, #personal-page-form { display: flex; flex-wrap: wrap; align-items: center; gap: .45rem; margin-top: .6rem; }
+.shelf-hint { font-size: .86rem; }
+#personal-page-form label { width: 100%; }
+#personal-page { width: 6rem; padding: .4rem; }
 .figure-dialog { width: min(calc(100% - 24px), 960px); max-height: calc(100dvh - 30px); overflow: auto; padding: 12px; text-align: center; }
 .figure-dialog form { display: flex; justify-content: flex-end; margin-bottom: 9px; }
 .figure-dialog img { display: block; width: auto; height: auto; max-width: 100%; max-height: min(73dvh, 760px); object-fit: contain; margin: 0 auto; }

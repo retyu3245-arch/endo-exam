@@ -10,9 +10,9 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Noto+Sans+TC:wght@400;500;600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="./style.css?v=5">
-  <script defer src="./book-reader.js?v=6"></script>
-  <script type="module" src="./app.js?v=14"></script>
+  <link rel="stylesheet" href="./style.css?v=6">
+  <script defer src="./book-reader.js?v=7"></script>
+  <script type="module" src="./app.js?v=15"></script>
 </head>
 <body>
   <a class="skip" href="#main">跳到主要內容</a>
@@ -58,7 +58,10 @@
   <input id="restore-file" type="file" accept=".json,application/json" hidden>
   <dialog id="book-import" aria-labelledby="book-import-title" class="dialog-body">
     <h2 id="book-import-title">匯入參考書籍</h2>
-    <p>可多選 PDF，或選取含分章的資料夾。課本只存在這個瀏覽器。</p>
+    <p>有哪本就匯入哪本。沒有課本也能作答、看詳解。</p>
+    <div class="book-list-heading"><h3>116 年度筆試指定用書</h3><a href="https://www.aeroc.org.tw/db/news/1527/1527-3.pdf?v=1788187013" target="_blank" rel="noopener">學會書目 ↗</a></div>
+    <ul id="core-book-list" class="shelf-list"></ul>
+    <details id="extra-book-list"><summary>歷屆題引用的其他版次與分章</summary><ul class="shelf-list"></ul></details>
     <div class="actions book-import-actions">
       <button type="button" class="button primary" id="choose-books">選擇 PDF</button>
       <button type="button" class="button secondary" id="choose-book-folder" hidden>選擇資料夾</button>
@@ -67,6 +70,7 @@
     <input id="book-folder" type="file" webkitdirectory multiple hidden>
     <p id="book-import-status" role="status"></p>
     <ul id="book-import-issues" hidden></ul>
+    <p class="shelf-hint">PDF 只保存在這個瀏覽器。同版掃描檔可自行核對頁碼。手上的版次若未列出，可依詳解的章名查閱。</p>
     <form method="dialog" class="dialog-actions"><button class="button secondary">關閉</button></form>
   </dialog>
   <div id="announcement" class="sr-only" role="status" aria-live="polite"></div>

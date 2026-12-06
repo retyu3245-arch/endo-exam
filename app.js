@@ -601,7 +601,7 @@ function referenceCard(reference, questionId, index) {
   if (!book && !publication) return "";
   const bookPage = window.EndoBooks?.pageLink(reference);
   const openBook = bookPage
-    ? `<a class="button secondary small" href="${attr(bookPage)}" target="_blank" rel="noopener">開啟 PDF 第 ${escape(String(reference.pdfPage))} 頁 ↗</a>` : "";
+    ? `<a class="button secondary small" href="${attr(bookPage)}" target="_blank" rel="noopener">開啟課本原文${reference.page ? "（書頁 " + escape(String(reference.page)) + "）" : ""} ↗</a>` : "";
   return `<li id="${sourceAnchor(questionId, index)}" tabindex="-1">
     <span class="source-number">來源 ${index + 1}</span>${book ? `<strong>${escape(book)}</strong>` : ""}${fragments.length ? `<div>${escape(fragments.join(" · "))}</div>` : ""}
     ${publication ? `<div>${publication}</div>` : ""}
