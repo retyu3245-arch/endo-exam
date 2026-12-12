@@ -1464,9 +1464,9 @@
   }
  },
  "105-25": {
-  "status": "partial",
+  "status": "verified",
   "formalStatus": "verified",
-  "explanation": "官答 C。原卷第 6 頁中文寫「齒中齒」，英文卻是 dens evaginatus。前者通常指 dens invaginatus（內陷），後者是齒外突。按英文讀，考點是鐘形期的牙冠形態分化。 Anthonappa 等病例圖 1、2a 在同一顆牙上分別標示外突與內陷，兩個名稱指不同構造。",
+  "explanation": "選 C，鐘形期（bell stage）。原卷的「齒中齒」括註 dens evaginatus，指牙冠表面向外多出一個牙尖或結節。Levitan 與 Himel 在第 1–2 頁提出，內琺瑯上皮與下方牙乳頭組織在鐘形期向外摺起，形成這個突起。其他年度也用「齒中齒」指向內摺入的 dens invaginatus。遇到這個中文名稱，先看括號英文和構造方向。",
   "references": [
    {
     "book": "Ingle’s Endodontics",
@@ -1516,17 +1516,30 @@
     "role": "supplement",
     "doi": "10.5395/rde.2024.49.e28",
     "supplemental": true
+   },
+   {
+    "book": "Journal of Endodontics",
+    "title": "Dens Evaginatus: Literature Review, Pathophysiology, and Comprehensive Treatment Regimen",
+    "year": 2006,
+    "volume": "32",
+    "issue": "1",
+    "page": "1–2",
+    "section": "Pathophysiology，首段跨頁（Levitan 與 Himel）",
+    "doi": "10.1016/j.joen.2005.10.009",
+    "pmid": "16410059",
+    "url": "https://doi.org/10.1016/j.joen.2005.10.009",
+    "role": "supplement",
+    "supplemental": true
+   },
+   {
+    "book": "Ingle’s Endodontics",
+    "edition": "7",
+    "pdfPage": 891,
+    "role": "textbook",
+    "page": "866",
+    "chapter": "Chapter 26: Endodontic Therapy in Teeth with Anatomical Variations"
    }
-  ],
-  "dispute": {
-   "type": "condition",
-   "note": "官答 C。原卷第 6 頁中文寫「齒中齒」，英文卻是 dens evaginatus。前者通常指 dens invaginatus（內陷），後者是齒外突。按英文讀，考點是鐘形期的牙冠形態分化。",
-   "refs": [
-    2,
-    0,
-    1
-   ]
-  }
+  ]
  },
  "105-26": {
   "status": "partial",
@@ -5045,10 +5058,10 @@
   ],
   "dispute": {
    "type": "condition",
-   "note": "官答 D（以上皆是）。C 寫「維持根管孔暢通」，所引文獻則寫避免維持「根尖孔」通暢。若兩者都指根尖，方向相反；若原卷指髓室的根管口，這段文獻回答的是另一個位置。",
+   "note": "官答 D。C 的「根管孔」可能指髓室底的根管口（canal orifice），也可能指根尖孔（apical foramen）。所引綜論建議避免刻意維持根尖孔通暢。若採後一種讀法，C 就會影響「以上皆是」能否成立。",
    "refs": [
-    2,
-    3
+    4,
+    5
    ]
   }
  },
@@ -6575,9 +6588,9 @@
   "textbookSupport": "Cohen 12e 書頁 876（PDF 889）討論材質彈性及直徑對撓曲和應力位置的影響；Ingle 7e 書頁 1086（PDF 1111）的光彈與有限元素研究亦指出牙釘形狀會影響分布，兩書皆沒有四因子同時比較的排序。"
  },
  "106-45": {
-  "status": "partial",
+  "status": "verified",
   "formalStatus": "partial",
-  "explanation": "官答 A。Reeh 等以牙尖剛性為終點，開髓後下降約 5.6%。斷裂負荷是另一種測量。Al Amri 等考前研究的完整牙平均 2,520.58 N，保守開髓、完成根管治療並以鋯冠修復的一組為 1,388.75 N，兩組平均相差約 44.9%。後者還包含根管治療與修復，不能說只開髓便使強度下降 44.9%。",
+  "explanation": "選 A，約 5%。Reeh 等用牙尖剛性（cuspal stiffness）評估牙齒強度。表 1 中，完整牙經保守性開髓後，相對剛性從 1.000 降到 0.944，下降 5.6%。題目只問開髓這一步，不能把後續根管治療和全冠修復後的斷裂負荷算進來。",
   "references": [
    {
     "book": "Cohen’s Pathways of the Pulp",
@@ -6884,17 +6897,7 @@
     "supplemental": true
    }
   ],
-  "textbookSupport": "Cohen 12e p.872 所引 5% 為剛性變化。",
-  "dispute": {
-   "type": "condition",
-   "note": "官答 A 的約 5% 可對應開髓後牙尖剛性下降。若將題目的「強度」讀作牙齒斷裂時承受的負荷，結果會隨牙種、開髓方式及最終修復而改變。",
-   "refs": [
-    13,
-    14,
-    15,
-    16
-   ]
-  }
+  "textbookSupport": "Cohen 12e p.872 所引 5% 為剛性變化。"
  },
  "106-46": {
   "status": "verified",
@@ -13252,9 +13255,9 @@
   ]
  },
  "108-34": {
-  "status": "partial",
+  "status": "verified",
   "formalStatus": "verified",
-  "explanation": "官答 C。Cohen 第 434 頁列上顎 2.1–5.1 mm、下顎 1.8–3.8 mm，C 把數值對調。同頁 B 所引的 2 mm 是附連牙齦（attached gingiva），原卷中文寫的「角化牙齦」還包含游離牙齦，兩者測量範圍不同。",
+  "explanation": "選 C。B 括號的 attached gingiva 指附連牙齦。Cohen 第 434 頁說明，這種翻瓣須保留至少 2 mm 附連牙齦，並列出附連牙齦的平均寬度範圍。上顎為 2.1–5.1 mm，下顎為 1.8–3.8 mm，C 把兩者對調。原卷中文寫「角化牙齦」，範圍還包括游離牙齦。",
   "references": [
    {
     "book": "Cohen’s Pathways of the Pulp",
@@ -13280,14 +13283,7 @@
     "page": "431",
     "chapter": "20 - Apical Microsurgery"
    }
-  ],
-  "dispute": {
-   "type": "condition",
-   "note": "官答 C。Cohen 第 434 頁列上顎 2.1–5.1 mm、下顎 1.8–3.8 mm，C 把數值對調。同頁 B 所引的 2 mm 是附連牙齦（attached gingiva），原卷中文寫的「角化牙齦」還包含游離牙齦，兩者測量範圍不同。",
-   "refs": [
-    0
-   ]
-  }
+  ]
  },
  "108-35": {
   "status": "partial",
@@ -14143,7 +14139,7 @@
  "108-43": {
   "status": "verified",
   "formalStatus": "verified",
-  "explanation": "齒內陷最常見於上顎側門牙，因此題目所稱好發於上顎前牙區，選 C。內陷的範圍可由牙冠延伸至牙根。",
+  "explanation": "選 C。Dens invaginatus 是向內摺入的牙內陷，最常見於上顎側門齒。A 的 dens evaginatus 是向外突起的額外牙尖，典型例子在小臼齒咬合面。前牙也可能出現外突，但「可能出現」和「好發」要分開看。",
   "references": [
    {
     "book": "Ingle’s Endodontics",
@@ -14199,6 +14195,15 @@
     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13536316/pdf/#page=4",
     "role": "supplement",
     "supplemental": true
+   },
+   {
+    "book": "Ingle’s Endodontics",
+    "edition": "7",
+    "pdfPage": 895,
+    "page": "870",
+    "role": "textbook",
+    "chapter": "Chapter 26: Endodontic Therapy in Teeth with Anatomical Variations",
+    "section": "Dens Evaginatus · Prevalence"
    }
   ],
   "textbookSupport": "Ingle 7e 書頁 866：齒內陷好發上顎側門齒，範圍可由牙冠向根方延伸。"
@@ -16415,6 +16420,15 @@
     "role": "textbook",
     "page": "29",
     "chapter": "Chapter 1: Anatomy and Morphology of Teeth and Their Root Canal Systems"
+   },
+   {
+    "book": "Ingle’s Endodontics",
+    "edition": "7",
+    "pdfPage": 895,
+    "page": "870",
+    "role": "textbook",
+    "chapter": "Chapter 26: Endodontic Therapy in Teeth with Anatomical Variations",
+    "section": "Dens Evaginatus · Prevalence"
    }
   ],
   "textbookSupport": "Ingle 7e 書頁 33，三根下顎第一大臼齒有族群差異。"
@@ -17113,6 +17127,15 @@
     "url": "https://pubmed.ncbi.nlm.nih.gov/4527223/",
     "role": "supplement",
     "supplemental": true
+   },
+   {
+    "book": "Ingle’s Endodontics",
+    "edition": "7",
+    "pdfPage": 895,
+    "page": "870",
+    "role": "textbook",
+    "chapter": "Chapter 26: Endodontic Therapy in Teeth with Anatomical Variations",
+    "section": "Dens Evaginatus · Prevalence"
    }
   ],
   "textbookSupport": "Ingle 7e 書頁 27–28，列出下顎犬齒及門齒的根管構型比例；新刊只對齒外齒選項提供補充。",
@@ -18459,10 +18482,11 @@
   ],
   "dispute": {
    "type": "alternative",
-   "note": "原卷問錯誤敘述，官答 B。但 frontal 與 coronal 都是冠狀面。A 的中文「毫西弗」與括號內的微西弗（μSv）相差 1,000 倍，依文字或符號判讀會得到不同結果。",
+   "note": "官答 B。Frontal 和 coronal 都指冠狀面，B 列的三個切面成立。A 寫「毫西弗」卻標 μSv（微西弗），兩者相差 1,000 倍。若依中文單位讀，錯項會是 A。",
    "refs": [
-    4,
-    0
+    0,
+    1,
+    4
    ]
   }
  },
@@ -20529,7 +20553,7 @@
   "textbookSupport": "Principles 6e pp.230、256 的分類表顯示 III 型 1–2–1；下顎正中、側門齒的彙整各以 I 型最多、III 型次之。Cohen’s Pathways 12e p.196 圖 7.8 的 80% 是連向根叉的單一側根管由遠心主根管延伸的比例，不適用所有根叉管。",
   "dispute": {
    "type": "condition",
-   "note": "官答 B、D。Cohen 圖 7.8 的 80% 指有「主根管通往根叉」側管的那組牙，其中 80% 的側管來自遠心根管。若嚴格把 furcation canal 定義為由髓腔底通往根叉的管道，D 便把圖中兩種不同通道混在一起。",
+   "note": "官答 B、D。Cohen 圖 7.8B 的 80% 指通往根叉的側管中，起自遠心根管的比例。若按《Principles and Practice》第 234 頁，把 furcation canal 限定為從髓室通往根叉的管道，就不能拿這個比例支持 D。",
    "refs": [
     9,
     10,
@@ -23679,7 +23703,7 @@
   "textbookSupport": "教材說明發炎部位 pH 降低，會減少能穿過神經膜的游離鹼型局麻藥，支持 A。它也指出下齒槽神經阻斷注射位置遠離發炎牙時，局部酸化不足以解釋失敗。本頁未證明 B 所稱的局麻藥代謝加速。",
   "dispute": {
    "type": "condition",
-   "note": "原卷複選 A、B。B 所說的血管擴張可加快麻藥進入血液，屬局部吸收。以 lidocaine 為例，其主要代謝部位在肝臟。",
+   "note": "官答 A、B。B 說血管擴張會加速「代謝」。血流增加可加快麻藥從注射處吸收入血（absorption），使局部藥效較快消退。藥物的代謝（metabolism）另有途徑，例如 lidocaine 主要在肝臟代謝。",
    "refs": [
     6,
     7
@@ -23990,9 +24014,9 @@
   "textbookSupport": "Ingle 7e p.61 直接說明小管液類似細胞外液，並把 Garberoglio–Brännström 的顯微量測換算為 DEJ 約 1%、髓腔側約 45%。"
  },
  "112-50": {
-  "status": "partial",
+  "status": "verified",
   "formalStatus": "verified",
-  "explanation": "SP 可促使巨噬細胞增加分泌 IL-1、TNF-α 與 IL-6；VIP 則抑制巨噬細胞產生 TNF-α、IL-6 與 IL-12，因此選 A、D。 另見同書第 560 頁對神經血管反應的討論。",
+  "explanation": "選 A、D。看 A 和 D 提到的巨噬細胞。SP 促進 IL-1、TNF-α、IL-6 分泌，VIP 則可抑制 TNF-α、IL-6、IL-12 的生成。Cohen 第 625 頁討論免疫調節，第 560 頁談牙本質受刺激後的血管反應。VIP 能參與血管擴張，仍可抑制部分發炎反應，所以本題不選 C。",
   "references": [
    {
     "book": "Cohen’s Pathways of the Pulp",
@@ -24131,24 +24155,7 @@
     "role": "supplement",
     "supplemental": true
    }
-  ],
-  "dispute": {
-   "type": "condition",
-   "note": "官答 A、D。本題依 Cohen 第 625 頁的免疫發炎反應，沒有選 VIP。113 年第 44 題改問牙本質刺激後的神經血管反應，官答則有選 VIP。兩題要連同組織及測量的效應來讀。",
-   "refs": [
-    0,
-    1,
-    2,
-    3,
-    4,
-    5,
-    6,
-    7,
-    8,
-    9,
-    10
-   ]
-  }
+  ]
  },
  "113-01": {
   "status": "verified",
@@ -24533,6 +24540,14 @@
     "role": "textbook",
     "page": "9",
     "chapter": "Chapter 1: Anatomy and Morphology of Teeth and Their Root Canal Systems"
+   },
+   {
+    "book": "Ingle’s Endodontics",
+    "edition": "7",
+    "pdfPage": 891,
+    "role": "textbook",
+    "page": "866",
+    "chapter": "Chapter 26: Endodontic Therapy in Teeth with Anatomical Variations"
    }
   ],
   "textbookSupport": "Ingle 7e 書頁 7，Cohen 12e 書頁 214，側門齒的常見解剖和牙中牙變異；牙根凹陷不是每牙必有。"
@@ -25570,9 +25585,9 @@
   ]
  },
  "113-21": {
-  "status": "partial",
+  "status": "verified",
   "formalStatus": "partial",
-  "explanation": "官答 B 對應 AAE／AAOMR 聲明所述的額外檢出。Pigg 等第 1096 頁表 4 顯示，疑似非典型牙痛組的明確根尖骨破壞由傳統影像 4/30 增為合併 CBCT 的 9/30，兩者差約 17 個百分點；有症狀根尖周圍炎對照組在兩種判讀下都是 5/5。若將 B 理解為 CBCT 的總檢出率為 17%，即與原表不同。 A 錯在聯合聲明反對常規使用 CBCT。建議 5 將口內片列為術後即時影像的選擇，故 C 錯。建議 6 所引研究的敏感性為 88%、特異性為 75%，故 D 錯。",
+  "explanation": "選 B。AAE／AAOMR 聯合聲明第 3 頁的關鍵字是 more，指加入 CBCT 後多找到的病灶。Pigg 等表 4 中，疑似非典型牙痛組的 30 顆牙，單看傳統影像檢出 4 顆，合併 CBCT 檢出 9 顆。增加 5/30，約 17 個百分點，合併判讀的總檢出率為 30%。",
   "references": [
    {
     "book": "Cohen’s Pathways of the Pulp",
@@ -25704,15 +25719,7 @@
     "supplemental": true
    }
   ],
-  "textbookSupport": "Cohen’s Pathways 12e pp.69–70 收錄 AAE／AAOMR 聲明及「比傳統影像多 17%」；題目省略「更多」且將年份寫為 2016，官方聯合聲明原版是 2015 更新。",
-  "dispute": {
-   "type": "condition",
-   "note": "官答 B。原研究表 4 中，疑似非典型牙痛的 30 顆牙由傳統影像檢出 4 顆，併讀 CBCT 後為 9 顆。17 指多檢出的約 17 個百分點，總檢出率是 30%。",
-   "refs": [
-    7,
-    8
-   ]
-  }
+  "textbookSupport": "Cohen’s Pathways 12e pp.69–70 收錄 AAE／AAOMR 聲明及「比傳統影像多 17%」；題目省略「更多」且將年份寫為 2016，官方聯合聲明原版是 2015 更新。"
  },
  "113-22": {
   "status": "partial",
@@ -25880,7 +25887,7 @@
  "113-25": {
   "status": "partial",
   "formalStatus": "partial",
-  "explanation": "官答 B。Sirtes 圖 1 比較的是牙髓組織溶解，並未得出 B 的「大於」。對於 D，Cohen 第 275 頁說接觸有機物後可能在最初兩分鐘迅速消耗活性氯。原卷沒有寫「全部耗盡」，實驗表 I 量到的是不同幅度的下降。 溶液的保存期限是另一個問題。",
+  "explanation": "選 B。依化學式 NaOCl，題幹指次氯酸鈉（sodium hypochlorite）。Sirtes 等圖 1 顯示，45°C 的 1% 溶液和 20°C 的 5.25% 溶液溶解牙髓的能力相當。Cohen 圖 8.48 的濃度標成 0.5%，也沒有說效果更強。D 的兩分鐘指溶液接觸有機物後，活性氯可能迅速消耗的初期。",
   "references": [
    {
     "book": "Cohen’s Pathways of the Pulp",
@@ -26018,14 +26025,10 @@
   ],
   "dispute": {
    "type": "condition",
-   "note": "官答 B。Sirtes 圖 1 比較的是牙髓組織溶解，並未得出 B 的「大於」。對於 D，Cohen 第 275 頁說接觸有機物後可能在最初兩分鐘迅速消耗活性氯。原卷沒有寫「全部耗盡」，實驗表 I 量到的是不同幅度的下降。",
+   "note": "官答 B。原卷 NaOCl 指次氯酸鈉（sodium hypochlorite）。Cohen 圖 8.48 標 0.5%，Sirtes 原研究圖 1 測的是 1%。兩個來源都無法支持 B 所寫的溶解力「大於」。",
    "refs": [
     5,
-    6,
-    7,
-    8,
-    9,
-    10
+    6
    ]
   }
  },
@@ -27861,11 +27864,11 @@
   ],
   "dispute": {
    "type": "condition",
-   "note": "官答複選 B、C、D。同一版 Cohen 分別提到 VIP 的局部血管作用及其在免疫反應中的抑制作用。人類慢性根尖肉芽的結果不能直接推論急性牙本質刺激。B 的「促炎性」要連同組織、刺激及測量的反應來讀。",
+   "note": "官答 B、C、D。B 的疑點在「促炎性」。Cohen 第 560 頁把 VIP 列入牙本質刺激後的血管反應，但血管擴張本身不足以證明促炎作用。112 年第 50 題問到巨噬細胞，對應同書第 625 頁的免疫調節。",
    "refs": [
-    4,
-    5,
-    6
+    0,
+    1,
+    8
    ]
   }
  },
@@ -28452,7 +28455,7 @@
  "114-07": {
   "status": "verified",
   "formalStatus": "verified",
-  "explanation": "應選 C。Oehlers 第 III 型的內摺穿過牙根，開向根尖或牙周區域，並不直接與主根管的牙髓相通；C 把兩者說成相通。",
+  "explanation": "選 C。牙中牙（dens invaginatus）是牙齒組織向內摺入。按 Oehlers 分類，第 III 型的內陷通道穿過牙根，開向根尖或牙周組織。這個出口通往牙根外，C 卻把它說成與主根管直接相通。",
   "references": [
    {
     "book": "Ingle’s Endodontics",
@@ -29464,7 +29467,7 @@
  "114-24": {
   "status": "partial",
   "formalStatus": "verified",
-  "explanation": "選 C。異感痛是原本不會引起疼痛的刺激卻引起疼痛；對原本會痛的刺激產生更強疼痛反應，稱為痛覺過敏。",
+  "explanation": "選 C。異感痛（allodynia，又稱觸誘發痛）指平常不會引起疼痛的刺激引發了痛，例如輕觸皮膚就痛。原本就會痛的刺激變得更痛，才是 C 所描述的痛覺過敏（hyperalgesia）。",
   "references": [
    {
     "book": "Endodontics: Principles and Practice",
@@ -30666,7 +30669,7 @@
   ],
   "dispute": {
    "type": "condition",
-   "note": "官答 A、B、D。A 所引人體研究納入已萌出的前磨牙，依根發育階段比較纖維數量；另有兒童研究量測不同成熟度牙齒的電測反應閾值。它們都不能確定各類纖維首次出現的時間。D 所稱「無論何種測試」也不適用於測量血流或血氧的活性試驗。",
+   "note": "官答 A、B、D。D 的「活性試驗」若涵蓋血流和血氧檢測，就不能說反應全來自 A 纖維。A 所引研究比較不同成熟度的牙齒，無法確定各類纖維第一次出現的時間。",
    "refs": [
     4,
     5,
@@ -31354,7 +31357,7 @@
  "115-06": {
   "status": "partial",
   "formalStatus": "partial",
-  "explanation": "此項把特定族群的形態頻率當成一般通則。北印度以同一批 CBCT 比較 326 顆上顎側門齒，齒中齒 30 顆（9.2%），腭側牙根發育溝 12 顆（3.68%）。另一份印度南部研究以臨床和二維影像檢查，1,116 人中腭側牙根發育溝 12 人、齒中齒 9 人，次序相反。兩種異常誰較常見會隨族群、檢查方法和定義而變，本題選錯誤的 C。",
+  "explanation": "選 C。這裡的齒中齒是 dens invaginatus（牙內陷）。北印度研究以 CBCT 檢查 326 顆上顎側門齒，牙內陷有 30 顆（9.2%），腭側牙根發育溝有 12 顆（3.68%）。印度南部研究用臨床檢查和二維影像評估 1,116 人，分別有 9 人和 12 人。兩份研究採用的檢查方式及統計單位不同，不能把其中一組的排序套用到所有人。",
   "references": [
    {
     "book": "Ingle’s Endodontics",
@@ -31465,15 +31468,22 @@
     "doi": "10.4317/jced.59099",
     "pdfPage": 4,
     "supplemental": true
+   },
+   {
+    "book": "Ingle’s Endodontics",
+    "edition": "7",
+    "pdfPage": 891,
+    "role": "textbook",
+    "page": "866",
+    "chapter": "Chapter 26: Endodontic Therapy in Teeth with Anatomical Variations"
    }
   ],
   "dispute": {
    "type": "condition",
-   "note": "官答選 C。北印度以 326 顆上顎側門齒為分母，齒中齒較多；印度南部用另一種方法檢查 1,116 人，則是腭側牙根發育溝較多。解讀「較常見」須同時看研究族群、檢查方式與分母。",
+   "note": "官答 C。兩篇都在比較牙內陷（dens invaginatus）和腭側牙根發育溝。北印度研究按牙齒計，牙內陷較多。印度南部研究按人計，發育溝較多。",
    "refs": [
     5,
-    6,
-    0
+    6
    ]
   }
  },
